@@ -1,0 +1,73 @@
+{
+  "status": "awaiting_user_selection",
+  "card": "빈티나",
+  "style": "anime_25d_gloss",
+  "images": [
+    {
+      "number": 1,
+      "path": "/workspace/scratch/b22b70731c92/generated_images/exec-39519e6f-c21b-409a-926f-b67d2ba24c5e.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "5b9720ca667d6970cc246120d3e40120a02d37fc65b2f99ba66525ba1ee18344",
+      "design": "ours1"
+    },
+    {
+      "number": 2,
+      "path": "/workspace/scratch/b22b70731c92/generated_images/exec-39a631e4-66d1-417b-a6ab-9b60ae25f210.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "903e674e1296d93c702ecaab772572920b7ad16e5613f811ccf169dff33dac23",
+      "design": "ours1"
+    },
+    {
+      "number": 3,
+      "path": "/workspace/scratch/b22b70731c92/generated_images/exec-faa9e08a-d5dd-4749-a5ca-9d6e37feb41b.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "a7121009faff8794b04ab11ec7531689ff95a52fc351f7035d686c89ef7ea7a3",
+      "design": "settings2"
+    },
+    {
+      "number": 4,
+      "path": "/workspace/scratch/b22b70731c92/generated_images/exec-48cae5fb-a4ad-4658-b727-cdff6c595203.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "5d114475d9fdcbaf95f88df76049c5b53ab676ccb0e9d4adbb901cb96e48d2ce",
+      "design": "settings2"
+    },
+    {
+      "number": 5,
+      "path": "/workspace/scratch/b22b70731c92/generated_images/exec-f3bf9e73-1fa8-489b-a5bc-9dbcf53d5dae.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "a38e5ac11bb0855d9e3e119b529424ab71d10a847ba0efabe9b9fd4bb1ed6d17",
+      "design": "gpt1"
+    },
+    {
+      "number": 6,
+      "path": "/workspace/scratch/b22b70731c92/generated_images/exec-3712e2bc-6ead-482e-b13f-bb4ebeddf354.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "3d0a060383ff3b1114a437bc9e1cab55a55c1238bc88921a4581fcf3aaae375a",
+      "design": "gpt2"
+    }
+  ],
+  "sheet": "feebas-selection-sheet.jpg",
+  "note": "Existing registered card has no alt; options 3-4 are a second prompt-pack settings variant, not a face-design.json alt. No table modified. No exposure-based regeneration.",
+  "qa": {
+    "style_25d": "Rendered facial shading and blended contours visible in all six; dimensional hard-surface armor.",
+    "anatomy": "Visual check: one figure, two arms and two legs in each; no gross duplicated limbs seen. Fingers small in sheet; inspect selected original before final conversion."
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "card": "빈티나",
+  "selected_mecha": 2,
+  "generated": {
+    "mecha_candidates": 6,
+    "selected_mecha": 1,
+    "casual": 11
+  },
+  "regenerated": 0,
+  "anatomy": {
+    "tool": "unavailable: mediapipe module is not installed; documented visual inspection fallback used",
+    "visual": "선택 메카와 일상컷을 나란히 확인. 추가 팔·다리 또는 떨어진 손은 보이지 않음. 근접컷·물속·원거리 컷의 가려진 손가락은 판독 불가로 기록."
+  },
+  "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "코·입술·턱 아래에 부드러운 입체 음영, 유색의 가는 윤곽과 머리 가닥의 층별 반사. 얼굴이 단색 셀 음영으로 평평하지 않음."
+  },
+  "checks": {
+    "casual_look": "pass; no duplicates or near-own duplicates among 11 images",
+    "forms": "pass",
+    "filename_check": "register-images --check executed with sparse image mounts; no data written; remote workflow is authoritative for all shards"
+  },
+  "slots": {
+    "light": {
+      "file": "빈티나_light_anime_25d_gloss_f.webp",
+      "original_sha256": "903e674e1296d93c702ecaab772572920b7ad16e5613f811ccf169dff33dac23",
+      "webp_sha256": "af4b8c5433d1f888371d0509bfc872a34382a0718e53b639486e821c2c438f56",
+      "prompt_sha256": "0423ba0270bc0ee57fb9dad805cc47e27279d8afea9746d5259b1a03416a1dfe",
+      "reference_sha256": null,
+      "actual_size": [
+        1024,
+        1536
+      ],
+      "notes": "사용자 선택 2번. 양팔·다리와 보이는 손의 연결 확인."
+    },
+    "casual1": {
+      "file": "빈티나_anime_25d_gloss_f_casual1.webp",
+      "original_sha256": "4e45491e8666001eaa62ea9f9f5fe1617df273dbc2830db30dd59db2fb9175fa",
+      "webp_sha256": "333fe8fb66e096a677c22c398a0fd8e91550be26d1e2f6894c609b370ea818a9",
+      "prompt_sha256": "e51a4aff48f3d52b6181d86b50b78ccfce3275d65ff48ad9ce8144e2b4174794",
+      "reference_sha256": "903e674e1296d93c702ecaab772572920b7ad16e5613f811ccf169dff33dac23",
+      "actual_size": [
+        1024,
+        1536
+      ],
+      "notes": "옆모습·낮게 웅크린 구도는 계획값대로. 양팔이 분리돼 이어지고 물총을 든 손의 일부 손가락은 가려짐."
+    },
+    "casual2": {
+      "file": "빈티나_anime_25d_gloss_f_casual2.webp",
+      "original_sha256": "a13c8cbfbcdebdbc34da11432c15f2bc3c2f793bc8b0abbb49aab74cb8962499",
+      "webp_sha256": "813979a14730c9a7f140e15a7cbab8cf70df92f404cc490c32e87d1028099daa",
+      "prompt_sha256": "70df6a21eb3ff8a78e967e2694264803ff12b8d7bb846b660241a2f54cad24f5",
+      "reference_sha256": "903e674e1296d93c702ecaab772572920b7ad16e5613f811ccf169dff33dac23",
+      "actual_size": [
+        1024,
+        1536
+      ],
+      "notes": "빈 축제장과 물 위 장난감에 손을 뻗는 동작. 계획의 환경 중심 삼분의 일보다 인물이 큼. 원본 머리 장식이 남음."
+    },
+    "casual3": {
+      "file": "빈티나_anime_25d_gloss_f_casual3.webp",
+      "original_sha256": "c7f0ec5e5e02fbb354a9593a4b45f8beb370616536e0c97fee1c9ac6c66da013",
+      "webp_sha256": "29727c0c8d6caa1be822329a2a991a387f6a9529d94b474e11bddfc410621388",
+      "prompt_sha256": "9db91a60166b035c970a976924bf77efdd51661e2b23ea34c00130a010872daa",
+      "reference_sha256": "903e674e1296d93c702ecaab772572920b7ad16e5613f811ccf169dff33dac23",
+      "actual_size": [
+        1254,
+        1254
+      ],
+      "notes": "정사각형 물속 상반신. 두 팔이 어깨에 이어짐. 하체는 물과 프레임에 가려짐. 머리 장식 잔존."
+    },
+    "casual4": {
+      "file": "빈티나_anime_25d_gloss_f_casual4.webp",
+      "original_sha256": "4fe02947acc29e9843841998eb4c0609f7016ddf9b70d6616902bfd95ceb3868",
+      "webp_sha256": "68a4edb4e364311542915cc6ce1deed450622cb9a425738bf3f0f8d424708f71",
+      "prompt_sha256": "59690f0bd0a95418b49b3f6a1e4207da4ba527b3e33fb1a512a582057f2224e1",
+      "reference_sha256": "903e674e1296d93c702ecaab772572920b7ad16e5613f811ccf169dff33dac23",
+      "actual_size": [
+        1536,
+        1024
+      ],
+      "notes": "가로 환경컷. 벚꽃이 흩날리는 캠핑장 사건과 팔을 펼친 인물. 손가락은 원거리라 세부 판독 제한."
+    },
+    "casual5": {
+      "file": "빈티나_anime_25d_gloss_f_casual5.webp",
+      "original_sha256": "874f6dea89cf6aac791ae9210f212be9c65dcf14cce360da7844e60f6a5f8a16",
+      "webp_sha256": "61179568619b6d6c1606492a2dcb5c66b16e8e713b47714eadbbec601efef5e9",
+      "prompt_sha256": "a22d94259785513d40d265b90e21339530b9dca7518a178c4de89f4aa56ce389",
+      "reference_sha256": "903e674e1296d93c702ecaab772572920b7ad16e5613f811ccf169dff33dac23",
+      "actual_size": [
+        1024,
+        1536
+      ],
+      "notes": "비행선 창가 웃는 얼굴 근접컷. 머리·눈·턱 특징 유지. 하체·손 일부 프레임 밖."
+    },
+    "casual6": {
+      "file": "빈티나_anime_25d_gloss_f_casual6.webp",
+      "original_sha256": "a660f4f294d13c6ea919fcf9be41c9130b61c58b2d7ea8ec2e167dd39bf065f4",
+      "webp_sha256": "aa88fc95605adaf6e4c604e668302044221a1c27f36864fea1a25c43a8d40218",
+      "prompt_sha256": "103e14558eb55e2d13b740e029e321afdc339f9f77af4a3bb33d4154ca031e00",
+      "reference_sha256": "903e674e1296d93c702ecaab772572920b7ad16e5613f811ccf169dff33dac23",
+      "actual_size": [
+        1024,
+        1536
+      ],
+      "notes": "V손가락과 아래로 내려가는 반대 팔이 분리됨. 붉은 자유 의상 및 탈의실. 기준 얼굴 유지."
+    },
+    "casual7": {
+      "file": "빈티나_anime_25d_gloss_f_casual7.webp",
+      "original_sha256": "693dfb9010295146f51688010b8030d5acb052a72a43b9c2fd7a3d7cef527dbb",
+      "webp_sha256": "810a77ec37dc2596faf8215332bdfcfaa27df2d999585da587beb8992827903f",
+      "prompt_sha256": "cd358cba9affe76d8cb72474e726ee6a47d0fd09cd0a106b4dc2107cda66aa51",
+      "reference_sha256": "903e674e1296d93c702ecaab772572920b7ad16e5613f811ccf169dff33dac23",
+      "actual_size": [
+        1024,
+        1536
+      ],
+      "notes": "풀장 Cammy 색상 의상과 베레모. 앉은 인물, 보이는 손이 자연스럽게 팔에 이어짐."
+    },
+    "casual8": {
+      "file": "빈티나_anime_25d_gloss_f_casual8.webp",
+      "original_sha256": "1a7ca75df355b8b35d97ecfa4e5c0807f8866a88e14c93bee9a996d456b9cfd6",
+      "webp_sha256": "2f1ab704dd35d2477ca862ab231f41e313df291e19a8a4c3554dddc7469ccda2",
+      "prompt_sha256": "3b7bc11ccb5f02a6bf75b10fd2bf27683caf58856dea4e1c23f403c689ba22b5",
+      "reference_sha256": "903e674e1296d93c702ecaab772572920b7ad16e5613f811ccf169dff33dac23",
+      "actual_size": [
+        1536,
+        1024
+      ],
+      "notes": "수족관 통로의 물 분사 사건. 두 팔과 두 다리 구별됨. 밝은 노란 수영복."
+    },
+    "casual9": {
+      "file": "빈티나_anime_25d_gloss_f_casual9.webp",
+      "original_sha256": "803c3dde22283bfebf22e8a72a382160cf18fb7a67e328eabedd795bfe558f0d",
+      "webp_sha256": "fff30e3193e48fbee8c6ac63d5ad7fd609dfa47cc173146d952d069ecf78f7c2",
+      "prompt_sha256": "ec4e27ca3b0a235fe112c9d290e4a58a95063e004e4352dd1bc5fd11f1eae2d2",
+      "reference_sha256": "903e674e1296d93c702ecaab772572920b7ad16e5613f811ccf169dff33dac23",
+      "actual_size": [
+        1024,
+        1536
+      ],
+      "notes": "역사 운반 수조와 빈티나를 만나는 장면. 두 손은 카트와 음식 하나씩. 환경 중심 삼분의 일보다 인물 큼."
+    },
+    "casual10": {
+      "file": "빈티나_anime_25d_gloss_f_casual10.webp",
+      "original_sha256": "47cee3244186387f652481f0ad9f1431e71164b00c90519b350d47f5b51a65d2",
+      "webp_sha256": "25efa0755e6e6f4dbebf88c07d3272512ecef1d1109336de5c18ce3c4a963145",
+      "prompt_sha256": "44c22f413f3c153fd69148d3f5bd81a9b182180076f26af3a0df3facec7ae282",
+      "reference_sha256": "903e674e1296d93c702ecaab772572920b7ad16e5613f811ccf169dff33dac23",
+      "actual_size": [
+        1254,
+        1254
+      ],
+      "notes": "재즈바 사각 근접컷. 양손이 상판에 이어지고 기울인 자세. 목선·얼굴 유지."
+    },
+    "casual90": {
+      "file": "빈티나_anime_25d_gloss_f_casual90.webp",
+      "original_sha256": "5c25962831c2aaba01267dfba1858c70fd3651c32e7b755570c96a574dece2ce",
+      "webp_sha256": "0f650d866e3cdd0a607945d132821b3dafff013edc184002af282666d8cd61e2",
+      "prompt_sha256": "7c2ec8a08acd62a9dc293cd3765d0116e688cfb627acd5f20abec718df126746",
+      "reference_sha256": "903e674e1296d93c702ecaab772572920b7ad16e5613f811ccf169dff33dac23",
+      "actual_size": [
+        1024,
+        1536
+      ],
+      "notes": "미용 직업컷. 브러시를 든 손과 아래로 내려가는 다른 팔. 계획의 직업 도구와 앞치마, 원작 장식 잔존."
+    }
+  }
+}
