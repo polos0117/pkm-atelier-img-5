@@ -1,0 +1,215 @@
+{
+  "anatomy_tool": "unavailable: mediapipe is not installed; manual visual inspection used",
+  "cuts": {
+    "light": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Soft blended facial shading, rendered nose and lips, luminous skin and material-specific textile/armor highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "See visual note; cropped or occluded digits not counted as fully visible",
+        "overlay_checked": false,
+        "note": "User selected option4, full body intact; two arms and legs, open palm and relaxed lower hand. Glossy gradients on cheek/nose/lips; gold eyes, cream hair with pink ends. Floating rings are equipment."
+      },
+      "visual_note": "User selected option4, full body intact; two arms and legs, open palm and relaxed lower hand. Glossy gradients on cheek/nose/lips; gold eyes, cream hair with pink ends. Floating rings are equipment.",
+      "regenerated": false
+    },
+    "casual1": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Soft blended facial shading, rendered nose and lips, luminous skin and material-specific textile/armor highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "See visual note; cropped or occluded digits not counted as fully visible",
+        "overlay_checked": false,
+        "note": "Square waist-up seated penthouse scene. Both shoulders connect to arms; right hand exits frame, left hand rests on rug with five visible digits. Facial proportions and golden eyes retained. Black lace kebaya and period flip phone; sheer outer fabric over secure coverage. Slight smile differs from requested expression; retained without regeneration."
+      },
+      "visual_note": "Square waist-up seated penthouse scene. Both shoulders connect to arms; right hand exits frame, left hand rests on rug with five visible digits. Facial proportions and golden eyes retained. Black lace kebaya and period flip phone; sheer outer fabric over secure coverage. Slight smile differs from requested expression; retained without regeneration.",
+      "regenerated": false
+    },
+    "casual2": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Soft blended facial shading, rendered nose and lips, luminous skin and material-specific textile/armor highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "See visual note; cropped or occluded digits not counted as fully visible",
+        "overlay_checked": false,
+        "note": "Close portrait on yacht at sunset. Both shoulders/upper arms visible and continue beyond frame, hands and legs cropped. Golden eyes and blunt bangs retained, nose and lip gradients visible. Rose velvet neckline visible; framing includes more upper torso than face-close plan. No detached hand."
+      },
+      "visual_note": "Close portrait on yacht at sunset. Both shoulders/upper arms visible and continue beyond frame, hands and legs cropped. Golden eyes and blunt bangs retained, nose and lip gradients visible. Rose velvet neckline visible; framing includes more upper torso than face-close plan. No detached hand.",
+      "regenerated": false
+    },
+    "casual3": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Soft blended facial shading, rendered nose and lips, luminous skin and material-specific textile/armor highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "See visual note; cropped or occluded digits not counted as fully visible",
+        "overlay_checked": false,
+        "note": "Full-body moonlit fountain platform, opaque teal folded swim top and fitted shorts. Two arms visibly continuous; raised left palm and lowered right hand show natural fingers, two legs/feet intact. Dry jet ring foreground reads; gold eyes/hair retained."
+      },
+      "visual_note": "Full-body moonlit fountain platform, opaque teal folded swim top and fitted shorts. Two arms visibly continuous; raised left palm and lowered right hand show natural fingers, two legs/feet intact. Dry jet ring foreground reads; gold eyes/hair retained.",
+      "regenerated": false
+    },
+    "casual4": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Soft blended facial shading, rendered nose and lips, luminous skin and material-specific textile/armor highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "See visual note; cropped or occluded digits not counted as fully visible",
+        "overlay_checked": false,
+        "note": "Full-body warm Pokemon kitchen, two arms and legs attached. Supporting right hand on counter and left hand by thigh; fingertips partly overlap. Five toes per foot. Face turns more toward camera than rear3q plan. Ivory lace outfit differs in cut from separate marabou set; retained. Small Espeon in background is separate from human body."
+      },
+      "visual_note": "Full-body warm Pokemon kitchen, two arms and legs attached. Supporting right hand on counter and left hand by thigh; fingertips partly overlap. Five toes per foot. Face turns more toward camera than rear3q plan. Ivory lace outfit differs in cut from separate marabou set; retained. Small Espeon in background is separate from human body.",
+      "regenerated": false
+    },
+    "casual5": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Soft blended facial shading, rendered nose and lips, luminous skin and material-specific textile/armor highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "See visual note; cropped or occluded digits not counted as fully visible",
+        "overlay_checked": false,
+        "note": "Daylit lakeside lounge chair. Both arms continuous from shoulders to relaxed hands on armrests, each five digits; two knees and sandal feet intact. Coral folded top and bubble skort, face/golden eyes preserved. Camera frames feet as well as knees; retained."
+      },
+      "visual_note": "Daylit lakeside lounge chair. Both arms continuous from shoulders to relaxed hands on armrests, each five digits; two knees and sandal feet intact. Coral folded top and bubble skort, face/golden eyes preserved. Camera frames feet as well as knees; retained.",
+      "regenerated": false
+    },
+    "casual6": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Blended facial gradients on nose/lips/cheek and dimensional textile highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Natural visible fingers; cropped/occluded fingers noted in visual note",
+        "overlay_checked": false,
+        "note": "Square torso portrait on festival steps. Both shoulders and upper arms attached; right gloved hand rests on stone with five fingers, other forearm exits lower frame. Face and gold eyes retained. Intended Pokemon costume reads as hard plated bodysuit with original-style gauntlets rather than fabric; retained and recorded, no regeneration."
+      },
+      "visual_note": "Square torso portrait on festival steps. Both shoulders and upper arms attached; right gloved hand rests on stone with five fingers, other forearm exits lower frame. Face and gold eyes retained. Intended Pokemon costume reads as hard plated bodysuit with original-style gauntlets rather than fabric; retained and recorded, no regeneration.",
+      "regenerated": false
+    },
+    "casual8": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Blended facial gradients on nose/lips/cheek and dimensional textile highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Natural visible fingers; cropped/occluded fingers noted in visual note",
+        "overlay_checked": false,
+        "note": "Landscape garden with one separate Lunatone companion. Two arms run continuously from shoulders to their hands resting on grass; natural digits with partial overlaps. Two legs and overlapping feet, toes partly occluded. Tangerine swimsuit/hat distinct from armor; reclining angle more propped up than plan. Facial features retained."
+      },
+      "visual_note": "Landscape garden with one separate Lunatone companion. Two arms run continuously from shoulders to their hands resting on grass; natural digits with partial overlaps. Two legs and overlapping feet, toes partly occluded. Tangerine swimsuit/hat distinct from armor; reclining angle more propped up than plan. Facial features retained.",
+      "regenerated": false
+    },
+    "casual9": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Blended facial gradients on nose/lips/cheek and dimensional textile highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Natural visible fingers; cropped/occluded fingers noted in visual note",
+        "overlay_checked": false,
+        "note": "University festival seated violin performance. Two complete arms from shoulders to hands: bow grip and fingerboard grip, thumbs partly occluded by instrument. Two legs and shoes intact. Profile face retains nose/jaw and gold eye. Original aubergine folded-fan top/culotte outfit visible. Crop wider than knee-level planned; retained."
+      },
+      "visual_note": "University festival seated violin performance. Two complete arms from shoulders to hands: bow grip and fingerboard grip, thumbs partly occluded by instrument. Two legs and shoes intact. Profile face retains nose/jaw and gold eye. Original aubergine folded-fan top/culotte outfit visible. Crop wider than knee-level planned; retained.",
+      "regenerated": false
+    },
+    "casual90": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Blended facial gradients on nose/lips/cheek and dimensional textile highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Natural visible fingers; cropped/occluded fingers noted in visual note",
+        "overlay_checked": false,
+        "note": "Observatory guide with one telescope; raised hand has natural grip, five fingers partly occluded around scope, forearm connects to near shoulder. Lower arm runs down naturally beyond edge. Left/right holding-hand assignment differs from plan; no detached hand. Cape/ivory crop top distinct from armor; golden eye, face and bangs retained."
+      },
+      "visual_note": "Observatory guide with one telescope; raised hand has natural grip, five fingers partly occluded around scope, forearm connects to near shoulder. Lower arm runs down naturally beyond edge. Left/right holding-hand assignment differs from plan; no detached hand. Cape/ivory crop top distinct from armor; golden eye, face and bangs retained.",
+      "regenerated": false
+    },
+    "casual7": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Blended cheek/nose shading and dimensional fabric folds"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Raised hand five digits; far hand partly overlapping fingers; both connected to own arms",
+        "overlay_checked": false,
+        "note": "Landscape magical library, full body and shoes intact. Near arm reaches continuously to book, far arm lowers naturally to a relaxed hand. Five fingers on raised hand, overlapping digits on lower hand. Face seen in profile, golden eye/blunt bangs retained. Olive dealer waistcoat, bowtie and cuffs match chosen outfit; no body fusion or extra limbs."
+      },
+      "visual_note": "Landscape magical library, full body and shoes intact. Near arm reaches continuously to book, far arm lowers naturally to a relaxed hand. Five fingers on raised hand, overlapping digits on lower hand. Face seen in profile, golden eye/blunt bangs retained. Olive dealer waistcoat, bowtie and cuffs match chosen outfit; no body fusion or extra limbs.",
+      "regenerated": false
+    },
+    "casual10": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Soft cheek/nose/lip gradients and rich fabric detail"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Both hands outside lower crop; both upper arms attached and continuous",
+        "overlay_checked": false,
+        "note": "Portrait bedroom Clorinde bikini cosplay. Both shoulders/upper arms join naturally and continue beyond lower frame; hands and lower legs outside crop. Gold eyes, face proportions and cream-pink blunt layered hair retained. Purple/white hat and accessories show cosplay independently of source palette. Torso leans forward more than crouching plan, recorded without regeneration."
+      },
+      "visual_note": "Portrait bedroom Clorinde bikini cosplay. Both shoulders/upper arms join naturally and continue beyond lower frame; hands and lower legs outside crop. Gold eyes, face proportions and cream-pink blunt layered hair retained. Purple/white hat and accessories show cosplay independently of source palette. Torso leans forward more than crouching plan, recorded without regeneration.",
+      "regenerated": false
+    }
+  },
+  "summary": {
+    "images": 12,
+    "all_regenerated": false,
+    "reference": "user selected option 4",
+    "visibility": "Cropped and occluded limbs are recorded rather than claimed fully visible"
+  }
+}
