@@ -1,0 +1,47 @@
+{
+ "session": "corphish-gloss-20261129-5306",
+ "planner": "tools/casual-plan.cjs",
+ "characters": [
+  {
+   "card": "가재군",
+   "species": "corphish-20261129",
+   "own_only": true,
+   "cuts": [
+    {
+     "treeV": 2,
+     "era": "in_pokemon",
+     "place": "pw_workshop",
+     "ofam": "everyday",
+     "prop": "0",
+     "ownProp": "a pair of tongs",
+     "preset": "raise_chest",
+     "use": "sig_hold",
+     "posture": "stand",
+     "support": "none",
+     "frame": "chest_up",
+     "body": "front_3q",
+     "head": "tilt",
+     "camera": "eye",
+     "right": "prop",
+     "left": "out",
+     "legs": "",
+     "gaze": "",
+     "time": "lamplight",
+     "weather": "night_snow",
+     "view": "glass",
+     "own": "all",
+     "placeText": "a seafood boil restaurant — a steaming pot, red checkered tables, a hanging net",
+     "scene": "she is a kitchen helper with one hand on her hip, looking down at a pair of tongs",
+     "outfit": "a seafood cook look fitted to her body — a short bib apron over a cropped top and short shorts, bare midriff and legs, a red-claw-shaped pin",
+     "job_ko": "가재 요리 주방 보조",
+     "cut": 90,
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+     },
+     "aspect": "2:3"
+    }
+   ]
+  }
+ ]
+}

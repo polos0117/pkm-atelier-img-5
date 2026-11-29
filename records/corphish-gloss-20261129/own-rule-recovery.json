@@ -1,0 +1,33 @@
+{
+  "source_commit": "3cbd5a7be0a871c79c7917c8f95559ec52cdc1cd",
+  "card": "가재군",
+  "original_entry": {
+    "root": {
+      "ko": "어떤 곳에서도 살아남는다 — 가재 요리 식당",
+      "from": "trait"
+    },
+    "mode": "same_job",
+    "line": "가재군",
+    "worlds": {
+      "all": {
+        "job_ko": "가재 요리 주방 보조",
+        "base": "pw_workshop",
+        "place": "a seafood boil restaurant — a steaming pot, red checkered tables, a hanging net",
+        "activity": "she is a kitchen helper with one hand on her hip, looking down at a pair of tongs",
+        "preset": "pocket_look",
+        "use": "sig_hold",
+        "prop": "a pair of tongs",
+        "outfit": {
+          "bold": "a seafood cook look fitted to her body — a short bib apron over a cropped top and short shorts, bare midriff and legs, a red-claw-shaped pin",
+          "moderate": "a seafood cook look — a bib apron over a short-sleeved top and knee-length shorts, a red-claw-shaped pin",
+          "low": "a seafood cook look — a bib apron over a long-sleeved top and long trousers, a red-claw-shaped pin"
+        }
+      }
+    }
+  },
+  "local_adjustment": {
+    "preset": "raise_chest",
+    "reason": "pocket_look requires pockets absent from the short apron; raising the tongs has an available prop hand. Rebuilt with planner and prompt-pack."
+  },
+  "scope": "local generation data only; no code-repository upload"
+}
