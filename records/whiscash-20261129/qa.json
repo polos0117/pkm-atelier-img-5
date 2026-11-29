@@ -1,0 +1,216 @@
+{
+ "card": "메깅",
+ "selected_candidate": 2,
+ "tool": "built-in image_gen",
+ "requested_casual": 11,
+ "generated_casual": 11,
+ "regenerated": false,
+ "skipped": [],
+ "anatomy_tool": "unavailable: mediapipe not installed; visual review used",
+ "cuts": {
+  "light": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Soft blended facial planes on nose, cheeks and lips, coloured delicate contours, dimensional cloth and hair."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both arms and legs visible, five glove fingers on open hand and other fist curled. Face has blended nose, cheek and lip shading.",
+    "overlay_checked": false,
+    "note": "Visible joints inspected; crop and grip occlusion noted, not inferred as fully visible."
+   },
+   "note": "Both arms and legs visible, five glove fingers on open hand and other fist curled. Face has blended nose, cheek and lip shading.",
+   "reference": "text only"
+  },
+  "casual1": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Soft blended facial planes on nose, cheeks and lips, coloured delicate contours, dimensional cloth and hair."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Right hand rests on hip, left hand lowered; fingers partly overlap. Both legs and feet visible, natural look-back. Sheer embroidered outer layer and accessory carryover retained as generated.",
+    "overlay_checked": false,
+    "note": "Visible joints inspected; crop and grip occlusion noted, not inferred as fully visible."
+   },
+   "note": "Right hand rests on hip, left hand lowered; fingers partly overlap. Both legs and feet visible, natural look-back. Sheer embroidered outer layer and accessory carryover retained as generated.",
+   "reference": "selected mecha candidate 2"
+  },
+  "casual2": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Soft blended facial planes on nose, cheeks and lips, coloured delicate contours, dimensional cloth and hair."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Right arm offers berry, left palm rests on thigh; grip occludes some right fingers, five left fingers readable. Lower legs hidden by kneeling. Species companion separate.",
+    "overlay_checked": false,
+    "note": "Visible joints inspected; crop and grip occlusion noted, not inferred as fully visible."
+   },
+   "note": "Right arm offers berry, left palm rests on thigh; grip occludes some right fingers, five left fingers readable. Lower legs hidden by kneeling. Species companion separate.",
+   "reference": "selected mecha candidate 2"
+  },
+  "casual3": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Soft blended facial planes on nose, cheeks and lips, coloured delicate contours, dimensional cloth and hair."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both arms joined; right hand grips polish bottle, left hand on thigh. Fingers partly hidden by bottle, left five visible. Legs crossed, two feet visible.",
+    "overlay_checked": false,
+    "note": "Visible joints inspected; crop and grip occlusion noted, not inferred as fully visible."
+   },
+   "note": "Both arms joined; right hand grips polish bottle, left hand on thigh. Fingers partly hidden by bottle, left five visible. Legs crossed, two feet visible.",
+   "reference": "selected mecha candidate 2"
+  },
+  "casual4": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Soft blended facial planes on nose, cheeks and lips, coloured delicate contours, dimensional cloth and hair."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Right hand holds cap brim with thumb opposing fingers; left arm runs out of crop. Both shoulders connect to visible upper arms. Lower body outside frame.",
+    "overlay_checked": false,
+    "note": "Visible joints inspected; crop and grip occlusion noted, not inferred as fully visible."
+   },
+   "note": "Right hand holds cap brim with thumb opposing fingers; left arm runs out of crop. Both shoulders connect to visible upper arms. Lower body outside frame.",
+   "reference": "selected mecha candidate 2"
+  },
+  "casual5": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Soft blended facial planes on nose, cheeks and lips, coloured delicate contours, dimensional cloth and hair."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both arms visibly joined, each hand grips a harness strap; fingers curl with grip and are partly hidden. Two legs partly cropped. Glasses retained as generated.",
+    "overlay_checked": false,
+    "note": "Visible joints inspected; crop and grip occlusion noted, not inferred as fully visible."
+   },
+   "note": "Both arms visibly joined, each hand grips a harness strap; fingers curl with grip and are partly hidden. Two legs partly cropped. Glasses retained as generated.",
+   "reference": "selected mecha candidate 2"
+  },
+  "casual6": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Soft blended facial planes on nose, cheeks and lips, coloured delicate contours, dimensional cloth and hair."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Two continuous arms; right supports chin, left holds fan with fingers partly hidden behind fan. Both shoulders and elbows visible. Nose and cheeks softly shaded.",
+    "overlay_checked": false,
+    "note": "Visible joints inspected; crop and grip occlusion noted, not inferred as fully visible."
+   },
+   "note": "Two continuous arms; right supports chin, left holds fan with fingers partly hidden behind fan. Both shoulders and elbows visible. Nose and cheeks softly shaded.",
+   "reference": "selected mecha candidate 2"
+  },
+  "casual7": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Soft blended facial planes on nose, cheeks and lips, coloured delicate contours, dimensional cloth and hair."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both arms connect; right spoon grip partly hides fingers, left palm rests on bench with five visible digits. Legs crossed below knee-up crop.",
+    "overlay_checked": false,
+    "note": "Visible joints inspected; crop and grip occlusion noted, not inferred as fully visible."
+   },
+   "note": "Both arms connect; right spoon grip partly hides fingers, left palm rests on bench with five visible digits. Legs crossed below knee-up crop.",
+   "reference": "selected mecha candidate 2"
+  },
+  "casual8": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Soft blended facial planes on nose, cheeks and lips, coloured delicate contours, dimensional cloth and hair."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Two arms joined; lipstick hand grip partly occludes fingers, other hand shows five fingers on knee. Two legs, two feet. Ponytail and decorative sleeve details retained as generated.",
+    "overlay_checked": false,
+    "note": "Visible joints inspected; crop and grip occlusion noted, not inferred as fully visible."
+   },
+   "note": "Two arms joined; lipstick hand grip partly occludes fingers, other hand shows five fingers on knee. Two legs, two feet. Ponytail and decorative sleeve details retained as generated.",
+   "reference": "selected mecha candidate 2"
+  },
+  "casual9": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Soft blended facial planes on nose, cheeks and lips, coloured delicate contours, dimensional cloth and hair."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both arms visible from shoulders through bent elbows to towel grips; four curled fingers and opposing thumbs visible around towel. Lower legs outside frame.",
+    "overlay_checked": false,
+    "note": "Visible joints inspected; crop and grip occlusion noted, not inferred as fully visible."
+   },
+   "note": "Both arms visible from shoulders through bent elbows to towel grips; four curled fingers and opposing thumbs visible around towel. Lower legs outside frame.",
+   "reference": "selected mecha candidate 2"
+  },
+  "casual10": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Soft blended facial planes on nose, cheeks and lips, coloured delicate contours, dimensional cloth and hair."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both arms joined, one hand holds ice-pop stick and other wrapper; fingers overlap their grips. Both legs and feet visible. Profile retained as generated.",
+    "overlay_checked": false,
+    "note": "Visible joints inspected; crop and grip occlusion noted, not inferred as fully visible."
+   },
+   "note": "Both arms joined, one hand holds ice-pop stick and other wrapper; fingers overlap their grips. Both legs and feet visible. Profile retained as generated.",
+   "reference": "selected mecha candidate 2"
+  },
+  "casual90": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Soft blended facial planes on nose, cheeks and lips, coloured delicate contours, dimensional cloth and hair."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Two arms joined, one hand supports mud bowl with partly hidden fingers, other rests with relaxed fingers on rack. Hair pinned up according to job outfit; lower body outside square crop.",
+    "overlay_checked": false,
+    "note": "Visible joints inspected; crop and grip occlusion noted, not inferred as fully visible."
+   },
+   "note": "Two arms joined, one hand supports mud bowl with partly hidden fingers, other rests with relaxed fingers on rack. Hair pinned up according to job outfit; lower body outside square crop.",
+   "reference": "selected mecha candidate 2"
+  }
+ }
+}
