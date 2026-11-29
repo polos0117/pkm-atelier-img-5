@@ -1,0 +1,328 @@
+{
+  "reviewer": "gpt",
+  "card": "아말도",
+  "style": "anime_25d_gloss",
+  "selected_candidate": 3,
+  "reference_sha256": "2515b353b737de44993df44aea83ce541a6399a32b4b042e38091a71ac52bcc3",
+  "regenerated": false,
+  "anatomy_tool": "unavailable: mediapipe not installed; visual review performed",
+  "recent_actual_images_compared": [
+    {
+      "card": "아노딥스",
+      "slot": "casual1",
+      "observed": "Seated fossil-cove bikini with arm behind head; our water crop is front swimming, our fossil cove is standing with giant discovery."
+    },
+    {
+      "card": "릴리요",
+      "slot": "casual1",
+      "observed": "Crouching train-platform denim dress holding cup; no matching squat/cup/platform scene in this set."
+    },
+    {
+      "card": "릴링",
+      "slot": "casual1",
+      "observed": "Standing sage dress over-shoulder in glasshouse with hat; our cosplay turns rearward but setting, wardrobe silhouette and full-body shelf gesture differ."
+    }
+  ],
+  "slots": {
+    "light": {
+      "source_sha256": "2515b353b737de44993df44aea83ce541a6399a32b4b042e38091a71ac52bcc3",
+      "webp_sha256": "4d5622d414ce9373e94af82e3cbddf740397bff468abb7b5fe02a2ec766d6f77",
+      "observations": "Selected candidate 3: blue twin drill curls, amber eyes and heart-shaped face; thin blue armor with yellow-rimmed panel wings. Nose, cheek and lips have blended dimensional shading rather than flat cel blocks. Two human arms and two booted legs continuous; open palm five digit silhouettes; other gloved hand loosely closed with some digits hidden.",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Blended highlights and shadows along nose bridge, eyelids, cheeks and lips; fine colored facial contours; rendered fabric and hair volumes."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers counted where separated; curled, gripping, water-covered or out-of-crop fingers not asserted as visible. Selected candidate 3: blue twin drill curls, amber eyes and heart-shaped face; thin blue armor with yellow-rimmed panel wings. Nose, cheek and lips have blended dimensional shading rather than flat cel blocks. Two human arms and two booted legs continuous; open palm five digit silhouettes; other gloved hand loosely closed with some digits hidden.",
+        "note": "No detached or extra main-character limbs found in original and enlarged review."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Opaque coverage with designed neckline and upper-thigh openings, or crop-limited shoulder/neckline."
+      },
+      "warnings": [],
+      "publish_status": "reviewed"
+    },
+    "casual1": {
+      "source_sha256": "4d0adcc39df23eb130786d6cceb8c445bd143ae623401ae490abb07f8b742d46",
+      "webp_sha256": "c8106e418cf06267d723f65c439823a5255a1d69646bce3daf7547d27099c131",
+      "observations": "Potion workshop; floral knotted shirt and denim cutoffs. Raised right arm joins shoulder and touches shelf; five fingertip shapes on raised hand, lowered hand partly folded with thumb and fingers visible. Head turns more toward viewer than the planned over-shoulder profile.",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Blended highlights and shadows along nose bridge, eyelids, cheeks and lips; fine colored facial contours; rendered fabric and hair volumes."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "partly or entirely outside crop",
+        "hands": "Visible fingers counted where separated; curled, gripping, water-covered or out-of-crop fingers not asserted as visible. Potion workshop; floral knotted shirt and denim cutoffs. Raised right arm joins shoulder and touches shelf; five fingertip shapes on raised hand, lowered hand partly folded with thumb and fingers visible. Head turns more toward viewer than the planned over-shoulder profile.",
+        "note": "No detached or extra main-character limbs found in original and enlarged review."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Opaque coverage with designed neckline and upper-thigh openings, or crop-limited shoulder/neckline."
+      },
+      "warnings": [],
+      "publish_status": "reviewed"
+    },
+    "casual2": {
+      "source_sha256": "32f159f4d6d9b0a22fc9f7b3190dbde5a24ad47ae2359eb57005495215b979f7",
+      "webp_sha256": "8a7969f435dfe1b5193530b4a5a88e95ecd78b6a69d2523d26146fd9f9080f71",
+      "observations": "Red lined swimwear at autumn water; chest-up crop. Both upper arms run from shoulders down into water and leave crop naturally; both hands and lower legs hidden by water/crop. Swim motion is subtle rather than an obvious breaststroke.",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Blended highlights and shadows along nose bridge, eyelids, cheeks and lips; fine colored facial contours; rendered fabric and hair volumes."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "partly or entirely outside crop",
+        "hands": "Visible fingers counted where separated; curled, gripping, water-covered or out-of-crop fingers not asserted as visible. Red lined swimwear at autumn water; chest-up crop. Both upper arms run from shoulders down into water and leave crop naturally; both hands and lower legs hidden by water/crop. Swim motion is subtle rather than an obvious breaststroke.",
+        "note": "No detached or extra main-character limbs found in original and enlarged review."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Opaque coverage with designed neckline and upper-thigh openings, or crop-limited shoulder/neckline."
+      },
+      "warnings": [],
+      "publish_status": "reviewed"
+    },
+    "casual3": {
+      "source_sha256": "c3867c42a6633e8efe3a7d2db195591920fed7e87a2480652da55e8948464cd7",
+      "webp_sha256": "8b92f689216abcff9634f02ea0edb03ce4510def6d61008d993097cb42f1e9e5",
+      "observations": "Yellow short work overalls and boots in museum, dancing with an off-frame partner. Two arms connect; near open hand five fingers, far clasped fingers overlap with partner hand. Two bent booted legs visible. Camera is low as planned; main figure occupies more space than requested one-third.",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Blended highlights and shadows along nose bridge, eyelids, cheeks and lips; fine colored facial contours; rendered fabric and hair volumes."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers counted where separated; curled, gripping, water-covered or out-of-crop fingers not asserted as visible. Yellow short work overalls and boots in museum, dancing with an off-frame partner. Two arms connect; near open hand five fingers, far clasped fingers overlap with partner hand. Two bent booted legs visible. Camera is low as planned; main figure occupies more space than requested one-third.",
+        "note": "No detached or extra main-character limbs found in original and enlarged review."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Opaque coverage with designed neckline and upper-thigh openings, or crop-limited shoulder/neckline."
+      },
+      "warnings": [
+        "framing_figure_scale"
+      ],
+      "publish_status": "preserved_original_with_documented_warnings"
+    },
+    "casual4": {
+      "source_sha256": "d525d62f503d5fe9533a8983d62cc16e648871a0a4829153c3cec304931980ed",
+      "webp_sha256": "7b2d3aad2c73210843460a05564d82925da7bc290629d97e3dec3f9fcc884b80",
+      "observations": "Pink floral Kokoro-inspired cosplay, open back and obi at campus festival; one arm raised to shelf and other down. Two hands continuous; raised fingers partly foreshortened, down hand fingers overlap against skirt. Two heeled feet joined to legs. Outfit does not read literally strapless mini-dress; gaze returns toward camera instead of lowered gaze.",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Blended highlights and shadows along nose bridge, eyelids, cheeks and lips; fine colored facial contours; rendered fabric and hair volumes."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers counted where separated; curled, gripping, water-covered or out-of-crop fingers not asserted as visible. Pink floral Kokoro-inspired cosplay, open back and obi at campus festival; one arm raised to shelf and other down. Two hands continuous; raised fingers partly foreshortened, down hand fingers overlap against skirt. Two heeled feet joined to legs. Outfit does not read literally strapless mini-dress; gaze returns toward camera instead of lowered gaze.",
+        "note": "No detached or extra main-character limbs found in original and enlarged review."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Opaque coverage with designed neckline and upper-thigh openings, or crop-limited shoulder/neckline."
+      },
+      "warnings": [
+        "wardrobe_interpretation",
+        "gaze"
+      ],
+      "publish_status": "preserved_original_with_documented_warnings"
+    },
+    "casual5": {
+      "source_sha256": "ccc1c6c0bfba4843dbec3517eea880ffd7f3a90fab983009477a615b3063b722",
+      "webp_sha256": "e9a9e4931877991239de45695781a7bf5d6b4ef184d41b53463686b1f1edd909",
+      "observations": "White sculpted petal-panel top and copper bridges in orbital cupola. Ear-side hand attached through forearm and shoulder, fingertips partly tucked under hair. Far arm runs to lower crop. Expression relaxed and face matches blue hair/amber eyes. Floating is suggested by hair, but body motion is not verifiable in chest crop.",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Blended highlights and shadows along nose bridge, eyelids, cheeks and lips; fine colored facial contours; rendered fabric and hair volumes."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "partly or entirely outside crop",
+        "hands": "Visible fingers counted where separated; curled, gripping, water-covered or out-of-crop fingers not asserted as visible. White sculpted petal-panel top and copper bridges in orbital cupola. Ear-side hand attached through forearm and shoulder, fingertips partly tucked under hair. Far arm runs to lower crop. Expression relaxed and face matches blue hair/amber eyes. Floating is suggested by hair, but body motion is not verifiable in chest crop.",
+        "note": "No detached or extra main-character limbs found in original and enlarged review."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Opaque coverage with designed neckline and upper-thigh openings, or crop-limited shoulder/neckline."
+      },
+      "warnings": [],
+      "publish_status": "reviewed"
+    },
+    "casual6": {
+      "source_sha256": "e90a05536995ac39090264172bacf49f3720a1c3730eb1b76b207075c041a7c5",
+      "webp_sha256": "7d2ca1ffa3ac820ec0197a908971ee4d96a1ef156f6ea32b6c7d0648df2a205d",
+      "observations": "Golden-hour tidal cove with giant spiral fossil and railing. Both arms continuous, open indicating hand five digits, rail hand partly curled. Two legs and sandaled feet visible. Event and fossil read, though figure exceeds planned one-third frame; pose is closer to presentation than discovery mid-step.",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Blended highlights and shadows along nose bridge, eyelids, cheeks and lips; fine colored facial contours; rendered fabric and hair volumes."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers counted where separated; curled, gripping, water-covered or out-of-crop fingers not asserted as visible. Golden-hour tidal cove with giant spiral fossil and railing. Both arms continuous, open indicating hand five digits, rail hand partly curled. Two legs and sandaled feet visible. Event and fossil read, though figure exceeds planned one-third frame; pose is closer to presentation than discovery mid-step.",
+        "note": "No detached or extra main-character limbs found in original and enlarged review."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Opaque coverage with designed neckline and upper-thigh openings, or crop-limited shoulder/neckline."
+      },
+      "warnings": [
+        "framing_figure_scale",
+        "action_less_dynamic"
+      ],
+      "publish_status": "preserved_original_with_documented_warnings"
+    },
+    "casual7": {
+      "source_sha256": "c06ed50c50e4cc91cbcac4a8815f2e5e14582ddaa66a3c80891f66d3e093955d",
+      "webp_sha256": "c6617b376bb8f2fd900dcc1aac765d7f8a1f2e8df4048a9b0e51694845dec037",
+      "observations": "Broken trolley handle and rolling flotation rings at rescue station. Right hand grips broken bar, fingers partly occluded; left extended hand has five visible digit shapes. Both arms continuous; two legs and sandaled feet continuous. Ring under foot, far attendant also reacts. Figure exceeds requested one-third.",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Blended highlights and shadows along nose bridge, eyelids, cheeks and lips; fine colored facial contours; rendered fabric and hair volumes."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers counted where separated; curled, gripping, water-covered or out-of-crop fingers not asserted as visible. Broken trolley handle and rolling flotation rings at rescue station. Right hand grips broken bar, fingers partly occluded; left extended hand has five visible digit shapes. Both arms continuous; two legs and sandaled feet continuous. Ring under foot, far attendant also reacts. Figure exceeds requested one-third.",
+        "note": "No detached or extra main-character limbs found in original and enlarged review."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Opaque coverage with designed neckline and upper-thigh openings, or crop-limited shoulder/neckline."
+      },
+      "warnings": [
+        "framing_figure_scale"
+      ],
+      "publish_status": "preserved_original_with_documented_warnings"
+    },
+    "casual8": {
+      "source_sha256": "4ca987cfbab3421eebbb2008b6c3ab05ed8e92c6abe4ca7ff53ff14a6927c6dd",
+      "webp_sha256": "457d156b37088bfa058d8a22eeaa62d8e41591619248d1eac0e5f63695e3b074",
+      "observations": "Armaldo costume on carousel horse; blue/gold panels and red head spikes, amber eyes and twin curls. Two gloved arms connect, one wraps fingers around pole and one curls over reins. Lower body cropped; legs not countable fully. Material remains armored instead of clearly textile costume; record this carryover warning.",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Blended highlights and shadows along nose bridge, eyelids, cheeks and lips; fine colored facial contours; rendered fabric and hair volumes."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "partly or entirely outside crop",
+        "hands": "Visible fingers counted where separated; curled, gripping, water-covered or out-of-crop fingers not asserted as visible. Armaldo costume on carousel horse; blue/gold panels and red head spikes, amber eyes and twin curls. Two gloved arms connect, one wraps fingers around pole and one curls over reins. Lower body cropped; legs not countable fully. Material remains armored instead of clearly textile costume; record this carryover warning.",
+        "note": "No detached or extra main-character limbs found in original and enlarged review."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Opaque coverage with designed neckline and upper-thigh openings, or crop-limited shoulder/neckline."
+      },
+      "warnings": [
+        "armored_material_carryover"
+      ],
+      "publish_status": "preserved_original_with_documented_warnings"
+    },
+    "casual9": {
+      "source_sha256": "cb7d2b933f7655f518bc427c0bc39412a9fe6cfdbd659f289bce9e26b1c106a0",
+      "webp_sha256": "320e77af5fbe5d30f080daf9c1f2009de2a7a2ed9709de0b0fae384cdd795fe4",
+      "observations": "Lavender opaque satin lingerie-inspired bodysuit with jewel chains at caravan lake night. One hand near cheek, the other on hip; both connect continuously, fingers overlap naturally, no detached hands. Lower legs outside square crop. One strap slightly lowered; no transparent chest or pelvis.",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Blended highlights and shadows along nose bridge, eyelids, cheeks and lips; fine colored facial contours; rendered fabric and hair volumes."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "partly or entirely outside crop",
+        "hands": "Visible fingers counted where separated; curled, gripping, water-covered or out-of-crop fingers not asserted as visible. Lavender opaque satin lingerie-inspired bodysuit with jewel chains at caravan lake night. One hand near cheek, the other on hip; both connect continuously, fingers overlap naturally, no detached hands. Lower legs outside square crop. One strap slightly lowered; no transparent chest or pelvis.",
+        "note": "No detached or extra main-character limbs found in original and enlarged review."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Opaque coverage with designed neckline and upper-thigh openings, or crop-limited shoulder/neckline."
+      },
+      "warnings": [],
+      "publish_status": "reviewed"
+    },
+    "casual10": {
+      "source_sha256": "937274d093db55b12a52606dcb9433e112a32a8111759d8feb848299feff189d",
+      "webp_sha256": "85e0d56e7c2430cee98dd2921defe752899e07050fe7e09a3aeaf7b437c55b06",
+      "observations": "Brown uniform-inspired event costume in fantasy guild; jumping at payout machine. Two raised fist arms connect continuously; closed fists hide fingertips. Two bent legs with boots connected; no extra limbs. Wide view includes payout receipts and startled background patrons. Face smaller but blue curls and amber eyes remain.",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Blended highlights and shadows along nose bridge, eyelids, cheeks and lips; fine colored facial contours; rendered fabric and hair volumes."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers counted where separated; curled, gripping, water-covered or out-of-crop fingers not asserted as visible. Brown uniform-inspired event costume in fantasy guild; jumping at payout machine. Two raised fist arms connect continuously; closed fists hide fingertips. Two bent legs with boots connected; no extra limbs. Wide view includes payout receipts and startled background patrons. Face smaller but blue curls and amber eyes remain.",
+        "note": "No detached or extra main-character limbs found in original and enlarged review."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Opaque coverage with designed neckline and upper-thigh openings, or crop-limited shoulder/neckline."
+      },
+      "warnings": [],
+      "publish_status": "reviewed"
+    },
+    "casual90": {
+      "source_sha256": "e462c8e602f9f081dcb80e3ac06d0a7d706eabcc3aaeca9567983d9b718b8373",
+      "webp_sha256": "31585a4291001672fe78ec28591e1c458549be423d43acb9034fa41547a4b4ea",
+      "observations": "Chief excavator at roped pit; cropped vest, top, shorts and tool belt; right hand on hip, left at ear. Both upper arms and forearms continuous; hip hand five digit shapes and ear hand partially hidden by hair. Two upper legs visible, boots partly beyond square crop. Face and hair identity retained.",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Blended highlights and shadows along nose bridge, eyelids, cheeks and lips; fine colored facial contours; rendered fabric and hair volumes."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "partly or entirely outside crop",
+        "hands": "Visible fingers counted where separated; curled, gripping, water-covered or out-of-crop fingers not asserted as visible. Chief excavator at roped pit; cropped vest, top, shorts and tool belt; right hand on hip, left at ear. Both upper arms and forearms continuous; hip hand five digit shapes and ear hand partially hidden by hair. Two upper legs visible, boots partly beyond square crop. Face and hair identity retained.",
+        "note": "No detached or extra main-character limbs found in original and enlarged review."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Opaque coverage with designed neckline and upper-thigh openings, or crop-limited shoulder/neckline."
+      },
+      "warnings": [],
+      "publish_status": "reviewed"
+    }
+  }
+}
