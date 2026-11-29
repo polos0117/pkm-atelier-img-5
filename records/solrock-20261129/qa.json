@@ -1,0 +1,166 @@
+{
+  "card": "솔록",
+  "reference_selection": 2,
+  "regenerated": false,
+  "tool": "built-in image_gen",
+  "anatomy_tool": "unavailable: mediapipe not installed",
+  "visual_review": "original full images and composite detail crop reviewed",
+  "cuts": {
+    "light": {
+      "visual_note": "경장 2번 선택. 전신 머리·부츠 포함, 양팔·양다리 연결, 한 손 펼침과 다른 손 주먹. 굵은 어깨·다리 장갑과 태양 돌기, 적색 눈·주황/분홍 머리.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands checked; occluded fingers and out-of-frame limbs not inferred",
+        "overlay_checked": false,
+        "note": "경장 2번 선택. 전신 머리·부츠 포함, 양팔·양다리 연결, 한 손 펼침과 다른 손 주먹. 굵은 어깨·다리 장갑과 태양 돌기, 적색 눈·주황/분홍 머리."
+      },
+      "disposition": "preserved; no regeneration"
+    },
+    "casual1": {
+      "visual_note": "모자·고글·은회색 비행복 상체, 얼굴 근접과 V 사인. V 손 다섯 손가락 구조 확인; 반대 팔은 프레임 아래. 기존 얼굴·눈색 유지.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands checked; occluded fingers and out-of-frame limbs not inferred",
+        "overlay_checked": false,
+        "note": "모자·고글·은회색 비행복 상체, 얼굴 근접과 V 사인. V 손 다섯 손가락 구조 확인; 반대 팔은 프레임 아래. 기존 얼굴·눈색 유지."
+      },
+      "disposition": "preserved; no regeneration"
+    },
+    "casual2": {
+      "visual_note": "설원 보드 위 서서 균형 잡기, 양팔 양손 확장, 두 다리·두 부츠가 보드에 연결. 의상과 설원 배경 구별.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands checked; occluded fingers and out-of-frame limbs not inferred",
+        "overlay_checked": false,
+        "note": "설원 보드 위 서서 균형 잡기, 양팔 양손 확장, 두 다리·두 부츠가 보드에 연결. 의상과 설원 배경 구별."
+      },
+      "disposition": "preserved; no regeneration"
+    },
+    "casual3": {
+      "visual_note": "오락실에서 한 손 동전 집기, 반대 팔은 프레임 아래. 금색 비늘 의상·물방울. 요청한 몸 측면보다 앞 3/4에 가까움; 보존.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands checked; occluded fingers and out-of-frame limbs not inferred",
+        "overlay_checked": false,
+        "note": "오락실에서 한 손 동전 집기, 반대 팔은 프레임 아래. 금색 비늘 의상·물방울. 요청한 몸 측면보다 앞 3/4에 가까움; 보존."
+      },
+      "disposition": "preserved; no regeneration"
+    },
+    "casual4": {
+      "visual_note": "라일락 코르셋·부두 앉기·정사각. 두 다리와 가까운 팔 연결; 먼 팔 일부 가림. 계획 뒤 3/4보다 앞 3/4로 돌아옴; 얼굴은 옆모습. 구도 편차 보존.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands checked; occluded fingers and out-of-frame limbs not inferred",
+        "overlay_checked": false,
+        "note": "라일락 코르셋·부두 앉기·정사각. 두 다리와 가까운 팔 연결; 먼 팔 일부 가림. 계획 뒤 3/4보다 앞 3/4로 돌아옴; 얼굴은 옆모습. 구도 편차 보존."
+      },
+      "disposition": "preserved; no regeneration"
+    },
+    "casual5": {
+      "visual_note": "검정 니트 하야부사 코스프레·팝콘. 한 팔 머리 뒤 연결, 다른 손 팝콘 통 붙잡기. 뒤쪽 손 머리에 가려짐, 추가 팔 없음.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands checked; occluded fingers and out-of-frame limbs not inferred",
+        "overlay_checked": false,
+        "note": "검정 니트 하야부사 코스프레·팝콘. 한 팔 머리 뒤 연결, 다른 손 팝콘 통 붙잡기. 뒤쪽 손 머리에 가려짐, 추가 팔 없음."
+      },
+      "disposition": "preserved; no regeneration"
+    },
+    "casual6": {
+      "visual_note": "페리 갑판·녹색 자유 설계 수영복. 양팔이 각각 난간에 닿고 손은 연결; 발은 프레임 밖. 발돋움은 크롭상 확인 불가, 난간으로 허리와 허벅지 드러남.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands checked; occluded fingers and out-of-frame limbs not inferred",
+        "overlay_checked": false,
+        "note": "페리 갑판·녹색 자유 설계 수영복. 양팔이 각각 난간에 닿고 손은 연결; 발은 프레임 밖. 발돋움은 크롭상 확인 불가, 난간으로 허리와 허벅지 드러남."
+      },
+      "disposition": "preserved; no regeneration"
+    },
+    "casual7": {
+      "visual_note": "가로 3:2 야시장 태양 코스튬 전신. 두 팔·두 다리, 장갑 낀 두 손 이완. 계획보다 인물이 프레임에서 큼; 보존.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands checked; occluded fingers and out-of-frame limbs not inferred",
+        "overlay_checked": false,
+        "note": "가로 3:2 야시장 태양 코스튬 전신. 두 팔·두 다리, 장갑 낀 두 손 이완. 계획보다 인물이 프레임에서 큼; 보존."
+      },
+      "disposition": "preserved; no regeneration"
+    },
+    "casual8": {
+      "visual_note": "숲 갈림길 크림색 이벤트 의상. 한 검지 입술 근처, 나머지 손가락 접힘; 반대 팔은 프레임 아래 연결. 얼굴·머리 유지.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands checked; occluded fingers and out-of-frame limbs not inferred",
+        "overlay_checked": false,
+        "note": "숲 갈림길 크림색 이벤트 의상. 한 검지 입술 근처, 나머지 손가락 접힘; 반대 팔은 프레임 아래 연결. 얼굴·머리 유지."
+      },
+      "disposition": "preserved; no regeneration"
+    },
+    "casual9": {
+      "visual_note": "정사각 발굴지 무릎 자세, 장미색 모노키니와 열린 셔츠. 양팔 손이 각각 무릎·땅에 연결, 다리는 접혀 발 가림. 계획의 측면보다 앞 3/4에 가까움; 보존.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands checked; occluded fingers and out-of-frame limbs not inferred",
+        "overlay_checked": false,
+        "note": "정사각 발굴지 무릎 자세, 장미색 모노키니와 열린 셔츠. 양팔 손이 각각 무릎·땅에 연결, 다리는 접혀 발 가림. 계획의 측면보다 앞 3/4에 가까움; 보존."
+      },
+      "disposition": "preserved; no regeneration"
+    },
+    "casual10": {
+      "visual_note": "여관 앉아 식사. 한 손 숟가락, 다른 손 테이블 위, 양팔 어깨에 연결, 두 허벅지 보이고 발은 크롭 밖. 자유 의상과 식사 행동 확인.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands checked; occluded fingers and out-of-frame limbs not inferred",
+        "overlay_checked": false,
+        "note": "여관 앉아 식사. 한 손 숟가락, 다른 손 테이블 위, 양팔 어깨에 연결, 두 허벅지 보이고 발은 크롭 밖. 자유 의상과 식사 행동 확인."
+      },
+      "disposition": "preserved; no regeneration"
+    },
+    "casual90": {
+      "visual_note": "세탁 바구니를 한 손에 들고 걷기. 반대 손 자연스럽게 내림. 양팔·양다리·발 연결, 양 발가락 다섯, 비·바구니·짧은 작업복. 배경 솔록 별도 개체는 인물 몸과 분리.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands checked; occluded fingers and out-of-frame limbs not inferred",
+        "overlay_checked": false,
+        "note": "세탁 바구니를 한 손에 들고 걷기. 반대 손 자연스럽게 내림. 양팔·양다리·발 연결, 양 발가락 다섯, 비·바구니·짧은 작업복. 배경 솔록 별도 개체는 인물 몸과 분리."
+      },
+      "disposition": "preserved; no regeneration"
+    }
+  }
+}
