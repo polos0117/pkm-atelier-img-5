@@ -1,0 +1,28 @@
+{
+  "source_commit": "3cbd5a7be0a871c79c7917c8f95559ec52cdc1cd",
+  "reason": "Current casual-own.json contains a truncation marker and is invalid JSON. Use last verified intact source locally for generation only.",
+  "entry": {
+    "root": {
+      "ko": "어떤 곳에서도 살아남는다 — 가재 요리 식당",
+      "from": "trait"
+    },
+    "mode": "same_job",
+    "line": "가재군",
+    "worlds": {
+      "all": {
+        "job_ko": "가재 요리 셰프",
+        "base": "pw_workshop",
+        "place": "a seafood boil restaurant — a steaming pot, red checkered tables, a hanging net",
+        "activity": "she is the head chef perched on a stool, trimming herbs on the table for the next pot",
+        "preset": "bench_fix",
+        "outfit": {
+          "bold": "a seafood cook look fitted to her body — a short bib apron over a cropped top and short shorts, bare midriff and legs, a dark crimson neckerchief",
+          "moderate": "a seafood cook look — a bib apron over a short-sleeved top and knee-length shorts, a dark crimson neckerchief",
+          "low": "a seafood cook look — a bib apron over a long-sleeved top and long trousers, a dark crimson neckerchief"
+        },
+        "use": "tool_fix"
+      }
+    }
+  },
+  "remote_changed": false
+}

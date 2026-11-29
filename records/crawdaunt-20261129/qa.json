@@ -1,0 +1,224 @@
+{
+  "light": {
+    "style_25d": {
+      "result": "pass",
+      "evidence": "Blended shadows on nose, cheeks, lips and jaw, fine colored contours, strand highlights, dimensional clothing."
+    },
+    "identity": "Red hair with black accents, red eyes and reference face retained.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "issue": "ok",
+      "arms": "two, including occluded or cropped far arm as noted",
+      "legs": "two where included; absent in close crops",
+      "hands": "Raised hand: five separated fingers visible; lowered loose fist partly hides fingers. Both forearms attach to their shoulders.",
+      "overlay_checked": false,
+      "note": "Visual inspection at full image size; obscured fingers are not asserted as counted."
+    },
+    "deviations": [
+      "Chest opening and red enamel extend beyond the prescribed shoulder/thigh-only exposure and blue-white palette. User selected this result; preserved."
+    ]
+  },
+  "casual1": {
+    "style_25d": {
+      "result": "pass",
+      "evidence": "Blended shadows on nose, cheeks, lips and jaw, fine colored contours, strand highlights, dimensional clothing."
+    },
+    "identity": "Red hair with black accents, red eyes and reference face retained.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "issue": "ok",
+      "arms": "two, including occluded or cropped far arm as noted",
+      "legs": "two where included; absent in close crops",
+      "hands": "Umbrella grip hides curled fingers; near wrist and forearm continuous. Far lowered hand partly visible beside thigh.",
+      "overlay_checked": false,
+      "note": "Visual inspection at full image size; obscured fingers are not asserted as counted."
+    },
+    "deviations": [
+      "Reference star ornament retained despite wardrobe instruction. Pose shows more chest rotation than the planned look-back."
+    ]
+  },
+  "casual2": {
+    "style_25d": {
+      "result": "pass",
+      "evidence": "Blended shadows on nose, cheeks, lips and jaw, fine colored contours, strand highlights, dimensional clothing."
+    },
+    "identity": "Red hair with black accents, red eyes and reference face retained.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "issue": "ok",
+      "arms": "two, including occluded or cropped far arm as noted",
+      "legs": "two where included; absent in close crops",
+      "hands": "Raised hand has extended fingers against box; other lowered hand partly hidden by garment. Two arms connect to shoulders.",
+      "overlay_checked": false,
+      "note": "Visual inspection at full image size; obscured fingers are not asserted as counted."
+    },
+    "deviations": [
+      "Top rendered with straps rather than a tube neckline; cardigan tied at waist."
+    ]
+  },
+  "casual3": {
+    "style_25d": {
+      "result": "pass",
+      "evidence": "Blended shadows on nose, cheeks, lips and jaw, fine colored contours, strand highlights, dimensional clothing."
+    },
+    "identity": "Red hair with black accents, red eyes and reference face retained.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "issue": "ok",
+      "arms": "two, including occluded or cropped far arm as noted",
+      "legs": "two where included; absent in close crops",
+      "hands": "Near hand on seat has five digits, several overlapping in perspective; far arm obscured by torso/crop.",
+      "overlay_checked": false,
+      "note": "Visual inspection at full image size; obscured fingers are not asserted as counted."
+    },
+    "deviations": [
+      "Costume has hard forearm guards and a tail-like skirt accessory; image preserved."
+    ]
+  },
+  "casual4": {
+    "style_25d": {
+      "result": "pass",
+      "evidence": "Blended shadows on nose, cheeks, lips and jaw, fine colored contours, strand highlights, dimensional clothing."
+    },
+    "identity": "Red hair with black accents, red eyes and reference face retained.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "issue": "ok",
+      "arms": "two, including occluded or cropped far arm as noted",
+      "legs": "two where included; absent in close crops",
+      "hands": "Bench hand has five visible digits. Buckle hand has partly curled fingers; thumb and fingertips partly overlap strap.",
+      "overlay_checked": false,
+      "note": "Visual inspection at full image size; obscured fingers are not asserted as counted."
+    },
+    "deviations": []
+  },
+  "casual5": {
+    "style_25d": {
+      "result": "pass",
+      "evidence": "Blended shadows on nose, cheeks, lips and jaw, fine colored contours, strand highlights, dimensional clothing."
+    },
+    "identity": "Red hair with black accents, red eyes and reference face retained.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "issue": "ok",
+      "arms": "two, including occluded or cropped far arm as noted",
+      "legs": "two where included; absent in close crops",
+      "hands": "Match-holding grip partly hides fingers; opposite hand supports lantern base with overlapping fingertips. Both arms visible.",
+      "overlay_checked": false,
+      "note": "Visual inspection at full image size; obscured fingers are not asserted as counted."
+    },
+    "deviations": [
+      "Black-and-white maid palette rendered as warm cream/brown."
+    ]
+  },
+  "casual6": {
+    "style_25d": {
+      "result": "pass",
+      "evidence": "Blended shadows on nose, cheeks, lips and jaw, fine colored contours, strand highlights, dimensional clothing."
+    },
+    "identity": "Red hair with black accents, red eyes and reference face retained.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "issue": "ok",
+      "arms": "two, including occluded or cropped far arm as noted",
+      "legs": "two where included; absent in close crops",
+      "hands": "Cheek-resting hand fingers partly overlap face and hair; opposite arm continues below crop.",
+      "overlay_checked": false,
+      "note": "Visual inspection at full image size; obscured fingers are not asserted as counted."
+    },
+    "deviations": [
+      "Only upper ski-suit area visible within chosen close crop."
+    ]
+  },
+  "casual7": {
+    "style_25d": {
+      "result": "pass",
+      "evidence": "Blended shadows on nose, cheeks, lips and jaw, fine colored contours, strand highlights, dimensional clothing."
+    },
+    "identity": "Red hair with black accents, red eyes and reference face retained.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "issue": "ok",
+      "arms": "two, including occluded or cropped far arm as noted",
+      "legs": "two where included; absent in close crops",
+      "hands": "V-sign hand has five digits including curled fingers and thumb; far arm continues below frame.",
+      "overlay_checked": false,
+      "note": "Visual inspection at full image size; obscured fingers are not asserted as counted."
+    },
+    "deviations": [
+      "Close framing limits the full swimsuit silhouette; cosplay is indicated by green/yellow/black costume and wristband."
+    ]
+  },
+  "casual8": {
+    "style_25d": {
+      "result": "pass",
+      "evidence": "Blended shadows on nose, cheeks, lips and jaw, fine colored contours, strand highlights, dimensional clothing."
+    },
+    "identity": "Red hair with black accents, red eyes and reference face retained.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "issue": "ok",
+      "arms": "two, including occluded or cropped far arm as noted",
+      "legs": "two where included; absent in close crops",
+      "hands": "Near palm against wall has fingers together; thumb partly hidden by palm angle. Far arm outside crop.",
+      "overlay_checked": false,
+      "note": "Visual inspection at full image size; obscured fingers are not asserted as counted."
+    },
+    "deviations": [
+      "Profile framing follows plan; near arm visible, far arm outside crop."
+    ]
+  },
+  "casual9": {
+    "style_25d": {
+      "result": "pass",
+      "evidence": "Blended shadows on nose, cheeks, lips and jaw, fine colored contours, strand highlights, dimensional clothing."
+    },
+    "identity": "Red hair with black accents, red eyes and reference face retained.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "issue": "ok",
+      "arms": "two, including occluded or cropped far arm as noted",
+      "legs": "two where included; absent in close crops",
+      "hands": "Grounded hand shows five fingers, thumb partially overlapped; head-support hand partly hidden by hair/cheek.",
+      "overlay_checked": false,
+      "note": "Visual inspection at full image size; obscured fingers are not asserted as counted."
+    },
+    "deviations": []
+  },
+  "casual10": {
+    "style_25d": {
+      "result": "pass",
+      "evidence": "Blended shadows on nose, cheeks, lips and jaw, fine colored contours, strand highlights, dimensional clothing."
+    },
+    "identity": "Red hair with black accents, red eyes and reference face retained.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "issue": "ok",
+      "arms": "two, including occluded or cropped far arm as noted",
+      "legs": "two where included; absent in close crops",
+      "hands": "Striker grip obscures portions of fingers; resting hand has five visible digits. Both shoulders connect continuously to arms.",
+      "overlay_checked": false,
+      "note": "Visual inspection at full image size; obscured fingers are not asserted as counted."
+    },
+    "deviations": []
+  },
+  "casual90": {
+    "style_25d": {
+      "result": "pass",
+      "evidence": "Blended shadows on nose, cheeks, lips and jaw, fine colored contours, strand highlights, dimensional clothing."
+    },
+    "identity": "Red hair with black accents, red eyes and reference face retained.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "issue": "ok",
+      "arms": "two, including occluded or cropped far arm as noted",
+      "legs": "two where included; absent in close crops",
+      "hands": "Screwdriver grip hides some digits; stabilizing hand has curved fingers around device. No extra hand visible.",
+      "overlay_checked": false,
+      "note": "Visual inspection at full image size; obscured fingers are not asserted as counted."
+    },
+    "deviations": [
+      "Restaurant and chef outfit match the own-job theme. Generic tool_fix preset caused a screwdriver and mechanical device instead of herb trimming. This scene mismatch is disclosed and preserved without regeneration."
+    ]
+  }
+}
