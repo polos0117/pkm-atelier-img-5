@@ -1,0 +1,36 @@
+{
+  "card": "미꾸리",
+  "slot": "casual90",
+  "style": "anime_25d_gloss",
+  "job": "진흙 스파 견습",
+  "reason": "Complete previously omitted required own cut; fix incompatible pocket_look preset to stand_hold_full",
+  "reference": "img/미꾸리_light_anime_25d_gloss_f.webp",
+  "generation": {
+    "tool": "image_gen",
+    "own": {
+      "level": "bold",
+      "tries": 1,
+      "blocked": []
+    }
+  },
+  "source_sha256": "2009880c5efd05690b3afe00e9677343895f0219c09313e6daa8d8eee73efe6f",
+  "file": "미꾸리_anime_25d_gloss_f_casual90.webp",
+  "size": [
+    1024,
+    1536
+  ],
+  "sha256": "527b9168c90316b550fde33d1979895309689213efe13c9473e7d178cdc389a9",
+  "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Right fingers partly occluded by bowl; left hand rests on hip. Both wrists connected naturally.",
+    "overlay_checked": false,
+    "note": "Visual inspection: two connected arms and legs, normal wrists, both feet inside frame."
+  },
+  "deviations": [
+    "Gaze into bowl follows scene note instead of camera gaze line. Preserved without regeneration."
+  ],
+  "regeneration": false
+}

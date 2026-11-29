@@ -1,0 +1,48 @@
+{
+ "session": "barboach90-20261129",
+ "planner": "tools/casual-plan.cjs",
+ "characters": [
+  {
+   "card": "미꾸리",
+   "species": "barboach-20261129",
+   "own_only": true,
+   "cuts": [
+    {
+     "treeV": 2,
+     "era": "in_pokemon",
+     "place": "pw_workshop",
+     "ofam": "everyday",
+     "prop": "0",
+     "ownProp": "a bowl of mud mask",
+     "preset": "stand_hold_full",
+     "use": "sig_hold",
+     "posture": "stand",
+     "support": "none",
+     "frame": "full_body",
+     "body": "front_3q",
+     "head": "with_body",
+     "camera": "eye",
+     "right": "prop",
+     "left": "hip",
+     "legs": "contrapposto",
+     "gaze": "camera",
+     "time": "golden",
+     "light": "top",
+     "spot": "right_third",
+     "depth": "layered",
+     "own": "all",
+     "placeText": "a mud spa room — clay tubs, towel racks, warm lamps",
+     "scene": "she is a trainee therapist with one hand on her hip, looking into a bowl of mud mask",
+     "outfit": "a spa therapist look fitted to her body — a short wrap-style spa robe over a bandeau and short shorts, bare shoulders and legs, hair up, a thin brown hair band",
+     "job_ko": "진흙 스파 견습",
+     "cut": 90,
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+     },
+     "aspect": "2:3"
+    }
+   ]
+  }
+ ]
+}
