@@ -1,0 +1,38 @@
+{
+  "card": "아노딥스",
+  "style": "anime_25d_gloss",
+  "status": "casual_generation",
+  "candidates": [
+    {
+      "number": 1,
+      "source": "/workspace/scratch/0b784dbf0c09/generated_images/exec-a9e57c80-0a9b-4b3d-aaaa-bd0364e2596f.png",
+      "sha256": "494c4d265e3ff1b3c4c132b71e405d0823ea0e5219c77bb7784cf8c30568423d",
+      "design": "base",
+      "prompt": "light-prompt.txt"
+    },
+    {
+      "number": 2,
+      "source": "/workspace/scratch/0b784dbf0c09/generated_images/exec-ca04c7aa-c37a-46da-b393-437173c68801.png",
+      "sha256": "07dd59ee46bd395e58a5cf2c401f6bde0976c81f94be9c16740872d9dc5a30f2",
+      "design": "base",
+      "prompt": "light-prompt.txt"
+    },
+    {
+      "number": 3,
+      "source": "/workspace/scratch/0b784dbf0c09/generated_images/exec-5b5df5e2-d3f0-4994-a8ba-fddc40f18144.png",
+      "sha256": "765908f40403e540ec1f479186e14cb66479181047bd7216e2aea08e8fb3a82b",
+      "design": "gpt_free",
+      "prompt": "candidate3-prompt.txt"
+    },
+    {
+      "number": 4,
+      "source": "/workspace/scratch/0b784dbf0c09/generated_images/exec-e2e0b1dc-a2a7-48b0-9799-d9afbaff894f.png",
+      "sha256": "f08018f6599e18b41d8fd1df3b84451530766c158e0740b8a271a8cee97861a6",
+      "design": "gpt_free",
+      "prompt": "candidate4-prompt.txt"
+    }
+  ],
+  "generated_count": 4,
+  "regenerations": 0,
+  "selected": 4
+}

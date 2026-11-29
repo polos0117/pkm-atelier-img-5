@@ -1,0 +1,72 @@
+{
+  "selected_candidate": 4,
+  "status": "ready",
+  "slots": {
+    "casual1": {
+      "sha256": "737dda26a09ec9b47baa768d5dd41527f71f04e6e653d3e74618d8f4250495dd",
+      "same_as_generator": true,
+      "authorized_exception": null,
+      "status": "ready"
+    },
+    "casual2": {
+      "sha256": "fead902f4b00d9e1f779ab7c1466c3275363fdbbdbce08c0b859e5616855820b",
+      "same_as_generator": true,
+      "authorized_exception": null,
+      "status": "ready"
+    },
+    "casual3": {
+      "sha256": "0c5ca9448260e9fbf944917c1dad7f36eec3c5e25da02e2c6041d328c10aac87",
+      "same_as_generator": false,
+      "authorized_exception": "free outfit/scene specified by generator",
+      "status": "ready"
+    },
+    "casual4": {
+      "sha256": "1f3f65233678809b76b027c5e229a88ac964aa49195f644d6d7186adfd345941",
+      "same_as_generator": true,
+      "authorized_exception": null,
+      "status": "ready"
+    },
+    "casual5": {
+      "sha256": "85eeb0b964dc7d074c01a47b16e75969c476fe29b6d04c136725b2ca3edf82a5",
+      "same_as_generator": true,
+      "authorized_exception": null,
+      "status": "ready"
+    },
+    "casual6": {
+      "sha256": "49db9f9063b868cca793299d3b860b0944c2401e859bee1a781f9beb846dd44d",
+      "same_as_generator": false,
+      "authorized_exception": "free outfit/scene specified by generator",
+      "status": "ready"
+    },
+    "casual7": {
+      "sha256": "1a9b4382967dfcacbc9e5de1bb5d0a6d1e4465ce9a7d89c8c671bf14ae4fd38d",
+      "same_as_generator": true,
+      "authorized_exception": null,
+      "status": "ready"
+    },
+    "casual8": {
+      "sha256": "25576798f67a362b8ccfec8b2f6e33464598c21bfc1b78b5f4efc4cc30ba8d85",
+      "same_as_generator": false,
+      "authorized_exception": "free outfit/scene specified by generator",
+      "status": "ready"
+    },
+    "casual9": {
+      "sha256": "0a3fadb16267f176f4e837613fd7fdb6c6ae0100c3699cc72f516f867d7ffd67",
+      "same_as_generator": true,
+      "authorized_exception": null,
+      "status": "ready"
+    },
+    "casual10": {
+      "sha256": "d870282fc3195272f9c92749811f74e5e3e2277e0210aecf7ab54736baa65381",
+      "same_as_generator": true,
+      "authorized_exception": null,
+      "status": "ready"
+    },
+    "casual90": {
+      "sha256": "c9f3f4f13cd996b8d0e9901e8053f8ff64e3d5551d7a3da4078a127af9d80009",
+      "same_as_generator": true,
+      "authorized_exception": null,
+      "status": "ready"
+    }
+  }
+}
