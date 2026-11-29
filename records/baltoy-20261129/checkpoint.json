@@ -1,0 +1,40 @@
+{
+ "card": "오뚝군",
+ "style": "anime_25d_gloss",
+ "selected_candidate": 2,
+ "status": "generated; pending remote publication and automatic registration",
+ "generated": 12,
+ "requested": 12,
+ "casual_slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  90
+ ],
+ "anchor": {
+  "slot": "light",
+  "file": "img/오뚝군_light_anime_25d_gloss_f.webp",
+  "source_sha256": "1facf92d091eb0f315aafe81d2c4418358bc274f2771ecd40261dac062ea0ba9",
+  "sha256": "42ac77fd72d9f774b2f4e7b3182c72bf3535863589f317f553555b8546efcf03",
+  "size": [
+   1024,
+   1536
+  ],
+  "format": "WEBP",
+  "quality": 85,
+  "method": 6,
+  "submitted_sha256": "c76fd8ee6e2f4f511ad144c3fa9f99c673fa4d7de96b41dc1d13fb257fa38b1b",
+  "submitted_same": true,
+  "allowed_fill": false
+ },
+ "no_regeneration": true,
+ "existing_glossy_promo": "preserved",
+ "planning_note": "Original new-style plan uses standard planBatch with historical old-style Baltoy entry excluded; history/recent metadata retained for comparison. casual-own data read from last valid git revision 3cbd5a7 locally, no code-data upload."
+}
