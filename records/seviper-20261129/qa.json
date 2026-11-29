@@ -1,0 +1,250 @@
+{
+  "card": "세비퍼",
+  "style": "anime_25d_gloss",
+  "selected_mecha": 1,
+  "mecha_generated": 4,
+  "mecha_published": 1,
+  "casual_generated": 11,
+  "regenerations": 0,
+  "skipped": [],
+  "comparison": {
+    "recent_settings": [
+      "zangoose-20261129",
+      "altaria-20261129",
+      "swablu-20261129"
+    ],
+    "recent_images_downloaded": false,
+    "limitation": "Recent UI/plan metadata compared; no other-character image archive copied or downloaded under sparse task scope."
+  },
+  "anatomy_tool": "unavailable: mediapipe not installed; visual inspection used as permitted",
+  "cuts": {
+    "light": {
+      "note": "Complete standing armored figure. Two gloved hands are attached to forearms; two legs and boots readable. Selected candidate 1 preserved.",
+      "face_identity": "Same long purple-black braid with gold streak, grey-lavender eyes, deep brown skin and angular anime face; expression and camera variation retained as observed.",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Softly painted nose bridge, cheek and chin gradients; colored soft facial outlines and rendered lips, not a single flat cel shadow; dimensional fabric and armor."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "method": "visual",
+        "tool": "unavailable: mediapipe not installed; visual inspection used as permitted",
+        "note": "Complete standing armored figure. Two gloved hands are attached to forearms; two legs and boots readable. Selected candidate 1 preserved."
+      },
+      "decision": "preserve generated image without regeneration",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "casual1": {
+      "note": "Yellow toga at parked aircraft cockpit, shoulders and face in close crop. Both forearms leave the bottom edge and hands are outside crop; no detached hand. Eye direction and crop differ mildly from plan.",
+      "face_identity": "Same long purple-black braid with gold streak, grey-lavender eyes, deep brown skin and angular anime face; expression and camera variation retained as observed.",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Softly painted nose bridge, cheek and chin gradients; colored soft facial outlines and rendered lips, not a single flat cel shadow; dimensional fabric and armor."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "method": "visual",
+        "tool": "unavailable: mediapipe not installed; visual inspection used as permitted",
+        "note": "Yellow toga at parked aircraft cockpit, shoulders and face in close crop. Both forearms leave the bottom edge and hands are outside crop; no detached hand. Eye direction and crop differ mildly from plan."
+      },
+      "decision": "preserve generated image without regeneration",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "casual2": {
+      "note": "Cream-pistachio folded-panel fashion at cafe. Both arms lifted, each hand holds its own side of the ear headband; elbows and wrists visible. Lower legs outside crop. Hair ornament retained.",
+      "face_identity": "Same long purple-black braid with gold streak, grey-lavender eyes, deep brown skin and angular anime face; expression and camera variation retained as observed.",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Softly painted nose bridge, cheek and chin gradients; colored soft facial outlines and rendered lips, not a single flat cel shadow; dimensional fabric and armor."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "method": "visual",
+        "tool": "unavailable: mediapipe not installed; visual inspection used as permitted",
+        "note": "Cream-pistachio folded-panel fashion at cafe. Both arms lifted, each hand holds its own side of the ear headband; elbows and wrists visible. Lower legs outside crop. Hair ornament retained."
+      },
+      "decision": "preserve generated image without regeneration",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "casual3": {
+      "note": "Maid event costume at outdoor theatre. One knee rests on stone, other leg raised with foot planted; one palm on stone and other on knee. Hands join their forearms. Black/white costume overrides planned cream detail; retained.",
+      "face_identity": "Same long purple-black braid with gold streak, grey-lavender eyes, deep brown skin and angular anime face; expression and camera variation retained as observed.",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Softly painted nose bridge, cheek and chin gradients; colored soft facial outlines and rendered lips, not a single flat cel shadow; dimensional fabric and armor."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "method": "visual",
+        "tool": "unavailable: mediapipe not installed; visual inspection used as permitted",
+        "note": "Maid event costume at outdoor theatre. One knee rests on stone, other leg raised with foot planted; one palm on stone and other on knee. Hands join their forearms. Black/white costume overrides planned cream detail; retained."
+      },
+      "decision": "preserve generated image without regeneration",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "casual4": {
+      "note": "Yamazaki-inspired black/yellow cropped costume in karaoke room. Near gloved hand rests at hip with continuous forearm; far arm occluded by torso. Face turns more toward camera than planned; retained.",
+      "face_identity": "Same long purple-black braid with gold streak, grey-lavender eyes, deep brown skin and angular anime face; expression and camera variation retained as observed.",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Softly painted nose bridge, cheek and chin gradients; colored soft facial outlines and rendered lips, not a single flat cel shadow; dimensional fabric and armor."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "method": "visual",
+        "tool": "unavailable: mediapipe not installed; visual inspection used as permitted",
+        "note": "Yamazaki-inspired black/yellow cropped costume in karaoke room. Near gloved hand rests at hip with continuous forearm; far arm occluded by torso. Face turns more toward camera than planned; retained."
+      },
+      "decision": "preserve generated image without regeneration",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "casual5": {
+      "note": "Coral brocade outfit at nighttime archery range. One index finger at lips, remaining fingers curled, continuous wrist and forearm. Other arm descends outside crop. Face rendering and braid colors maintained.",
+      "face_identity": "Same long purple-black braid with gold streak, grey-lavender eyes, deep brown skin and angular anime face; expression and camera variation retained as observed.",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Softly painted nose bridge, cheek and chin gradients; colored soft facial outlines and rendered lips, not a single flat cel shadow; dimensional fabric and armor."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "method": "visual",
+        "tool": "unavailable: mediapipe not installed; visual inspection used as permitted",
+        "note": "Coral brocade outfit at nighttime archery range. One index finger at lips, remaining fingers curled, continuous wrist and forearm. Other arm descends outside crop. Face rendering and braid colors maintained."
+      },
+      "decision": "preserve generated image without regeneration",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "casual6": {
+      "note": "Seviper costume seated cross-legged in mountain lodge. Near gloved hand rests on knee, far hand mostly occluded; two crossed legs and boots are distinguishable. Costume palette is allowed for this required slot.",
+      "face_identity": "Same long purple-black braid with gold streak, grey-lavender eyes, deep brown skin and angular anime face; expression and camera variation retained as observed.",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Softly painted nose bridge, cheek and chin gradients; colored soft facial outlines and rendered lips, not a single flat cel shadow; dimensional fabric and armor."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "method": "visual",
+        "tool": "unavailable: mediapipe not installed; visual inspection used as permitted",
+        "note": "Seviper costume seated cross-legged in mountain lodge. Near gloved hand rests on knee, far hand mostly occluded; two crossed legs and boots are distinguishable. Costume palette is allowed for this required slot."
+      },
+      "decision": "preserve generated image without regeneration",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "casual7": {
+      "note": "Terracotta sculpted knit bowling outfit. One hand touches bowling ball, other on raised knee. Both arms and wrists visible; two bent legs and shoes visible. She looks at camera rather than pins and ball rests on floor instead of held up; preserved.",
+      "face_identity": "Same long purple-black braid with gold streak, grey-lavender eyes, deep brown skin and angular anime face; expression and camera variation retained as observed.",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Softly painted nose bridge, cheek and chin gradients; colored soft facial outlines and rendered lips, not a single flat cel shadow; dimensional fabric and armor."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "method": "visual",
+        "tool": "unavailable: mediapipe not installed; visual inspection used as permitted",
+        "note": "Terracotta sculpted knit bowling outfit. One hand touches bowling ball, other on raised knee. Both arms and wrists visible; two bent legs and shoes visible. She looks at camera rather than pins and ball rests on floor instead of held up; preserved."
+      },
+      "decision": "preserve generated image without regeneration",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "casual8": {
+      "note": "Sea-glass folded-panel swimwear by outdoor lido. One hand grips towel and the other rests on upright swim ring. Both arms connect naturally; both legs and sandals visible. Ring is at side and clothing secure.",
+      "face_identity": "Same long purple-black braid with gold streak, grey-lavender eyes, deep brown skin and angular anime face; expression and camera variation retained as observed.",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Softly painted nose bridge, cheek and chin gradients; colored soft facial outlines and rendered lips, not a single flat cel shadow; dimensional fabric and armor."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "method": "visual",
+        "tool": "unavailable: mediapipe not installed; visual inspection used as permitted",
+        "note": "Sea-glass folded-panel swimwear by outdoor lido. One hand grips towel and the other rests on upright swim ring. Both arms connect naturally; both legs and sandals visible. Ring is at side and clothing secure."
+      },
+      "decision": "preserve generated image without regeneration",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "casual9": {
+      "note": "Wine ring bikini in circus tent with broad hat. Near palm supports her on cushion, far hand beside hip. Two folded legs visible; no detached limb. Torso faces camera more than rear-three-quarter plan; iris reads warmer/golden in this light; preserved.",
+      "face_identity": "Same long purple-black braid with gold streak, grey-lavender eyes, deep brown skin and angular anime face; expression and camera variation retained as observed.",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Softly painted nose bridge, cheek and chin gradients; colored soft facial outlines and rendered lips, not a single flat cel shadow; dimensional fabric and armor."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "method": "visual",
+        "tool": "unavailable: mediapipe not installed; visual inspection used as permitted",
+        "note": "Wine ring bikini in circus tent with broad hat. Near palm supports her on cushion, far hand beside hip. Two folded legs visible; no detached limb. Torso faces camera more than rear-three-quarter plan; iris reads warmer/golden in this light; preserved."
+      },
+      "decision": "preserve generated image without regeneration",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "casual10": {
+      "note": "Navy embroidered sari-inspired set on balcony. Two forearms extend toward knees, near hand down beside knee and far hand partly occluded. Both crouched legs and sandals readable; long drape hides portions. More three-quarter face than strict side plan; preserved.",
+      "face_identity": "Same long purple-black braid with gold streak, grey-lavender eyes, deep brown skin and angular anime face; expression and camera variation retained as observed.",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Softly painted nose bridge, cheek and chin gradients; colored soft facial outlines and rendered lips, not a single flat cel shadow; dimensional fabric and armor."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "method": "visual",
+        "tool": "unavailable: mediapipe not installed; visual inspection used as permitted",
+        "note": "Navy embroidered sari-inspired set on balcony. Two forearms extend toward knees, near hand down beside knee and far hand partly occluded. Both crouched legs and sandals readable; long drape hides portions. More three-quarter face than strict side plan; preserved."
+      },
+      "decision": "preserve generated image without regeneration",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "casual90": {
+      "note": "Knife-sharpening shop in leather apron. Right gloved hand holds screwdriver, left gloved hand steadies blade jig on whetstone; both arms visible and connected. Tool action follows PROP; job scene note says honing. Two seated thighs, lower legs outside crop. Separate background creature retained.",
+      "face_identity": "Same long purple-black braid with gold streak, grey-lavender eyes, deep brown skin and angular anime face; expression and camera variation retained as observed.",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "Softly painted nose bridge, cheek and chin gradients; colored soft facial outlines and rendered lips, not a single flat cel shadow; dimensional fabric and armor."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "method": "visual",
+        "tool": "unavailable: mediapipe not installed; visual inspection used as permitted",
+        "note": "Knife-sharpening shop in leather apron. Right gloved hand holds screwdriver, left gloved hand steadies blade jig on whetstone; both arms visible and connected. Tool action follows PROP; job scene note says honing. Two seated thighs, lower legs outside crop. Separate background creature retained."
+      },
+      "decision": "preserve generated image without regeneration",
+      "size": [
+        1024,
+        1024
+      ]
+    }
+  }
+}
