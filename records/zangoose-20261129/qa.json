@@ -1,0 +1,323 @@
+{
+  "card": "쟝고",
+  "style": "anime_25d_gloss",
+  "selected_mecha": 2,
+  "generated_mecha_candidates": 4,
+  "published_mecha": 1,
+  "casual_count": 11,
+  "expected_casual": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    90
+  ],
+  "regenerations": 0,
+  "skipped": [],
+  "comparison": {
+    "recent_settings": [
+      "altaria-20261129",
+      "cacturne-20261129",
+      "swablu-20261129"
+    ],
+    "images_downloaded_for_comparison": false,
+    "limitation": "Only recent UI/plan metadata was checked; other characters images were not downloaded in accordance with user sparse file constraint."
+  },
+  "anatomy_tool": "unavailable: mediapipe is not installed (anatomy-check.py exit 3)",
+  "cuts": {
+    "light": {
+      "face_identity": "Reference 2 directly attached to every casual generation; pale eyes, long white layered hair, red cheek mark and anime rendering retained. Some expression/head-angle variation retained.",
+      "exposure": {
+        "result": "match",
+        "note": "Chest and pelvis remain covered by opaque garment; planned shoulder, waist or leg exposure visible where within crop."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed (anatomy-check.py exit 3)",
+        "arms": "2; occluded/out-of-frame portions described in note",
+        "legs": "2; occluded/out-of-frame portions described in note",
+        "hands": "No clearly duplicated hand; visible fingers checked, grip/occlusion noted rather than counted as extra.",
+        "overlay_checked": false,
+        "note": "Chosen base design 2: complete figure, two arms, two legs; one relaxed fist and one open gloved hand. No floating hand observed."
+      },
+      "reference": null,
+      "size": [
+        1024,
+        1536
+      ],
+      "original_sha256": "acaecb03425f87aa866cab3acf045d949784d53c301d39120a5ecfd5a2a7bd16",
+      "webp_sha256": "49f06d092d0e9505df6c490e6c318d9fecb5969726e2ed76fde6020fa8b71e31",
+      "decision": "preserve actual result, no regeneration"
+    },
+    "casual1": {
+      "face_identity": "Reference 2 directly attached to every casual generation; pale eyes, long white layered hair, red cheek mark and anime rendering retained. Some expression/head-angle variation retained.",
+      "exposure": {
+        "result": "match",
+        "note": "Chest and pelvis remain covered by opaque garment; planned shoulder, waist or leg exposure visible where within crop."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed (anatomy-check.py exit 3)",
+        "arms": "2; occluded/out-of-frame portions described in note",
+        "legs": "2; occluded/out-of-frame portions described in note",
+        "hands": "No clearly duplicated hand; visible fingers checked, grip/occlusion noted rather than counted as extra.",
+        "overlay_checked": false,
+        "note": "Seated on stool in foley booth, book held by right hand, left hand on knee. Both legs and heels visible; cape conceals portions of upper arms. Original ear ornaments retained as accessories. Role costume neckline is more open than its catalog description; retained."
+      },
+      "reference": "acaecb03425f87aa866cab3acf045d949784d53c301d39120a5ecfd5a2a7bd16",
+      "size": [
+        1536,
+        1024
+      ],
+      "original_sha256": "7c21f7738d2992e07d2fe58eb7227dddbb4f3c1dccdcd4c63763f6980e09dd7f",
+      "webp_sha256": "66da67fa9cd4e0037809c2b66aaa9785484d4efd789f32ad7f263a2f0e097bea",
+      "decision": "preserve actual result, no regeneration"
+    },
+    "casual2": {
+      "face_identity": "Reference 2 directly attached to every casual generation; pale eyes, long white layered hair, red cheek mark and anime rendering retained. Some expression/head-angle variation retained.",
+      "exposure": {
+        "result": "match",
+        "note": "Chest and pelvis remain covered by opaque garment; planned shoulder, waist or leg exposure visible where within crop."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed (anatomy-check.py exit 3)",
+        "arms": "2; occluded/out-of-frame portions described in note",
+        "legs": "2; occluded/out-of-frame portions described in note",
+        "hands": "No clearly duplicated hand; visible fingers checked, grip/occlusion noted rather than counted as extra.",
+        "overlay_checked": false,
+        "note": "Blue strappy swimsuit, back three-quarter view with a separate Zangoose companion. Near hand rests on hip, far hand beside thigh. Knees lie beyond frame; no duplicate limb seen. Head ornament retained."
+      },
+      "reference": "acaecb03425f87aa866cab3acf045d949784d53c301d39120a5ecfd5a2a7bd16",
+      "size": [
+        1024,
+        1024
+      ],
+      "original_sha256": "490b080676a7b3404776455818885329dd7618edfcaeabe43c13dae6a50a9bf2",
+      "webp_sha256": "051ebed9d6c488f5e29be1bbef94cd9ab40d7c32a175a293c9dd6e81a0fba8a5",
+      "decision": "preserve actual result, no regeneration"
+    },
+    "casual3": {
+      "face_identity": "Reference 2 directly attached to every casual generation; pale eyes, long white layered hair, red cheek mark and anime rendering retained. Some expression/head-angle variation retained.",
+      "exposure": {
+        "result": "match",
+        "note": "Chest and pelvis remain covered by opaque garment; planned shoulder, waist or leg exposure visible where within crop."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed (anatomy-check.py exit 3)",
+        "arms": "2; occluded/out-of-frame portions described in note",
+        "legs": "2; occluded/out-of-frame portions described in note",
+        "hands": "No clearly duplicated hand; visible fingers checked, grip/occlusion noted rather than counted as extra.",
+        "overlay_checked": false,
+        "note": "Riverside wall and bicycle, scarf-knit top with tulip skort. Near palm supports body on wall; far arm partly occluded by torso. Full legs and sandals visible. Body/head angle is nearer a look-back than the planned side turn; retained."
+      },
+      "reference": "acaecb03425f87aa866cab3acf045d949784d53c301d39120a5ecfd5a2a7bd16",
+      "size": [
+        1024,
+        1536
+      ],
+      "original_sha256": "e1bfa38ddb5a07dc112c1d6123f032ef321aa000ac5f568ce8f5b492988c31d4",
+      "webp_sha256": "2d24ffa0868c68ec37c91dc60eeb229b0042a268d99260931004801a61c709eb",
+      "decision": "preserve actual result, no regeneration"
+    },
+    "casual4": {
+      "face_identity": "Reference 2 directly attached to every casual generation; pale eyes, long white layered hair, red cheek mark and anime rendering retained. Some expression/head-angle variation retained.",
+      "exposure": {
+        "result": "match",
+        "note": "Chest and pelvis remain covered by opaque garment; planned shoulder, waist or leg exposure visible where within crop."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed (anatomy-check.py exit 3)",
+        "arms": "2; occluded/out-of-frame portions described in note",
+        "legs": "2; occluded/out-of-frame portions described in note",
+        "hands": "No clearly duplicated hand; visible fingers checked, grip/occlusion noted rather than counted as extra.",
+        "overlay_checked": false,
+        "note": "Snowy slope, tied work shirt, shorts and tool belt. One palm rests on snow and the other on bent knee; both bent legs and boots visible. Tools placed beside her. Garment details simplified; retained."
+      },
+      "reference": "acaecb03425f87aa866cab3acf045d949784d53c301d39120a5ecfd5a2a7bd16",
+      "size": [
+        1536,
+        1024
+      ],
+      "original_sha256": "0f7c4810421be38e53be404b2dd7dee48c303d266745d47b75a4d282282b5672",
+      "webp_sha256": "d069dc6bb6438163a9fb44e16f1bcd2e0fc3d9eb0226804e372dcd1cb5437ccf",
+      "decision": "preserve actual result, no regeneration"
+    },
+    "casual5": {
+      "face_identity": "Reference 2 directly attached to every casual generation; pale eyes, long white layered hair, red cheek mark and anime rendering retained. Some expression/head-angle variation retained.",
+      "exposure": {
+        "result": "match",
+        "note": "Chest and pelvis remain covered by opaque garment; planned shoulder, waist or leg exposure visible where within crop."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed (anatomy-check.py exit 3)",
+        "arms": "2; occluded/out-of-frame portions described in note",
+        "legs": "2; occluded/out-of-frame portions described in note",
+        "hands": "No clearly duplicated hand; visible fingers checked, grip/occlusion noted rather than counted as extra.",
+        "overlay_checked": false,
+        "note": "Photo booth close-up with ski goggles and bronze zip-front top. One cheek-resting hand connects through forearm to shoulder; second arm and lower body outside crop. Fingers partly obscured by cheek and hair. No detached limb seen."
+      },
+      "reference": "acaecb03425f87aa866cab3acf045d949784d53c301d39120a5ecfd5a2a7bd16",
+      "size": [
+        1024,
+        1536
+      ],
+      "original_sha256": "c7ea0345d0e278b9d25cf712d08a09d6c9b5e87256867514719480324e18c24e",
+      "webp_sha256": "3f7c212ed2cccf0590d742c62e6984c1054fc1a06a67ca7f2f559756ac986953",
+      "decision": "preserve actual result, no regeneration"
+    },
+    "casual6": {
+      "face_identity": "Reference 2 directly attached to every casual generation; pale eyes, long white layered hair, red cheek mark and anime rendering retained. Some expression/head-angle variation retained.",
+      "exposure": {
+        "result": "match",
+        "note": "Chest and pelvis remain covered by opaque garment; planned shoulder, waist or leg exposure visible where within crop."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed (anatomy-check.py exit 3)",
+        "arms": "2; occluded/out-of-frame portions described in note",
+        "legs": "2; occluded/out-of-frame portions described in note",
+        "hands": "No clearly duplicated hand; visible fingers checked, grip/occlusion noted rather than counted as extra.",
+        "overlay_checked": false,
+        "note": "Lagoon terrace in rain, purple fitted lingerie-style outfit and chain detail. Both forearms are visible and meet above the chair back; fingers overlap naturally. Lower body outside crop. No third arm or floating hand seen."
+      },
+      "reference": "acaecb03425f87aa866cab3acf045d949784d53c301d39120a5ecfd5a2a7bd16",
+      "size": [
+        1024,
+        1024
+      ],
+      "original_sha256": "b85408bfdf7c5f6b7a1b92ee205a459730767864c2964dd6a15f5496ab155ccd",
+      "webp_sha256": "ceade03ffd624f1144c0e6bc73fa59a362be4b0252030a896799ac8b44dcc059",
+      "decision": "preserve actual result, no regeneration"
+    },
+    "casual7": {
+      "face_identity": "Reference 2 directly attached to every casual generation; pale eyes, long white layered hair, red cheek mark and anime rendering retained. Some expression/head-angle variation retained.",
+      "exposure": {
+        "result": "match",
+        "note": "Chest and pelvis remain covered by opaque garment; planned shoulder, waist or leg exposure visible where within crop."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed (anatomy-check.py exit 3)",
+        "arms": "2; occluded/out-of-frame portions described in note",
+        "legs": "2; occluded/out-of-frame portions described in note",
+        "hands": "No clearly duplicated hand; visible fingers checked, grip/occlusion noted rather than counted as extra.",
+        "overlay_checked": false,
+        "note": "Outdoor giant chess terrace in apricot folded playsuit. One palm on stone seat, one hand holds knight. Both legs visible; legs crossed rather than the originally suggested relaxed side seat. No armor. Retained without regeneration."
+      },
+      "reference": "acaecb03425f87aa866cab3acf045d949784d53c301d39120a5ecfd5a2a7bd16",
+      "size": [
+        1024,
+        1536
+      ],
+      "original_sha256": "2d7b68d86f6ff83c14b2afbfdee54de92f7bbb4ba2126cb497a3d9ff6fe68350",
+      "webp_sha256": "531e28ab53770a75dde2196e3762a911d4809d2b5a5520311a34a23a49509319",
+      "decision": "preserve actual result, no regeneration"
+    },
+    "casual8": {
+      "face_identity": "Reference 2 directly attached to every casual generation; pale eyes, long white layered hair, red cheek mark and anime rendering retained. Some expression/head-angle variation retained.",
+      "exposure": {
+        "result": "match",
+        "note": "Chest and pelvis remain covered by opaque garment; planned shoulder, waist or leg exposure visible where within crop."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed (anatomy-check.py exit 3)",
+        "arms": "2; occluded/out-of-frame portions described in note",
+        "legs": "2; occluded/out-of-frame portions described in note",
+        "hands": "No clearly duplicated hand; visible fingers checked, grip/occlusion noted rather than counted as extra.",
+        "overlay_checked": false,
+        "note": "Contest-stage cosplay with violet ruffled lingerie and collar detail. Raised arm holds camera strap, with the camera hanging separately; its hand is partly cropped. Other arm outside crop. Both visible shoulders connect naturally. Retained."
+      },
+      "reference": "acaecb03425f87aa866cab3acf045d949784d53c301d39120a5ecfd5a2a7bd16",
+      "size": [
+        1024,
+        1536
+      ],
+      "original_sha256": "f03d98ba1320c7412b9c8bfafec9feccae607ec10585e08dee34cb03ccdb95aa",
+      "webp_sha256": "5ae3a1789a6fec2a627721307c71269f9c49a438f8580685a4796f483da07263",
+      "decision": "preserve actual result, no regeneration"
+    },
+    "casual9": {
+      "face_identity": "Reference 2 directly attached to every casual generation; pale eyes, long white layered hair, red cheek mark and anime rendering retained. Some expression/head-angle variation retained.",
+      "exposure": {
+        "result": "match",
+        "note": "Chest and pelvis remain covered by opaque garment; planned shoulder, waist or leg exposure visible where within crop."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed (anatomy-check.py exit 3)",
+        "arms": "2; occluded/out-of-frame portions described in note",
+        "legs": "2; occluded/out-of-frame portions described in note",
+        "hands": "No clearly duplicated hand; visible fingers checked, grip/occlusion noted rather than counted as extra.",
+        "overlay_checked": false,
+        "note": "Private magician salon, violet illusionist costume, closed fan across lap and foot on lever. Right palm on stool, left hand on fan; two legs and gold boots visible. Moving scenic panels are not prominent and expression is more surprised than requested; retained."
+      },
+      "reference": "acaecb03425f87aa866cab3acf045d949784d53c301d39120a5ecfd5a2a7bd16",
+      "size": [
+        1024,
+        1536
+      ],
+      "original_sha256": "fc1ceae780d4dab81bf8b8bd2fa5679e31733b158f2df3898bf5573698a18f1d",
+      "webp_sha256": "7bb4bc537050c0663011356bab877270bbb488d0936282dc5ba902d4da0d7773",
+      "decision": "preserve actual result, no regeneration"
+    },
+    "casual10": {
+      "face_identity": "Reference 2 directly attached to every casual generation; pale eyes, long white layered hair, red cheek mark and anime rendering retained. Some expression/head-angle variation retained.",
+      "exposure": {
+        "result": "match",
+        "note": "Chest and pelvis remain covered by opaque garment; planned shoulder, waist or leg exposure visible where within crop."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed (anatomy-check.py exit 3)",
+        "arms": "2; occluded/out-of-frame portions described in note",
+        "legs": "2; occluded/out-of-frame portions described in note",
+        "hands": "No clearly duplicated hand; visible fingers checked, grip/occlusion noted rather than counted as extra.",
+        "overlay_checked": false,
+        "note": "Rooftop night scene in white-and-red Zangoose costume dress, gloves and decorative sash. One gloved hand rests on knee and one supports her on the ground; elbows and wrists connect. Lower legs outside crop. Costume exception permits species palette."
+      },
+      "reference": "acaecb03425f87aa866cab3acf045d949784d53c301d39120a5ecfd5a2a7bd16",
+      "size": [
+        1024,
+        1024
+      ],
+      "original_sha256": "89fcdd909d6901fdc58da6195252c0a6cf3651fb1a07151325584c026868778b",
+      "webp_sha256": "46da4edc4599ac8ae576a4c2a278d8356d4ce6636749191ef57cf2cfc0d098dd",
+      "decision": "preserve actual result, no regeneration"
+    },
+    "casual90": {
+      "face_identity": "Reference 2 directly attached to every casual generation; pale eyes, long white layered hair, red cheek mark and anime rendering retained. Some expression/head-angle variation retained.",
+      "exposure": {
+        "result": "match",
+        "note": "Chest and pelvis remain covered by opaque garment; planned shoulder, waist or leg exposure visible where within crop."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed (anatomy-check.py exit 3)",
+        "arms": "2; occluded/out-of-frame portions described in note",
+        "legs": "2; occluded/out-of-frame portions described in note",
+        "hands": "No clearly duplicated hand; visible fingers checked, grip/occlusion noted rather than counted as extra.",
+        "overlay_checked": false,
+        "note": "Sushi counter, sleeveless chef garment and headband. Right hand grips knife handle; left hand steadies the fish near the blade instead of both hands holding the knife. Both wrists connect to visible forearms. Knife and salmon readable; no third hand. Lower body outside crop. Retained."
+      },
+      "reference": "acaecb03425f87aa866cab3acf045d949784d53c301d39120a5ecfd5a2a7bd16",
+      "size": [
+        1024,
+        1024
+      ],
+      "original_sha256": "80c4d01cef2f85f46b1f12b2de0e1f9e0060e42603303044a4de96fca472e54b",
+      "webp_sha256": "ce4e952c6f8dc8bdf02e623da20902d0375c3c72cf68b94e0892e645a91d2568",
+      "decision": "preserve actual result, no regeneration"
+    }
+  }
+}
