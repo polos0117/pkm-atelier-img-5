@@ -1,0 +1,411 @@
+{
+ "card": "어니부기",
+ "style": "anime_25d_gloss_r2",
+ "selected_candidate": 1,
+ "cuts": [
+  {
+   "slot": "light",
+   "file": "어니부기_light_anime_25d_gloss_r2_f.webp",
+   "original_sha256": "3d7e1031fed889cd3a77abe6f519cedcc26d10d4961f73df6beff418e0f0a78c",
+   "webp_sha256": "d20541a20d657381f5318ad1f2808dc53c429776759cca605f1845d4e6a387c9",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_size": [
+    1024,
+    1536
+   ],
+   "format": "WEBP",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "왼·오른손 5지, 일부 손가락 겹침; 두 팔과 두 다리 연결 확인",
+    "overlay_checked": false,
+    "note": "실제 그림 눈으로 점검. 가까운 컷에서 프레임 밖 사지는 보이지 않음."
+   },
+   "style_25d": {
+    "result": "pass",
+    "evidence": "코·입술·볼의 부드러운 입체 음영과 머리·직물·금속의 재질별 반사"
+   },
+   "note": "",
+   "generation_count": 1,
+   "reference": null
+  },
+  {
+   "slot": "casual1",
+   "file": "어니부기_anime_25d_gloss_r2_f_casual1.webp",
+   "original_sha256": "48f349737a81e2eac62f42fde1543973ab3cf1559c40c0d5d176ba710ec50a22",
+   "webp_sha256": "5c9370bd7ad629da98eb37dc8a5f9ce35e37429ab5546cfa3747929e98d9861b",
+   "size": [
+    1536,
+    1024
+   ],
+   "original_size": [
+    1536,
+    1024
+   ],
+   "format": "WEBP",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "올린 손은 컨트롤러를 쥐어 일부 손가락 가림; 반대 손은 벤치에 5지.",
+    "overlay_checked": false,
+    "note": "실제 그림 눈으로 점검. 가까운 컷에서 프레임 밖 사지는 보이지 않음."
+   },
+   "style_25d": {
+    "result": "pass",
+    "evidence": "코·입술·볼의 부드러운 입체 음영과 머리·직물·금속의 재질별 반사"
+   },
+   "note": "",
+   "generation_count": 1,
+   "reference": "light"
+  },
+  {
+   "slot": "casual2",
+   "file": "어니부기_anime_25d_gloss_r2_f_casual2.webp",
+   "original_sha256": "5907c6e9dd0ca6213cc95d7e141ab6bda2859706afcf70c099e41b9465c1018c",
+   "webp_sha256": "c15658ea05f79906a1b5ed764ac4fd5eae0996123fe26f59c43ded6573244848",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_size": [
+    1024,
+    1536
+   ],
+   "format": "WEBP",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "양팔이 각 어깨에 연결됨; 열린 두 손 5지, 겹침 일부.",
+    "overlay_checked": false,
+    "note": "실제 그림 눈으로 점검. 가까운 컷에서 프레임 밖 사지는 보이지 않음."
+   },
+   "style_25d": {
+    "result": "pass",
+    "evidence": "코·입술·볼의 부드러운 입체 음영과 머리·직물·금속의 재질별 반사"
+   },
+   "note": "환경 중심 주문보다 인물이 크게 나옴; 노출 이유로 재생성하지 않았음.",
+   "generation_count": 1,
+   "reference": "light"
+  },
+  {
+   "slot": "casual3",
+   "file": "어니부기_anime_25d_gloss_r2_f_casual3.webp",
+   "original_sha256": "120a0d6b2b31d58183a9d380dd225e8fe5bfe844630fcce5088c4b1c500f1f63",
+   "webp_sha256": "b91a9abfd528d95a24974147c237214b9abd977609e301fd459e432bfea52145",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_size": [
+    1024,
+    1536
+   ],
+   "format": "WEBP",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "양손으로 끈을 쥠; 손가락 일부가 끈·스케이트에 가림.",
+    "overlay_checked": false,
+    "note": "실제 그림 눈으로 점검. 가까운 컷에서 프레임 밖 사지는 보이지 않음."
+   },
+   "style_25d": {
+    "result": "pass",
+    "evidence": "코·입술·볼의 부드러운 입체 음영과 머리·직물·금속의 재질별 반사"
+   },
+   "note": "원본의 귀 모양 머리장식 잔존; 의상·첫 스케이트 동작 식별됨.",
+   "generation_count": 1,
+   "reference": "light"
+  },
+  {
+   "slot": "casual4",
+   "file": "어니부기_anime_25d_gloss_r2_f_casual4.webp",
+   "original_sha256": "256ab27774152a3f2f26f59ba5e6cc112a821bdcc1882b67b760b43da6529193",
+   "webp_sha256": "25751f75af6d0729ebbbb9f0bfb1b48f2357240dd5eb2abf6d7925747514a150",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_size": [
+    1024,
+    1536
+   ],
+   "format": "WEBP",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "귀 옆 손 5지 중 엄지·손가락 일부 머리에 가림; 반대 손 프레임 밖.",
+    "overlay_checked": false,
+    "note": "실제 그림 눈으로 점검. 가까운 컷에서 프레임 밖 사지는 보이지 않음."
+   },
+   "style_25d": {
+    "result": "pass",
+    "evidence": "코·입술·볼의 부드러운 입체 음영과 머리·직물·금속의 재질별 반사"
+   },
+   "note": "귀 장식 대신 작은 클립; 손가락 일부 머리카락에 가림.",
+   "generation_count": 1,
+   "reference": "light"
+  },
+  {
+   "slot": "casual5",
+   "file": "어니부기_anime_25d_gloss_r2_f_casual5.webp",
+   "original_sha256": "a350d31cfb0e7756c667f298375a0cc98cdbf54237cfe45cd4262ef3ed18b74d",
+   "webp_sha256": "cfca06acfe4c4f98638f6c0780e0feff95c41a65fca2d002c940629360516a1a",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_size": [
+    1024,
+    1536
+   ],
+   "format": "WEBP",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "카운터에 놓은 손과 허벅지 옆 손 각각 5지, 엄지 일부 가림.",
+    "overlay_checked": false,
+    "note": "실제 그림 눈으로 점검. 가까운 컷에서 프레임 밖 사지는 보이지 않음."
+   },
+   "style_25d": {
+    "result": "pass",
+    "evidence": "코·입술·볼의 부드러운 입체 음영과 머리·직물·금속의 재질별 반사"
+   },
+   "note": "코스튬 컷에서 등껍질·꼬리 형상은 의상 소품으로 표현됨. 계획보다 몸 앞면이 더 보임.",
+   "generation_count": 1,
+   "reference": "light"
+  },
+  {
+   "slot": "casual6",
+   "file": "어니부기_anime_25d_gloss_r2_f_casual6.webp",
+   "original_sha256": "facd1e303a7e3ad1e689de0039271a29d1fe152ba81322ad8f0bfcaeffffbea8",
+   "webp_sha256": "fdae3cfeb84e0292b73c021ba52bb865b2d1e351b6e5dae6121fcfc6b8949b3e",
+   "size": [
+    1536,
+    1024
+   ],
+   "original_size": [
+    1536,
+    1024
+   ],
+   "format": "WEBP",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "게임기를 잡은 양손의 손가락 일부 물건에 가림; 팔 두 개 연결 확인.",
+    "overlay_checked": false,
+    "note": "실제 그림 눈으로 점검. 가까운 컷에서 프레임 밖 사지는 보이지 않음."
+   },
+   "style_25d": {
+    "result": "pass",
+    "evidence": "코·입술·볼의 부드러운 입체 음영과 머리·직물·금속의 재질별 반사"
+   },
+   "note": "",
+   "generation_count": 1,
+   "reference": "light"
+  },
+  {
+   "slot": "casual7",
+   "file": "어니부기_anime_25d_gloss_r2_f_casual7.webp",
+   "original_sha256": "2868e2f781bedeb0fb839f0635093b70128f21b92bed83961401fb7754fccc3d",
+   "webp_sha256": "179bf6ce3143434e10081a0a6cd16ac3dc7b8f32ab71eb1d5516c5c9ae2fb6ed",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_size": [
+    1024,
+    1536
+   ],
+   "format": "WEBP",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "젤리를 잡은 손 5지; 상자를 받친 손은 일부 상자에 가림.",
+    "overlay_checked": false,
+    "note": "실제 그림 눈으로 점검. 가까운 컷에서 프레임 밖 사지는 보이지 않음."
+   },
+   "style_25d": {
+    "result": "pass",
+    "evidence": "코·입술·볼의 부드러운 입체 음영과 머리·직물·금속의 재질별 반사"
+   },
+   "note": "주문보다 넓은 무릎 위 구도로 나옴; 물 젤리·빈 포장·옆 시선이 읽힘.",
+   "generation_count": 1,
+   "reference": "light"
+  },
+  {
+   "slot": "casual8",
+   "file": "어니부기_anime_25d_gloss_r2_f_casual8.webp",
+   "original_sha256": "f1b5ff5fa45ac284f39de0494533f29eba080131acce1147129b06c2549158d2",
+   "webp_sha256": "fdd54427b87a43a5ee91d7fea96cc1144b26b77ef65687a64ea7b0845925394e",
+   "size": [
+    1024,
+    1024
+   ],
+   "original_size": [
+    1254,
+    1254
+   ],
+   "format": "WEBP",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "파우치를 든 손 5지 일부 가림; 무릎 위 손 5지.",
+    "overlay_checked": false,
+    "note": "실제 그림 눈으로 점검. 가까운 컷에서 프레임 밖 사지는 보이지 않음."
+   },
+   "style_25d": {
+    "result": "pass",
+    "evidence": "코·입술·볼의 부드러운 입체 음영과 머리·직물·금속의 재질별 반사"
+   },
+   "note": "정사각 원본 1254px를 1024px로 축소.",
+   "generation_count": 1,
+   "reference": "light"
+  },
+  {
+   "slot": "casual9",
+   "file": "어니부기_anime_25d_gloss_r2_f_casual9.webp",
+   "original_sha256": "d18d4490571a5e5daef6679ca69c999996de6f821bafb852ac500ef297e94951",
+   "webp_sha256": "b6275559af23ad2a0dc2f1a80753d57b31e4515018e368607f6d74196bb02ae2",
+   "size": [
+    1024,
+    1024
+   ],
+   "original_size": [
+    1254,
+    1254
+   ],
+   "format": "WEBP",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "안전바를 쥔 양손 각각 5지; 엄지 일부 가림.",
+    "overlay_checked": false,
+    "note": "실제 그림 눈으로 점검. 가까운 컷에서 프레임 밖 사지는 보이지 않음."
+   },
+   "style_25d": {
+    "result": "pass",
+    "evidence": "코·입술·볼의 부드러운 입체 음영과 머리·직물·금속의 재질별 반사"
+   },
+   "note": "직상방 카메라보다 낮은 위쪽 시점으로 나옴; 놀이기구·어깨끈 상황 식별됨.",
+   "generation_count": 1,
+   "reference": "light"
+  },
+  {
+   "slot": "casual10",
+   "file": "어니부기_anime_25d_gloss_r2_f_casual10.webp",
+   "original_sha256": "9552bc55aa5d265ac93dadae460a7a531854785ec9d694178a4297a8ce307c4e",
+   "webp_sha256": "7ea761ba36e344c7f4cc0b4f3c2397f125797c44d291b7e8e1a8d3dd7ad763de",
+   "size": [
+    1024,
+    1024
+   ],
+   "original_size": [
+    1254,
+    1254
+   ],
+   "format": "WEBP",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "열린 양손 5지; 두 팔 연결 확인.",
+    "overlay_checked": false,
+    "note": "실제 그림 눈으로 점검. 가까운 컷에서 프레임 밖 사지는 보이지 않음."
+   },
+   "style_25d": {
+    "result": "pass",
+    "evidence": "코·입술·볼의 부드러운 입체 음영과 머리·직물·금속의 재질별 반사"
+   },
+   "note": "개인 비구름과 주변 건조한 반응 인물들이 분리됨.",
+   "generation_count": 1,
+   "reference": "light"
+  },
+  {
+   "slot": "casual11",
+   "file": "어니부기_anime_25d_gloss_r2_f_casual11.webp",
+   "original_sha256": "a9f781389eca3d23f8c869a1743058f216fd67583e1e5715ad9da39809846209",
+   "webp_sha256": "b9b1bbc203662163cd97c665e80deb0e8b42358144a234a534ea30676f0a3ef1",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_size": [
+    1024,
+    1536
+   ],
+   "format": "WEBP",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "양어깨와 위팔이 프레임 밖으로 자연스럽게 이어짐; 손은 프레임 밖.",
+    "overlay_checked": false,
+    "note": "실제 그림 눈으로 점검. 가까운 컷에서 프레임 밖 사지는 보이지 않음."
+   },
+   "style_25d": {
+    "result": "pass",
+    "evidence": "코·입술·볼의 부드러운 입체 음영과 머리·직물·금속의 재질별 반사"
+   },
+   "note": "게임 코스프레의 엘프 귀가 의상 소품으로 표현됨.",
+   "generation_count": 1,
+   "reference": "light"
+  },
+  {
+   "slot": "casual90",
+   "file": "어니부기_anime_25d_gloss_r2_f_casual90.webp",
+   "original_sha256": "27e08cbb3e1671a9bedea28f5b1c1ebe744a1ef5565097c5489ed0ae68cf6db5",
+   "webp_sha256": "6badf9a4a8f08cf41211ac9113dd0d29bbf19b76ee0cae88aacf617a64adb370",
+   "size": [
+    1024,
+    1024
+   ],
+   "original_size": [
+    1254,
+    1254
+   ],
+   "format": "WEBP",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "양손이 하나의 분사 도구를 잡고 손가락 일부 가림; 팔 두 개 연결 확인.",
+    "overlay_checked": false,
+    "note": "실제 그림 눈으로 점검. 가까운 컷에서 프레임 밖 사지는 보이지 않음."
+   },
+   "style_25d": {
+    "result": "pass",
+    "evidence": "코·입술·볼의 부드러운 입체 음영과 머리·직물·금속의 재질별 반사"
+   },
+   "note": "차량에 거품을 분사하는 양손·도구 연결이 읽힘.",
+   "generation_count": 1,
+   "reference": "light"
+  }
+ ],
+ "skipped": []
+}
