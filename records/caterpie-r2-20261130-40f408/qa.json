@@ -1,0 +1,323 @@
+{
+  "card": "캐터피",
+  "style": "anime_25d_gloss_r2",
+  "selection": 1,
+  "design": "ours1",
+  "count": 13,
+  "skipped": [],
+  "no_regeneration": true,
+  "cuts": {
+    "light": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands checked; gripping and cropped fingers noted in evidence",
+        "overlay_checked": false,
+        "note": "Chosen candidate 1 (ours1); full body, green bob and green eyes; two attached arms and two legs, open hand five fingers, lowered hand five fingers."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended facial shading on nose, cheek, lips and jaw; layered strands and material-specific highlights"
+      },
+      "identity": {
+        "verdict": "consistent",
+        "evidence": "Same green bob, green eyes, short rounded face and soft jaw as selected light reference"
+      },
+      "exposure": {
+        "verdict": "match; retained original",
+        "evidence": "Outfit remains securely covering chest and pelvis; no regeneration for exposure"
+      },
+      "notes": "Chosen candidate 1 (ours1); full body, green bob and green eyes; two attached arms and two legs, open hand five fingers, lowered hand five fingers."
+    },
+    "casual1": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands checked; gripping and cropped fingers noted in evidence",
+        "overlay_checked": false,
+        "note": "Burst float and puffed cheeks present. Both hands visible, five fingers each, attached through forearms; crop omits lower body."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended facial shading on nose, cheek, lips and jaw; layered strands and material-specific highlights"
+      },
+      "identity": {
+        "verdict": "consistent",
+        "evidence": "Same green bob, green eyes, short rounded face and soft jaw as selected light reference"
+      },
+      "exposure": {
+        "verdict": "match; retained original",
+        "evidence": "Outfit remains securely covering chest and pelvis; no regeneration for exposure"
+      },
+      "notes": "Burst float and puffed cheeks present. Both hands visible, five fingers each, attached through forearms; crop omits lower body."
+    },
+    "casual2": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands checked; gripping and cropped fingers noted in evidence",
+        "overlay_checked": false,
+        "note": "Moths halo, lakeside pier and wine harness bodysuit present; standing rather than planned seated pose, Poké Ball moved to background. Arms connect naturally; hands near chest, fingers partly overlapping; two legs visible."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended facial shading on nose, cheek, lips and jaw; layered strands and material-specific highlights"
+      },
+      "identity": {
+        "verdict": "consistent",
+        "evidence": "Same green bob, green eyes, short rounded face and soft jaw as selected light reference"
+      },
+      "exposure": {
+        "verdict": "match; retained original",
+        "evidence": "Outfit remains securely covering chest and pelvis; no regeneration for exposure"
+      },
+      "notes": "Moths halo, lakeside pier and wine harness bodysuit present; standing rather than planned seated pose, Poké Ball moved to background. Arms connect naturally; hands near chest, fingers partly overlapping; two legs visible."
+    },
+    "casual3": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands checked; gripping and cropped fingers noted in evidence",
+        "overlay_checked": false,
+        "note": "Pen near mouth, campus lawn and track jacket close-up present. One grip hand visible with partly occluded fingers; other hand below crop, shoulders/upper arms connected."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended facial shading on nose, cheek, lips and jaw; layered strands and material-specific highlights"
+      },
+      "identity": {
+        "verdict": "consistent",
+        "evidence": "Same green bob, green eyes, short rounded face and soft jaw as selected light reference"
+      },
+      "exposure": {
+        "verdict": "match; retained original",
+        "evidence": "Outfit remains securely covering chest and pelvis; no regeneration for exposure"
+      },
+      "notes": "Pen near mouth, campus lawn and track jacket close-up present. One grip hand visible with partly occluded fingers; other hand below crop, shoulders/upper arms connected."
+    },
+    "casual4": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands checked; gripping and cropped fingers noted in evidence",
+        "overlay_checked": false,
+        "note": "Helena Douglas-inspired navy-gold lingerie cosplay at carousel, camera prop. Two arms and two legs; camera hand grip partly hides fingers. Rear three-quarter with face turned toward viewer; result retained."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended facial shading on nose, cheek, lips and jaw; layered strands and material-specific highlights"
+      },
+      "identity": {
+        "verdict": "consistent",
+        "evidence": "Same green bob, green eyes, short rounded face and soft jaw as selected light reference"
+      },
+      "exposure": {
+        "verdict": "match; retained original",
+        "evidence": "Outfit remains securely covering chest and pelvis; no regeneration for exposure"
+      },
+      "notes": "Helena Douglas-inspired navy-gold lingerie cosplay at carousel, camera prop. Two arms and two legs; camera hand grip partly hides fingers. Rear three-quarter with face turned toward viewer; result retained."
+    },
+    "casual5": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands checked; gripping and cropped fingers noted in evidence",
+        "overlay_checked": false,
+        "note": "Sticky silk catches pinwheels in orchard. Both arms connected; spool grip partly hides fingers, open hand five fingers. Two legs; subject larger than the requested one-third scale. Result retained."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended facial shading on nose, cheek, lips and jaw; layered strands and material-specific highlights"
+      },
+      "identity": {
+        "verdict": "consistent",
+        "evidence": "Same green bob, green eyes, short rounded face and soft jaw as selected light reference"
+      },
+      "exposure": {
+        "verdict": "match; retained original",
+        "evidence": "Outfit remains securely covering chest and pelvis; no regeneration for exposure"
+      },
+      "notes": "Sticky silk catches pinwheels in orchard. Both arms connected; spool grip partly hides fingers, open hand five fingers. Two legs; subject larger than the requested one-third scale. Result retained."
+    },
+    "casual6": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands checked; gripping and cropped fingers noted in evidence",
+        "overlay_checked": false,
+        "note": "Caterpie bodysuit at nail salon, reaching up. Two arms connected; glove grip fingers partly hidden by bottles, lowered gloved hand five fingers. Legs below crop."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended facial shading on nose, cheek, lips and jaw; layered strands and material-specific highlights"
+      },
+      "identity": {
+        "verdict": "consistent",
+        "evidence": "Same green bob, green eyes, short rounded face and soft jaw as selected light reference"
+      },
+      "exposure": {
+        "verdict": "match; retained original",
+        "evidence": "Outfit remains securely covering chest and pelvis; no regeneration for exposure"
+      },
+      "notes": "Caterpie bodysuit at nail salon, reaching up. Two arms connected; glove grip fingers partly hidden by bottles, lowered gloved hand five fingers. Legs below crop."
+    },
+    "casual7": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands checked; gripping and cropped fingers noted in evidence",
+        "overlay_checked": false,
+        "note": "Flute performance with bridal veil and rain/fireworks. Two arms connect to shoulders, both hands correctly engage flute with partly occluded fingertips; lower legs outside crop."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended facial shading on nose, cheek, lips and jaw; layered strands and material-specific highlights"
+      },
+      "identity": {
+        "verdict": "consistent",
+        "evidence": "Same green bob, green eyes, short rounded face and soft jaw as selected light reference"
+      },
+      "exposure": {
+        "verdict": "match; retained original",
+        "evidence": "Outfit remains securely covering chest and pelvis; no regeneration for exposure"
+      },
+      "notes": "Flute performance with bridal veil and rain/fireworks. Two arms connect to shoulders, both hands correctly engage flute with partly occluded fingertips; lower legs outside crop."
+    },
+    "casual8": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands checked; gripping and cropped fingers noted in evidence",
+        "overlay_checked": false,
+        "note": "Spun sugar cocoon event and ivory costume present. Two connected arms, right fork grip partly hides fingers, left pinch hand connected; two legs and feet. Subject larger than requested event-wide scale. Result retained."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended facial shading on nose, cheek, lips and jaw; layered strands and material-specific highlights"
+      },
+      "identity": {
+        "verdict": "consistent",
+        "evidence": "Same green bob, green eyes, short rounded face and soft jaw as selected light reference"
+      },
+      "exposure": {
+        "verdict": "match; retained original",
+        "evidence": "Outfit remains securely covering chest and pelvis; no regeneration for exposure"
+      },
+      "notes": "Spun sugar cocoon event and ivory costume present. Two connected arms, right fork grip partly hides fingers, left pinch hand connected; two legs and feet. Subject larger than requested event-wide scale. Result retained."
+    },
+    "casual9": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands checked; gripping and cropped fingers noted in evidence",
+        "overlay_checked": false,
+        "note": "Police-inspired event fashion at food truck. Two arms connect; one hand on hip has five fingers, lowered hand five. Upper legs in crop; no detached limbs."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended facial shading on nose, cheek, lips and jaw; layered strands and material-specific highlights"
+      },
+      "identity": {
+        "verdict": "consistent",
+        "evidence": "Same green bob, green eyes, short rounded face and soft jaw as selected light reference"
+      },
+      "exposure": {
+        "verdict": "match; retained original",
+        "evidence": "Outfit remains securely covering chest and pelvis; no regeneration for exposure"
+      },
+      "notes": "Police-inspired event fashion at food truck. Two arms connect; one hand on hip has five fingers, lowered hand five. Upper legs in crop; no detached limbs."
+    },
+    "casual10": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands checked; gripping and cropped fingers noted in evidence",
+        "overlay_checked": false,
+        "note": "Reaching for high shelf at market; two connected arms, reaching hand fingers visible, other hand rests on shelf with fingers partly occluded; two legs and two feet on stool. Bubble-wand action superseded by event."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended facial shading on nose, cheek, lips and jaw; layered strands and material-specific highlights"
+      },
+      "identity": {
+        "verdict": "consistent",
+        "evidence": "Same green bob, green eyes, short rounded face and soft jaw as selected light reference"
+      },
+      "exposure": {
+        "verdict": "match; retained original",
+        "evidence": "Outfit remains securely covering chest and pelvis; no regeneration for exposure"
+      },
+      "notes": "Reaching for high shelf at market; two connected arms, reaching hand fingers visible, other hand rests on shelf with fingers partly occluded; two legs and two feet on stool. Bubble-wand action superseded by event."
+    },
+    "casual11": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands checked; gripping and cropped fingers noted in evidence",
+        "overlay_checked": false,
+        "note": "Copper collar-fan top and charcoal culotte skirt, snow ferry. Cheek hand five digits with slight overlap, hip hand five, both forearms connect to matching shoulders. Lower legs outside crop."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended facial shading on nose, cheek, lips and jaw; layered strands and material-specific highlights"
+      },
+      "identity": {
+        "verdict": "consistent",
+        "evidence": "Same green bob, green eyes, short rounded face and soft jaw as selected light reference"
+      },
+      "exposure": {
+        "verdict": "match; retained original",
+        "evidence": "Outfit remains securely covering chest and pelvis; no regeneration for exposure"
+      },
+      "notes": "Copper collar-fan top and charcoal culotte skirt, snow ferry. Cheek hand five digits with slight overlap, hip hand five, both forearms connect to matching shoulders. Lower legs outside crop."
+    },
+    "casual90": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands checked; gripping and cropped fingers noted in evidence",
+        "overlay_checked": false,
+        "note": "Weaving apprentice using shuttle by loom. Two arms and legs connected; each hand grips shuttle with hidden fingertips; feet show natural toes. Full body in seated view."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended facial shading on nose, cheek, lips and jaw; layered strands and material-specific highlights"
+      },
+      "identity": {
+        "verdict": "consistent",
+        "evidence": "Same green bob, green eyes, short rounded face and soft jaw as selected light reference"
+      },
+      "exposure": {
+        "verdict": "match; retained original",
+        "evidence": "Outfit remains securely covering chest and pelvis; no regeneration for exposure"
+      },
+      "notes": "Weaving apprentice using shuttle by loom. Two arms and legs connected; each hand grips shuttle with hidden fingertips; feet show natural toes. Full body in seated view."
+    }
+  }
+}

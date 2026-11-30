@@ -1,0 +1,100 @@
+{
+  "light": [
+    {
+      "slot": "light",
+      "at": "2026-11-30T13:01:13.565Z",
+      "prompt_sha256": "61747d7e44085133fb0d1590d47fe5e0da27d1d75eeea278f84cabe6d865b6f5",
+      "submitted_sha256": "61747d7e44085133fb0d1590d47fe5e0da27d1d75eeea278f84cabe6d865b6f5",
+      "same": true,
+      "prompt_words": 894,
+      "submitted_words": 894,
+      "style_kept": true,
+      "missing": [],
+      "added": []
+    }
+  ],
+  "casual1": {
+    "prompt_sha256": "e5c3f81a8ee95958a71ae935c4ba47d9511fb4327e009a02e19986afbdef832c",
+    "submitted_sha256": "e5c3f81a8ee95958a71ae935c4ba47d9511fb4327e009a02e19986afbdef832c",
+    "same": true,
+    "style_kept": true,
+    "authorized_exception": null
+  },
+  "casual2": {
+    "prompt_sha256": "118f6178f0c24878890d34cb186e66d898fa35f1804b625b7840283b5f5d14b8",
+    "submitted_sha256": "118f6178f0c24878890d34cb186e66d898fa35f1804b625b7840283b5f5d14b8",
+    "same": true,
+    "style_kept": true,
+    "authorized_exception": null
+  },
+  "casual3": {
+    "prompt_sha256": "6aa6348708b36d155bb087cce744ebf569bccec62901fcd2b7973c5664552089",
+    "submitted_sha256": "6aa6348708b36d155bb087cce744ebf569bccec62901fcd2b7973c5664552089",
+    "same": true,
+    "style_kept": true,
+    "authorized_exception": null
+  },
+  "casual4": {
+    "prompt_sha256": "955ac5349da8438beee9fabd97399dfdefcdfe3ceff3f1a3a1bd9270441951ea",
+    "submitted_sha256": "955ac5349da8438beee9fabd97399dfdefcdfe3ceff3f1a3a1bd9270441951ea",
+    "same": true,
+    "style_kept": true,
+    "authorized_exception": null
+  },
+  "casual5": {
+    "prompt_sha256": "845242b485b3a124108fd548c379383f377b2ceac08c4b1c465ab8d4d2f123f2",
+    "submitted_sha256": "fdea7d73f99088ddd8cbf652123ac7feecad24cce9071fe88dcb12182856afd2",
+    "same": false,
+    "style_kept": true,
+    "authorized_exception": "Authorized free-scene SCENE replacement; all identity, style, expression, intensity and anatomy paragraphs retained"
+  },
+  "casual6": {
+    "prompt_sha256": "dc67a04b05ff552435b70c6c5cf32256872debc090fb9ef65895413cf465661c",
+    "submitted_sha256": "dc67a04b05ff552435b70c6c5cf32256872debc090fb9ef65895413cf465661c",
+    "same": true,
+    "style_kept": true,
+    "authorized_exception": null
+  },
+  "casual7": {
+    "prompt_sha256": "24bcfc7986359a280c964b076a646d56042f01081d62acbcb1de9f90f71111ac",
+    "submitted_sha256": "24bcfc7986359a280c964b076a646d56042f01081d62acbcb1de9f90f71111ac",
+    "same": true,
+    "style_kept": true,
+    "authorized_exception": null
+  },
+  "casual8": {
+    "prompt_sha256": "4b32191b3d25566fa68062af9c48185356f7cdffd92f5814ab485afdf7d173c0",
+    "submitted_sha256": "7e1d0fa1de7a1c502261e350944cf6e5fa23da94cddd72b236b203357ac16088",
+    "same": false,
+    "style_kept": true,
+    "authorized_exception": "Authorized free-scene SCENE replacement; all identity, style, expression, intensity and anatomy paragraphs retained"
+  },
+  "casual9": {
+    "prompt_sha256": "ca5af492c447c885f98c847968298218b23faafdd493646c93ee321a5391c9b7",
+    "submitted_sha256": "ca5af492c447c885f98c847968298218b23faafdd493646c93ee321a5391c9b7",
+    "same": true,
+    "style_kept": true,
+    "authorized_exception": null
+  },
+  "casual10": {
+    "prompt_sha256": "10b288b2ecd711d8607db4c23c4ef1feefd8986a5924909c99cdc4391294c4c3",
+    "submitted_sha256": "10b288b2ecd711d8607db4c23c4ef1feefd8986a5924909c99cdc4391294c4c3",
+    "same": true,
+    "style_kept": true,
+    "authorized_exception": null
+  },
+  "casual11": {
+    "prompt_sha256": "ddc7be48fba86691be31897987aa7c902877d6fbf0eff022ed6be3873187a915",
+    "submitted_sha256": "5d5f714cb4ece8ef363cc3757a157683d7c55734e2e5ac91753883124022c006",
+    "same": false,
+    "style_kept": true,
+    "authorized_exception": "Authorized free-outfit replacement of Outfit line only, after reading outfit-catalog.md"
+  },
+  "casual90": {
+    "prompt_sha256": "013015513970562c5b0c7ce9114429c3dff3ac5b4b6373cc1618a2465d3ddea2",
+    "submitted_sha256": "013015513970562c5b0c7ce9114429c3dff3ac5b4b6373cc1618a2465d3ddea2",
+    "same": true,
+    "style_kept": true,
+    "authorized_exception": null
+  }
+}
