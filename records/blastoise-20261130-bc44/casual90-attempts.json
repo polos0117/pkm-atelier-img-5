@@ -1,0 +1,22 @@
+{
+  "slot": "casual90",
+  "reference_sha256": "a519b6acdcf57d41c03e80c6f907d99c323f868a6fd64ebcab46c7cd175d3c3d",
+  "attempts": [
+    {
+      "attempt": 1,
+      "level": "bold",
+      "status": "blocked_no_image_returned",
+      "request_id": "57ce014e-7cda-4428-9239-ee531c9ced2d",
+      "prompt_sha256": "43a10f6c155a94f0f3624f456ad361f1c10519d8bb2576af5c707c20a8d358f9"
+    },
+    {
+      "attempt": 2,
+      "level": "bold",
+      "status": "accepted",
+      "prompt_sha256": "43a10f6c155a94f0f3624f456ad361f1c10519d8bb2576af5c707c20a8d358f9",
+      "same_prompt": true,
+      "original_sha256": "903c70a6d08912449a06af262845038238f390bc1e45c3f3736457ba643b8594",
+      "output_sha256": "04070aa15fa66b7be9b3a717d634a04c51083c64b50974139019c6963d6cca4c"
+    }
+  ]
+}
