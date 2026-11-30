@@ -1,0 +1,215 @@
+{
+ "reference_selection": 6,
+ "style": "anime_25d_gloss_r2",
+ "anatomy_tool": "unavailable: mediapipe is not installed",
+ "cuts": {
+  "light": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Painted soft gradients model the nose, lips, cheeks and chin; fine coloured facial edges and dimensional fabric/armor rendering."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both arms, legs, gloved hands and feet visible; palm and resting hand attached.",
+    "overlay_checked": false,
+    "note": "Manual visual inspection; hidden or cropped anatomy is recorded, not inferred as visible."
+   },
+   "status": "accepted"
+  },
+  "casual1": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Painted soft gradients model the nose, lips, cheeks and chin; fine coloured facial edges and dimensional fabric/armor rendering."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Two arms attached; right hand grips cone with thumb and fingers partially occluded; left hand rests on knee; both feet visible.",
+    "overlay_checked": false,
+    "note": "Manual visual inspection; hidden or cropped anatomy is recorded, not inferred as visible."
+   },
+   "status": "accepted"
+  },
+  "casual2": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Painted soft gradients model the nose, lips, cheeks and chin; fine coloured facial edges and dimensional fabric/armor rendering."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Two arms attached, one grips wand and one presents palm; both feet visible.",
+    "overlay_checked": false,
+    "note": "Manual visual inspection; hidden or cropped anatomy is recorded, not inferred as visible."
+   },
+   "status": "accepted"
+  },
+  "casual3": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Painted soft gradients model the nose, lips, cheeks and chin; fine coloured facial edges and dimensional fabric/armor rendering."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both hands grip flute pieces, thumbs and fingers follow each grip; shoulders, forearms connected; lower body out of frame.",
+    "overlay_checked": false,
+    "note": "Manual visual inspection; hidden or cropped anatomy is recorded, not inferred as visible."
+   },
+   "status": "accepted"
+  },
+  "casual4": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Painted soft gradients model the nose, lips, cheeks and chin; fine coloured facial edges and dimensional fabric/armor rendering."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both arms attached; hands overlap around cloth, some fingers occluded; both legs and feet visible.",
+    "overlay_checked": false,
+    "note": "Manual visual inspection; hidden or cropped anatomy is recorded, not inferred as visible."
+   },
+   "status": "accepted"
+  },
+  "casual5": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Painted soft gradients model the nose, lips, cheeks and chin; fine coloured facial edges and dimensional fabric/armor rendering."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both arms lead toward basket; one hand visible gripping basket, other partly hidden; both legs and feet visible.",
+    "overlay_checked": false,
+    "note": "Manual visual inspection; hidden or cropped anatomy is recorded, not inferred as visible."
+   },
+   "status": "accepted"
+  },
+  "casual6": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Painted soft gradients model the nose, lips, cheeks and chin; fine coloured facial edges and dimensional fabric/armor rendering."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "One hand grips kite spar, other holds spool; both arms attach naturally; lower legs out of crop.",
+    "overlay_checked": false,
+    "note": "Manual visual inspection; hidden or cropped anatomy is recorded, not inferred as visible."
+   },
+   "status": "accepted"
+  },
+  "casual7": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Painted soft gradients model the nose, lips, cheeks and chin; fine coloured facial edges and dimensional fabric/armor rendering."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Near arm rests on bath edge with five fingers visible; far arm partly occluded at water; lower body hidden by water/crop.",
+    "overlay_checked": false,
+    "note": "Manual visual inspection; hidden or cropped anatomy is recorded, not inferred as visible."
+   },
+   "status": "accepted"
+  },
+  "casual8": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Painted soft gradients model the nose, lips, cheeks and chin; fine coloured facial edges and dimensional fabric/armor rendering."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Near hand rests on desk, far hand by hip; fingers partly hidden by gloves/pose, no detached limbs.",
+    "overlay_checked": false,
+    "note": "Manual visual inspection; hidden or cropped anatomy is recorded, not inferred as visible."
+   },
+   "status": "accepted"
+  },
+  "casual9": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Painted soft gradients model the nose, lips, cheeks and chin; fine coloured facial edges and dimensional fabric/armor rendering."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both shoulders connect to upper arms that exit lower crop; hands and lower body outside crop.",
+    "overlay_checked": false,
+    "note": "Manual visual inspection; hidden or cropped anatomy is recorded, not inferred as visible."
+   },
+   "status": "accepted"
+  },
+  "casual10": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Painted soft gradients model the nose, lips, cheeks and chin; fine coloured facial edges and dimensional fabric/armor rendering."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both forearms overlap on chair back; one hand visible and one occluded, no extra arms; legs out of crop.",
+    "overlay_checked": false,
+    "note": "Manual visual inspection; hidden or cropped anatomy is recorded, not inferred as visible."
+   },
+   "status": "accepted"
+  },
+  "casual11": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Painted soft gradients model the nose, lips, cheeks and chin; fine coloured facial edges and dimensional fabric/armor rendering."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "One hand grips rail, other palm open with five fingers; two legs and feet visible.",
+    "overlay_checked": false,
+    "note": "Manual visual inspection; hidden or cropped anatomy is recorded, not inferred as visible."
+   },
+   "status": "accepted"
+  },
+  "casual90": {
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Painted soft gradients model the nose, lips, cheeks and chin; fine coloured facial edges and dimensional fabric/armor rendering."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both hands hold cloth edges, thumbs partially hidden by cloth; both arms connected, lower body out of crop.",
+    "overlay_checked": false,
+    "note": "Manual visual inspection; hidden or cropped anatomy is recorded, not inferred as visible."
+   },
+   "status": "accepted"
+  }
+ }
+}
