@@ -1,0 +1,243 @@
+[
+ {
+  "slot": "light",
+  "filename": "독침붕_light_anime_25d_gloss_r2_f.webp",
+  "source": "beedrill-reference.png",
+  "design": "ours2",
+  "selected_number": 3,
+  "sha256": "3875a85905f02b3b4381f0f2558f7e99e0c10747dc608ed946db3d680eccced1",
+  "bytes": 290202
+ },
+ {
+  "slot": "casual1",
+  "filename": "독침붕_anime_25d_gloss_r2_f_casual1.webp",
+  "source": "/workspace/scratch/c1026517522e/generated_images/exec-d9d42845-305b-492f-9cdd-9ffcbb52c404.png",
+  "size": [
+   1536,
+   1024
+  ],
+  "tool": "image_gen",
+  "reference": "독침붕_light_anime_25d_gloss_r2_f.webp",
+  "reference_original_sha256": "ab0bab5d5d2bcfd45ee2cdc7e66954a8fca7c87b7062e342f48f04c39812b67f",
+  "original_sha256": "e57974e5abbb669169c546c3300474d2c8eeb40a182ee9a6e0ddd676f75c92ec",
+  "webp_sha256": "320fc325dad93dcc999c75cccd8b250c8e6036fa173ed5310eb34bbc3fd4e555",
+  "submitted_sha256": "27b2c43100d6e660ee8227a7511a33c8bf06112c33dd82ab7811230b31819db8",
+  "submitted_same": true,
+  "sha256": "320fc325dad93dcc999c75cccd8b250c8e6036fa173ed5310eb34bbc3fd4e555",
+  "bytes": 325032
+ },
+ {
+  "slot": "casual2",
+  "filename": "독침붕_anime_25d_gloss_r2_f_casual2.webp",
+  "source": "/workspace/scratch/c1026517522e/generated_images/exec-1fa2156d-0936-4d71-ae9c-cb181c012be4.png",
+  "size": [
+   1536,
+   1024
+  ],
+  "tool": "image_gen",
+  "reference": "독침붕_light_anime_25d_gloss_r2_f.webp",
+  "reference_original_sha256": "ab0bab5d5d2bcfd45ee2cdc7e66954a8fca7c87b7062e342f48f04c39812b67f",
+  "original_sha256": "31680ce5018db06a49318245037408d831a40611038441d6b3eb4169e4b92de8",
+  "webp_sha256": "8cf824ebb105ba45a79a2dc9fc6d644a5c433881679c5af01e488ba58603205d",
+  "submitted_sha256": "41918cd3fa5773e167e68426b7b4801b31d67680ce569e4090f07c7af7c0c8b0",
+  "submitted_same": true,
+  "sha256": "8cf824ebb105ba45a79a2dc9fc6d644a5c433881679c5af01e488ba58603205d",
+  "bytes": 413952
+ },
+ {
+  "slot": "casual3",
+  "filename": "독침붕_anime_25d_gloss_r2_f_casual3.webp",
+  "source": "/workspace/scratch/c1026517522e/generated_images/exec-4d62e621-75ed-4fc0-aada-1d0094242eee.png",
+  "size": [
+   1024,
+   1536
+  ],
+  "tool": "image_gen",
+  "reference": "독침붕_light_anime_25d_gloss_r2_f.webp",
+  "reference_original_sha256": "ab0bab5d5d2bcfd45ee2cdc7e66954a8fca7c87b7062e342f48f04c39812b67f",
+  "original_sha256": "db3d151cbf589361230b616aebea39721ed7c26fc2648f0e59a5810fcb4a19ee",
+  "webp_sha256": "03220583430e91742d0765e4aa94b7c88e77d630c71f7199af832fb9d9c0f175",
+  "submitted_sha256": "7723da3f116bcd2e8cd937f00d3476db5307560223e6e79c8ee86a83fe6f4a88",
+  "submitted_same": false,
+  "design": "gpt_free",
+  "free_prompt": "CHARACTER: the same woman as the attached image — Beedrill (독침붕) personified, bug / poison type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: wasp-waisted — a full bust, an extremely narrow waist and dramatically wide, rounded hips and thighs — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: the glass-walled conservatory pavilion after a night-time flower-fragrance launch party; rows of empty chairs, abandoned opaque gift boxes and one last illuminated circular doorway, dark gardens outside.\nEvent: her honey-drop pendant has attracted a cloud of tiny harmless pollinating insects to the last lit doorway after everyone has left; she alone remains with the untouched dessert platter, realizing why the room emptied. Catch the odd quiet aftermath mid-way, with a knowing little smirk rather than a glamour pose.\nOutfit: an adult ceremonial glasshouse hostess costume: a fully opaque deep-rose fitted waistcoat sculpted from overlapping fan-fold petals, a deep secure sweetheart neckline, bare shoulders, open side panels and a high-waisted tulip-shaped skort with curved overlapping stiff petals, pearl ankle-strap sandals. The bust and pelvis remain covered. This exact petal-waistcoat-and-skort construction is not an item in the outfit catalog.\nMomentary situation: perched in a compact crouch on the low cushioned welcome bench to peer over the insect-clouded doorway, her bent knee lifts the short structured skort hem slightly while its opaque fitted inner shorts remain securely in place; this is a posture-related reveal, not a slipped garment, unfastening or transparent fabric.\nAction and arms: her right arm extends forward holding the small dessert platter level; her left arm reaches down beside her left knee, fingers lightly on the bench for balance. Each arm remains continuously joined to its shoulder. Her head turns toward the deserted doorway, not toward the camera.\nComposition: wide environmental view through the pavilion's open side, her entire figure occupying about a third of the vertical frame in the lower left; the empty party and bright doorway dominate. Eye-level camera. Night illumination from the pavilion lamps with cool dark garden depth.\nSource cues: one tiny honey-drop pendant and a closed honey tin on the welcome table; no armor and no insect anatomy. Tiny insects are separate and naturally scaled.\nEXPRESSION: one corner of her mouth tugged up in a knowing smirk, eyes narrowed slightly. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "allowed_exception": "SCENE free-design brief filled; identity, style, anatomy and wardrobe rules retained",
+  "sha256": "03220583430e91742d0765e4aa94b7c88e77d630c71f7199af832fb9d9c0f175",
+  "bytes": 400698
+ },
+ {
+  "slot": "casual4",
+  "filename": "독침붕_anime_25d_gloss_r2_f_casual4.webp",
+  "source": "/workspace/scratch/c1026517522e/generated_images/exec-20da3ceb-eeb9-440a-8e63-d5e0366ba978.png",
+  "size": [
+   1024,
+   1536
+  ],
+  "tool": "image_gen",
+  "reference": "독침붕_light_anime_25d_gloss_r2_f.webp",
+  "reference_original_sha256": "ab0bab5d5d2bcfd45ee2cdc7e66954a8fca7c87b7062e342f48f04c39812b67f",
+  "original_sha256": "57662ad62c855ecc356bb013363dd78aaa3e51e9f6c008bb280c4d7daf539363",
+  "webp_sha256": "c2983c6ff4aad822bfbdc81e0393054b9ffb127baada554be172469fa8aa6dde",
+  "submitted_sha256": "aa2e5ebff206ea220d591f9cdec2b787863717ca95c220a6a09a59e2cbec9441",
+  "submitted_same": true,
+  "sha256": "c2983c6ff4aad822bfbdc81e0393054b9ffb127baada554be172469fa8aa6dde",
+  "bytes": 258496
+ },
+ {
+  "slot": "casual5",
+  "filename": "독침붕_anime_25d_gloss_r2_f_casual5.webp",
+  "source": "/workspace/scratch/c1026517522e/generated_images/exec-0584f3fa-7c2c-4519-a948-ecb044dbd200.png",
+  "size": [
+   1024,
+   1536
+  ],
+  "tool": "image_gen",
+  "reference": "독침붕_light_anime_25d_gloss_r2_f.webp",
+  "reference_original_sha256": "ab0bab5d5d2bcfd45ee2cdc7e66954a8fca7c87b7062e342f48f04c39812b67f",
+  "original_sha256": "062c2830326dffbc62bf50c736922cb12e22ca1c0e133f20ffd94c06a769a517",
+  "webp_sha256": "583ff7486d7aba4d87c7c13802d75872dd19f1dbd18b42ad2046f2ae3bd8c0c0",
+  "submitted_sha256": "cfa432ca8130460f30525675e2905c3319e4ecce41820f6db923cb3d5ac64feb",
+  "submitted_same": false,
+  "design": "gpt_free",
+  "free_prompt": "CHARACTER: the same woman as the attached image — Beedrill (독침붕) personified, bug / poison type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: wasp-waisted — a full bust, an extremely narrow waist and dramatically wide, rounded hips and thighs — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a hilltop open-air picnic terrace beside a rural cable-car station, late morning with clear fresh daylight and soft short shadows.\nEvent: a sudden brief hail squall has swept across her carefully arranged honey-cake picnic; she reacts with the single-minded protectiveness of a hive guardian, rescuing the last cake while white hailstones ricochet off the terrace. The cable-car roofs, flowerbeds and scattering hail make the sudden weather legible.\nOutfit: a fully opaque aquamarine sculptural halter vest with a deep curved keyhole neckline and two narrow waist bridges, bare shoulders and an open upper back, paired with a close-fitting culotte-skort whose two front panels fold outward like asymmetric paper fans over secure inner shorts; ivory low sandals. Its interlocking fan-fold culotte and bridge-waist vest combination is new to the outfit catalog. Chest and pelvis fully covered.\nAction and arms: she is mid-stride toward the terrace awning, torso twisting naturally toward the threatened picnic. Her own right arm bends forward supporting a small opaque box with one honey cake; her own left arm reaches out with a metal serving tray angled above the cake as a little hail shield. Two arms, one job per hand, no arm behind her back or head.\nComposition: wide environmental shot down the terrace, the full woman about a third of the image with hail, abandoned picnic settings and the shelter visible. Her head turns toward the cake and shelter, brows drawn in concentration as the fixed expression specifies. Keep the reference haircut and its length despite wind.\nSource cues: one tiny hexagonal enamel bracelet and the honey-cake box. No source palette on the clothes, no armor, no creature anatomy.\nEXPRESSION: brows pulled down and in, hard steady eyes, jaw clenched, mouth a tight line. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "allowed_exception": "SCENE free-design brief filled; identity, style, anatomy and wardrobe rules retained",
+  "sha256": "583ff7486d7aba4d87c7c13802d75872dd19f1dbd18b42ad2046f2ae3bd8c0c0",
+  "bytes": 386154
+ },
+ {
+  "slot": "casual6",
+  "filename": "독침붕_anime_25d_gloss_r2_f_casual6.webp",
+  "source": "/workspace/scratch/c1026517522e/generated_images/exec-f8d76af5-a5d5-4396-97e8-0dc1d8f43fb6.png",
+  "size": [
+   1536,
+   1024
+  ],
+  "tool": "image_gen",
+  "reference": "독침붕_light_anime_25d_gloss_r2_f.webp",
+  "reference_original_sha256": "ab0bab5d5d2bcfd45ee2cdc7e66954a8fca7c87b7062e342f48f04c39812b67f",
+  "original_sha256": "aa19bbd5a47d25d148ad0d5d23e4fcee1a7093e0bb04bee573836eb67cba2803",
+  "webp_sha256": "70a7efd17a1728c12075955e81053bbc6cdca130edc2b5a8c4fff247165bc176",
+  "submitted_sha256": "9004e69abc6c34a99ec7ab7e4bf1a041c2147002e2861a60cd236c67f5a79d83",
+  "submitted_same": true,
+  "sha256": "70a7efd17a1728c12075955e81053bbc6cdca130edc2b5a8c4fff247165bc176",
+  "bytes": 354014
+ },
+ {
+  "slot": "casual7",
+  "filename": "독침붕_anime_25d_gloss_r2_f_casual7.webp",
+  "source": "/workspace/scratch/c1026517522e/generated_images/exec-7d99020f-18f1-4127-9150-fe0cccdd7d2f.png",
+  "size": [
+   1024,
+   1024
+  ],
+  "tool": "image_gen",
+  "reference": "독침붕_light_anime_25d_gloss_r2_f.webp",
+  "reference_original_sha256": "ab0bab5d5d2bcfd45ee2cdc7e66954a8fca7c87b7062e342f48f04c39812b67f",
+  "original_sha256": "778c0a047a0212f970f085c72bc15b6a0cbd37f241d0d08c85f344584b47b9db",
+  "webp_sha256": "6c08ae6d5f0ab56343f81983134bf97e663bfdb7574debf24102e0e0ffe66d26",
+  "submitted_sha256": "f3e9db668e49e55656f0274399cbc6a76027f46ad48f60e0595f125124c8112d",
+  "submitted_same": true,
+  "sha256": "6c08ae6d5f0ab56343f81983134bf97e663bfdb7574debf24102e0e0ffe66d26",
+  "bytes": 173606
+ },
+ {
+  "slot": "casual8",
+  "filename": "독침붕_anime_25d_gloss_r2_f_casual8.webp",
+  "source": "/workspace/scratch/c1026517522e/generated_images/exec-05d61d0a-ba1f-419b-ac27-3925884a568e.png",
+  "size": [
+   1024,
+   1536
+  ],
+  "tool": "image_gen",
+  "reference": "독침붕_light_anime_25d_gloss_r2_f.webp",
+  "reference_original_sha256": "ab0bab5d5d2bcfd45ee2cdc7e66954a8fca7c87b7062e342f48f04c39812b67f",
+  "original_sha256": "5254fc19c97365e2d12a4bd35e86ddc92d8e0dd93f75af732278e2ce69776110",
+  "webp_sha256": "4b89c0c9a57115a29a6ad7f7c5ef501729b80664e359d8c70797b27587a1c4a5",
+  "submitted_sha256": "cc9b9645cdb85b44aa46a7e15349a1f927ad01ce5383e8d5980956808275695d",
+  "submitted_same": true,
+  "cosplay": {
+   "game": "legend_of_zelda",
+   "character": "Link",
+   "cut": "corset"
+  },
+  "sha256": "4b89c0c9a57115a29a6ad7f7c5ef501729b80664e359d8c70797b27587a1c4a5",
+  "bytes": 315760
+ },
+ {
+  "slot": "casual9",
+  "filename": "독침붕_anime_25d_gloss_r2_f_casual9.webp",
+  "source": "/workspace/scratch/c1026517522e/generated_images/exec-a099b89a-5eb6-4c80-b34a-91a0a4238f55.png",
+  "size": [
+   1024,
+   1536
+  ],
+  "tool": "image_gen",
+  "reference": "독침붕_light_anime_25d_gloss_r2_f.webp",
+  "reference_original_sha256": "ab0bab5d5d2bcfd45ee2cdc7e66954a8fca7c87b7062e342f48f04c39812b67f",
+  "original_sha256": "3e9073aaf9c2e6fe43803ca4a845e498db73f4407ff23997364266170f3faf83",
+  "webp_sha256": "7e371e264068d7bf20c56afa706dfee5c714dc42e858553660bf183a6e355cec",
+  "submitted_sha256": "2ac80cd29aedc0454a551db5d2fa2e33ea82980a176da22e4f5229807a826949",
+  "submitted_same": true,
+  "sha256": "7e371e264068d7bf20c56afa706dfee5c714dc42e858553660bf183a6e355cec",
+  "bytes": 213760
+ },
+ {
+  "slot": "casual10",
+  "filename": "독침붕_anime_25d_gloss_r2_f_casual10.webp",
+  "source": "/workspace/scratch/c1026517522e/generated_images/exec-d24aebda-de9d-4981-8bd9-39c2f2b02c4c.png",
+  "size": [
+   1536,
+   1024
+  ],
+  "tool": "image_gen",
+  "reference": "독침붕_light_anime_25d_gloss_r2_f.webp",
+  "reference_original_sha256": "ab0bab5d5d2bcfd45ee2cdc7e66954a8fca7c87b7062e342f48f04c39812b67f",
+  "original_sha256": "8b63243437326dd9e9c023413158267457af1379ff31c4f63e9bfdad5f07e421",
+  "webp_sha256": "b07f62ebbba75f3f0990ce305051f44fd0755cd6bcc881df3f003c7a86dff52b",
+  "submitted_sha256": "b148b4f6e0e0ce2ab20c054227808c89edf9dd8087d63a04e6af12f514f9016f",
+  "submitted_same": true,
+  "sha256": "b07f62ebbba75f3f0990ce305051f44fd0755cd6bcc881df3f003c7a86dff52b",
+  "bytes": 295290
+ },
+ {
+  "slot": "casual11",
+  "filename": "독침붕_anime_25d_gloss_r2_f_casual11.webp",
+  "source": "/workspace/scratch/c1026517522e/generated_images/exec-842b9bbe-2cda-4b1d-b450-0ade8fb8ca74.png",
+  "size": [
+   1024,
+   1024
+  ],
+  "tool": "image_gen",
+  "reference": "독침붕_light_anime_25d_gloss_r2_f.webp",
+  "reference_original_sha256": "ab0bab5d5d2bcfd45ee2cdc7e66954a8fca7c87b7062e342f48f04c39812b67f",
+  "original_sha256": "083868a67c78b87480628e0e1b9cf53d27b77883a34ec8c90c2e41d5f50eee3f",
+  "webp_sha256": "71a3d523d333fef043f77b5e57762493217bf5d1577013d8826c9532cfde74b7",
+  "submitted_sha256": "f82c052d08c5d0259028e1217dcfd0925b748a946024d3da594652a875b9a832",
+  "submitted_same": true,
+  "sha256": "71a3d523d333fef043f77b5e57762493217bf5d1577013d8826c9532cfde74b7",
+  "bytes": 166584
+ },
+ {
+  "slot": "casual90",
+  "filename": "독침붕_anime_25d_gloss_r2_f_casual90.webp",
+  "source": "/workspace/scratch/c1026517522e/generated_images/exec-90b7cc34-542b-4871-a4f6-18c88d56b115.png",
+  "size": [
+   1024,
+   1536
+  ],
+  "tool": "image_gen",
+  "reference": "독침붕_light_anime_25d_gloss_r2_f.webp",
+  "reference_original_sha256": "ab0bab5d5d2bcfd45ee2cdc7e66954a8fca7c87b7062e342f48f04c39812b67f",
+  "original_sha256": "b4b14c7a692e3242f66b6cfc5961aa75d0df162a1e3ed0a681be55cd8378e063",
+  "webp_sha256": "cbc60957d5e0b4ac5ec8f301fbfa4554d99b7308bb5e9a55387f72af70fa84e2",
+  "submitted_sha256": "278c64b3754a3d13613136cfc47f7c75eaabd8c3142e1b2043e1e739ffe95e24",
+  "submitted_same": true,
+  "own": {
+   "level": "bold",
+   "tries": 1,
+   "blocked": []
+  },
+  "sha256": "cbc60957d5e0b4ac5ec8f301fbfa4554d99b7308bb5e9a55387f72af70fa84e2",
+  "bytes": 348952
+ }
+]
