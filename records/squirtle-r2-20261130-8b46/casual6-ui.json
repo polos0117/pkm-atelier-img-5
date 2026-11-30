@@ -1,0 +1,195 @@
+{
+  "storage": {
+    "last": "꼬부기",
+    "cards": {
+      "꼬부기": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "curious",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "2:3",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly active",
+              "source_influence": "subtle",
+              "separates_preference": "balanced"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "event": true,
+              "light": true,
+              "ofam": true,
+              "item": true,
+              "expose": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "gaze": true,
+              "expr": true,
+              "cosplay": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "pc_bang",
+            "time": "lamplight",
+            "event": "note_slide",
+            "light": "top",
+            "ofam": "game_cosplay",
+            "item": "gc_one_piece",
+            "expose": [
+              "sweetheart neckline",
+              "cutout waist"
+            ],
+            "posture": "lean_wall",
+            "support": "back_wall",
+            "frame": "chest_up",
+            "body": "front_3q",
+            "head": "with_body",
+            "camera": "eye",
+            "right": "arms_crossed",
+            "left": "arms_crossed",
+            "gaze": "camera",
+            "preset": "crossed_wall",
+            "cosplay": {
+              "game": "dark_souls",
+              "character": "the Chosen Undead in Elite Knight armour",
+              "cut": "one_piece",
+              "round": 1
+            },
+            "turn": "left",
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Squirtle (꼬부기) personified, water type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her wearing the game cosplay chosen in SCENE — a daring adult cosplay of the named video-game character, as worn to a cosplay convention, a photo shoot or a night in. In this cut the outfit itself shows that game character: its recognisable colours, shapes and parts. She is a woman wearing that character's cosplay — she is not that character. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image. Both shoulders and upper arms show and run on past the edge — never an armless torso.\n\nSCREENS: any monitor, cabinet, handheld, box or poster shows only abstract colored light, simple shapes or blank art — no recognisable game, character, logo, title or interface, no readable text.\n\nSCENE (chosen):\nPlace: a PC-bang gaming booth — a padded gaming chair before twin glowing monitors and a backlit keyboard, rows of booths behind her in neon-blue light\nEVENT — the picture is about this instant, caught mid-way: a folded paper note has just been slid across the table to her — she is pinning it under one fingertip and peeking at it while pretending not to look.\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of the Chosen Undead in Elite Knight armour from Dark Souls — the Elite Knight armour — a fitted steel breastplate, a short faded rust-red tabard, steel pauldrons, gauntlets and greaves, with a frayed cloth scarf, cut as a high-cut one-piece swimsuit\nCut: sweetheart neckline and cutout waist built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her hands, shoulders and gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; camera at her eye level.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nEXPRESSION: one brow raised higher, eyes wide and attentive, lips slightly parted. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — more shoulder, neckline and upper-back exposure inside the crop; cover the chest\naction_level: mostly active — an active mid-action moment compatible with the selected pose\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face and hair — not its armor, garment, jewelry, hair ornaments or background. The cosplay must read at first glance as that game character's look, rebuilt as a glamorous adult outfit; her face and hair colour stay exactly as in the attached image and her body follows the BODY TYPE line — never the character's face, hair colour or body, no wig, no logo or readable text.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+  "plan": {
+    "cut": 6,
+    "treeV": 2,
+    "era": "now",
+    "place": "pc_bang",
+    "ofam": "game_cosplay",
+    "item": "gc_one_piece",
+    "cosplay": {
+      "game": "dark_souls",
+      "character": "the Chosen Undead in Elite Knight armour",
+      "cut": "one_piece",
+      "round": 1
+    },
+    "garments": [
+      "swimsuit"
+    ],
+    "ocolor": "",
+    "weather": "",
+    "time": "lamplight",
+    "moment": "",
+    "light": "top",
+    "spot": "",
+    "depth": "",
+    "view": "",
+    "posture": "lean_wall",
+    "support": "back_wall",
+    "frame": "chest_up",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "arms_crossed",
+    "left": "arms_crossed",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "preset": "crossed_wall",
+    "turn": "left",
+    "expr": "curious",
+    "aspect": "2:3",
+    "event": "note_slide",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active",
+      "source_influence": "subtle",
+      "separates_preference": "balanced"
+    },
+    "expose": [
+      "sweetheart neckline",
+      "cutout waist"
+    ],
+    "lead": "action",
+    "shade": ""
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "image_gen",
+    "original_sha256": "87940ae195b1bf020d03c2fec04ec0b3abec124de279f55454e8d4784d937599",
+    "output_sha256": "c2c1ed7d961d81a67a2ca5867c72a98adf00054d4c8ac08317a27d19da2285fa",
+    "reference": "꼬부기_light_anime_25d_gloss_r2_f.webp",
+    "reference_original_sha256": "9a71ea916acf85ba7ee621eb93ea22358361647a24dc9c19477f0046feda3bd8",
+    "submitted_sha256": "96848520afdc19d794f22b796f6a6bdcdf9742568b7db7467d160bb45a1269b9",
+    "submitted_same": true,
+    "attempts": 1,
+    "cosplay": {
+      "game": "dark_souls",
+      "character": "the Chosen Undead in Elite Knight armour",
+      "cut": "one_piece"
+    }
+  }
+}
