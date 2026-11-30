@@ -1,0 +1,178 @@
+{
+  "card": "단데기",
+  "style": "anime_25d_gloss_r2",
+  "selected_candidate": 5,
+  "regenerations": 0,
+  "reference_sha256": "93da6a5fb227dc9e3b5a9c3100c0bde46a890bcaf897c67079b62d67f2fdf64e",
+  "cuts": {
+    "light": {
+      "accepted": true,
+      "visual_note": "Selected candidate 5, GPT design 1. Two human arms and legs; hair, head and boots inside frame. Mechanical shell behind the shoulders is armor, not anatomy.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands attached through wrists; some fingers occluded by props, grips or crop. No obvious duplicated hands or extra digits observed.",
+        "overlay_checked": false,
+        "note": "Selected candidate 5, GPT design 1. Two human arms and legs; hair, head and boots inside frame. Mechanical shell behind the shoulders is armor, not anatomy."
+      }
+    },
+    "casual1": {
+      "accepted": true,
+      "visual_note": "Popping bottle and airborne cork/foam visible. Both arms connect; gripping fingers partly occluded. Crop includes more hips than planned waist-up; retained as framing variation.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands attached through wrists; some fingers occluded by props, grips or crop. No obvious duplicated hands or extra digits observed.",
+        "overlay_checked": false,
+        "note": "Popping bottle and airborne cork/foam visible. Both arms connect; gripping fingers partly occluded. Crop includes more hips than planned waist-up; retained as framing variation."
+      }
+    },
+    "casual2": {
+      "accepted": true,
+      "visual_note": "Lantern tassel and tram rail each held by one connected arm, two legs visible. Figure occupies more of the frame than the requested one-third. Retained; no new generation.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands attached through wrists; some fingers occluded by props, grips or crop. No obvious duplicated hands or extra digits observed.",
+        "overlay_checked": false,
+        "note": "Lantern tassel and tram rail each held by one connected arm, two legs visible. Figure occupies more of the frame than the requested one-third. Retained; no new generation."
+      }
+    },
+    "casual3": {
+      "accepted": true,
+      "visual_note": "Orbital cupola and open book visible. Both hands grip book; crossed legs joined naturally. Eyes read closer to viewer than book; retained gaze variation.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands attached through wrists; some fingers occluded by props, grips or crop. No obvious duplicated hands or extra digits observed.",
+        "overlay_checked": false,
+        "note": "Orbital cupola and open book visible. Both hands grip book; crossed legs joined naturally. Eyes read closer to viewer than book; retained gaze variation."
+      }
+    },
+    "casual4": {
+      "accepted": true,
+      "visual_note": "Rain, fishing hook and bait visible between connected hands. Taupe swimwear and loose yukata visible. Seated legs partly cropped.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands attached through wrists; some fingers occluded by props, grips or crop. No obvious duplicated hands or extra digits observed.",
+        "overlay_checked": false,
+        "note": "Rain, fishing hook and bait visible between connected hands. Taupe swimwear and loose yukata visible. Seated legs partly cropped."
+      }
+    },
+    "casual5": {
+      "accepted": true,
+      "visual_note": "Pink roleplay costume, mug and car interior visible. Two connected arms, cup grip partly hides fingers; one hand rests on knee.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands attached through wrists; some fingers occluded by props, grips or crop. No obvious duplicated hands or extra digits observed.",
+        "overlay_checked": false,
+        "note": "Pink roleplay costume, mug and car interior visible. Two connected arms, cup grip partly hides fingers; one hand rests on knee."
+      }
+    },
+    "casual6": {
+      "accepted": true,
+      "visual_note": "Cocoon costume and gala setting visible. Chest crop includes both shoulders and upper arms, hands outside frame.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands attached through wrists; some fingers occluded by props, grips or crop. No obvious duplicated hands or extra digits observed.",
+        "overlay_checked": false,
+        "note": "Cocoon costume and gala setting visible. Chest crop includes both shoulders and upper arms, hands outside frame."
+      }
+    },
+    "casual7": {
+      "accepted": true,
+      "visual_note": "Plum lingerie-style pajamas, collar raised toward face, livehouse audience visible. Main figure has two connected arms and legs; fingers partly hidden in fabric.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands attached through wrists; some fingers occluded by props, grips or crop. No obvious duplicated hands or extra digits observed.",
+        "overlay_checked": false,
+        "note": "Plum lingerie-style pajamas, collar raised toward face, livehouse audience visible. Main figure has two connected arms and legs; fingers partly hidden in fabric."
+      }
+    },
+    "casual8": {
+      "accepted": true,
+      "visual_note": "Cosplay-inspired orange knit dress, bouquet and photographic studio visible. Both hands hold bouquet. Event overrides squat pose; standing result retained.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands attached through wrists; some fingers occluded by props, grips or crop. No obvious duplicated hands or extra digits observed.",
+        "overlay_checked": false,
+        "note": "Cosplay-inspired orange knit dress, bouquet and photographic studio visible. Both hands hold bouquet. Event overrides squat pose; standing result retained."
+      }
+    },
+    "casual9": {
+      "accepted": true,
+      "visual_note": "White swimwear, drifting tray and folded note visible; one hand lifts note and the other braces on chaise. Both legs and feet connected. Figure larger than wide brief, retained.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands attached through wrists; some fingers occluded by props, grips or crop. No obvious duplicated hands or extra digits observed.",
+        "overlay_checked": false,
+        "note": "White swimwear, drifting tray and folded note visible; one hand lifts note and the other braces on chaise. Both legs and feet connected. Figure larger than wide brief, retained."
+      }
+    },
+    "casual10": {
+      "accepted": true,
+      "visual_note": "Wine-red belly-dance jumpsuit in berry kitchen visible, rear three-quarter walking stance with face visible. One arm partly behind hair/body, two legs visible.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands attached through wrists; some fingers occluded by props, grips or crop. No obvious duplicated hands or extra digits observed.",
+        "overlay_checked": false,
+        "note": "Wine-red belly-dance jumpsuit in berry kitchen visible, rear three-quarter walking stance with face visible. One arm partly behind hair/body, two legs visible."
+      }
+    },
+    "casual11": {
+      "accepted": true,
+      "visual_note": "Arcade face close-up retains lime hair and amber eyes, apricot checked neckline. Both upper arms continue naturally beyond crop; no floating hands.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands attached through wrists; some fingers occluded by props, grips or crop. No obvious duplicated hands or extra digits observed.",
+        "overlay_checked": false,
+        "note": "Arcade face close-up retains lime hair and amber eyes, apricot checked neckline. Both upper arms continue naturally beyond crop; no floating hands."
+      }
+    },
+    "casual90": {
+      "accepted": true,
+      "visual_note": "Loom, yarn, spindle and linen smock show weaving profession. Two connected arms and hands working on small loom mechanism; seated lower legs outside crop. Tool use more mechanical than thread untangling; retained.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands attached through wrists; some fingers occluded by props, grips or crop. No obvious duplicated hands or extra digits observed.",
+        "overlay_checked": false,
+        "note": "Loom, yarn, spindle and linen smock show weaving profession. Two connected arms and hands working on small loom mechanism; seated lower legs outside crop. Tool use more mechanical than thread untangling; retained."
+      }
+    }
+  }
+}
