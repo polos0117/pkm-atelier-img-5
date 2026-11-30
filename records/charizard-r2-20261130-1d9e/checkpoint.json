@@ -1,0 +1,184 @@
+{
+  "card": "리자몽",
+  "selected_number": 2,
+  "style": "anime_25d_gloss_r2",
+  "status": "ready_to_publish",
+  "counts": {
+    "light": 1,
+    "casual": 11,
+    "own": 1
+  },
+  "regeneration_count": 0,
+  "reservation_commit": "120bb44fb704175b1af970b163eecae8d9a32310",
+  "images": [
+    {
+      "slot": "light",
+      "original_sha256": "0f047e54b3375778028eb21a4499e8136f19d8ad6b48e5dffb1e24387ca4fe7d",
+      "file": "리자몽_light_anime_25d_gloss_r2_f.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "da8c2a868f5c4d2184618c1c2c7dfc1c59d123dcabc6055dba30797d5fb466eb",
+      "submitted_sha256": "584c40f1959fc40bee7906a0f04d5d0ca8b6cf5166a75984f2d801c3e9a98b4c",
+      "submitted_same": true,
+      "reference": null
+    },
+    {
+      "slot": "casual1",
+      "original_sha256": "ba6ff231e70787cca6787d3aa0735c1daea5457737bdc06ce0decd6ecbc21af6",
+      "file": "리자몽_anime_25d_gloss_r2_f_casual1.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "3718272d3b0010ae5be054344c4dfb6f5b40eca9b2fffbccd63c1095e03a4df0",
+      "submitted_sha256": "2c3ba71624f899b5bd039089668ba52ff28ebf1a9f91342400a860fac4f6a7ad",
+      "submitted_same": true,
+      "reference": "selected world candidate 2"
+    },
+    {
+      "slot": "casual2",
+      "original_sha256": "e4ca8b742d956d814fb95695d2327df92017b6ae4b127f3a87b276c32c769f35",
+      "file": "리자몽_anime_25d_gloss_r2_f_casual2.webp",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "b66dd9051b701d47185d5f6a421eeabb9007240dd32625b37571cd6193cb4d8d",
+      "submitted_sha256": "d3ee4b7dfebbee5506626fe492bbdfe11c6fd7f130599c67a6727fd14ecc088d",
+      "submitted_same": true,
+      "reference": "selected world candidate 2"
+    },
+    {
+      "slot": "casual3",
+      "original_sha256": "df3fa99356a533f44ee2985c610eafdce2d99f973693dd96c3145f3269ce6c92",
+      "file": "리자몽_anime_25d_gloss_r2_f_casual3.webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "3770efcdeac9a754cf3c1d179a6c7582c08a2cb17c36a9cf79e567516ee91079",
+      "submitted_sha256": "08dbaf2df8622d569d68baba3e7ccfb152ef9a9ec1e761e573c54130b71434d7",
+      "submitted_same": true,
+      "reference": "selected world candidate 2"
+    },
+    {
+      "slot": "casual4",
+      "original_sha256": "bc3e6a6866cfc454962d0e509e57010d04ec315df42c4dcd956f053aa6fe4576",
+      "file": "리자몽_anime_25d_gloss_r2_f_casual4.webp",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "87aceb5a088a6ac78b00ea5d3a8dea94a2a941107c569f02ef74f0607543cc34",
+      "submitted_sha256": "8019e2e225f0f49d6e11b770a6719bd7cbb17d9d9d487b134b405275732323ce",
+      "submitted_same": true,
+      "reference": "selected world candidate 2"
+    },
+    {
+      "slot": "casual5",
+      "original_sha256": "6b33ba7812c1a0c4270b57c4e931ef12fbf203fd1c9efdc775fc23522c616932",
+      "file": "리자몽_anime_25d_gloss_r2_f_casual5.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "0d278b1edf0bf4bb0021ff140c61fc83217ce9492ac633d1b62d14c16fb35330",
+      "submitted_sha256": "858cbc97d337ec858fde8f47b04d8df3ba247eb267ef8191f98713bf579947d9",
+      "submitted_same": true,
+      "reference": "selected world candidate 2"
+    },
+    {
+      "slot": "casual6",
+      "original_sha256": "e73458f4ce2c0895d1a4734c86792ee3d0bd8d06de1b2d723b2ab6c712934ce1",
+      "file": "리자몽_anime_25d_gloss_r2_f_casual6.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "67ffd12449137b526d6fbd9fec93ea0ddafa6eaec7d6618c2c5c9495be49afb6",
+      "submitted_sha256": "63eddb1fe984ba3b4beddcfebd30bd300df714f9b4f5673a6091d772c77a3548",
+      "submitted_same": true,
+      "reference": "selected world candidate 2"
+    },
+    {
+      "slot": "casual7",
+      "original_sha256": "f038835f98befaf1d2be82523fd55c50ef4a3b94f0e8380ae7b53c69cb762141",
+      "file": "리자몽_anime_25d_gloss_r2_f_casual7.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "02d4ae1e58527b131279d58243b75459e27ca945328d6182abd5df6b58a63282",
+      "submitted_sha256": "4f5fd719c53e9d6c3fc06a5236c28ef68f03981e9887c2f33b29b48e62d00a6e",
+      "submitted_same": true,
+      "reference": "selected world candidate 2"
+    },
+    {
+      "slot": "casual8",
+      "original_sha256": "19fb12e5d411cd0a2eccce326e78d28f8a3d094567587696684b5e20cb46a078",
+      "file": "리자몽_anime_25d_gloss_r2_f_casual8.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "4c9a054cd6e989b3e648b80d92de35b019305aaac6f78d192fc73fbd95a37c79",
+      "submitted_sha256": "6f37dd6162000c793926033707a8b1bcf482c38484a72b2d3c247971fd1d392c",
+      "submitted_same": true,
+      "reference": "selected world candidate 2"
+    },
+    {
+      "slot": "casual9",
+      "original_sha256": "b65c8fa3d53ef603fef89ba4b7e4df8f6690841d8bd8debc95878f3099668be5",
+      "file": "리자몽_anime_25d_gloss_r2_f_casual9.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "787eb81637e5d06675fa2ce56073da9015add186ccd6693e895d102e2c7896aa",
+      "submitted_sha256": "6cd2c0c6664db24c2dc4407e615d2f7e1445c153ef9b009f97da37605ecb5991",
+      "submitted_same": true,
+      "reference": "selected world candidate 2"
+    },
+    {
+      "slot": "casual10",
+      "original_sha256": "facc89d2ac2fbab238830394c47f7a50bbf9a62c63f249713c7f69ed41ebaaa7",
+      "file": "리자몽_anime_25d_gloss_r2_f_casual10.webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "0ae5c4480f68037b4cc94c53ca12829d7dac315b4b47c018446b1a0a416ed9b7",
+      "submitted_sha256": "3529c991650716833aba448a2cc6f66fb4b93c1c5336710a97aae2d308e89d3d",
+      "submitted_same": true,
+      "reference": "selected world candidate 2"
+    },
+    {
+      "slot": "casual11",
+      "original_sha256": "e1d9527af8fdbd32dde793230bab5a4a6cdb64ffc11c145c56da8d6ebc88ea35",
+      "file": "리자몽_anime_25d_gloss_r2_f_casual11.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "9686df9d9d15dc6f3fa63d82625776a3dcbe946acefb1fbb4712d790ac924021",
+      "submitted_sha256": "e4787c665a4630245c8a141d0ccaca18f1dceb7522d029bc5af1e257ab32ca63",
+      "submitted_same": true,
+      "reference": "selected world candidate 2"
+    },
+    {
+      "slot": "casual90",
+      "original_sha256": "3497975290358939e9b52d072a781a37665c3f59947bd5194ce4066ed2281009",
+      "file": "리자몽_anime_25d_gloss_r2_f_casual90.webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "c1738689ec5166cdf737fdcc0a7cb42e9ecce08c879fa271881fa0c9aa212d06",
+      "submitted_sha256": "02e71e15435b5a0022794088ae72842087e0ba66cd490bd89443d7bc644ecd29",
+      "submitted_same": true,
+      "reference": "selected world candidate 2"
+    }
+  ]
+}
