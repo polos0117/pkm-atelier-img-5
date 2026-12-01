@@ -1,0 +1,50 @@
+{
+  "card": "꼬렛",
+  "style": "anime_25d_gloss_r2",
+  "status": "light_selected_casual_pending",
+  "candidates": [
+    {
+      "number": 1,
+      "design": "ours1",
+      "file": "candidate-1.webp",
+      "original_sha256": "bf5f3b41b56c71724b2b77d35766ddf22bb4809ceda95a90dc5167870b097264",
+      "sha256": "f0b00719253d7935098032ae9b3cdc215a3e93ed7d9c24eaa528b0110477acc3"
+    },
+    {
+      "number": 2,
+      "design": "ours1",
+      "file": "candidate-2.webp",
+      "original_sha256": "f10d41a43bd6ab5803ac6c8f3d6672c65a58c94bf23eea286dc9847b920874a4",
+      "sha256": "8ca967b18b216216b72a19f42ef951f6912c619829bd772eb4c093a8ceef0b3b"
+    },
+    {
+      "number": 3,
+      "design": "ours2",
+      "file": "candidate-3.webp",
+      "original_sha256": "2a4df688e9a8d56b5afe299b4a32da80dec8926dd591836fc2c01fd3fa5c6e3c",
+      "sha256": "16c7503022ad7364e1c69dbb4cbe0f8275184aff84d9f2f5bde49abde59b8eef"
+    },
+    {
+      "number": 4,
+      "design": "ours2",
+      "file": "candidate-4.webp",
+      "original_sha256": "c4a7fb244bcb4b60a37645aba25e2df5f52f6b79b4c559f1c8f977b0ab7a6d81",
+      "sha256": "bfcc2467f854deea2a0f086ab74e193cb0cd35113c2f1e88d1cfe1e7c9548f85"
+    },
+    {
+      "number": 5,
+      "design": "gpt1",
+      "file": "candidate-5.webp",
+      "original_sha256": "af952e8bb60eb2034c6d97cbe7e2c2c1c4e9521e0373a223fce13d39404ab90c",
+      "sha256": "f44e09b703233ff19cee0f09458d4e5e42cd208638f62b527182b594eb4db61a"
+    },
+    {
+      "number": 6,
+      "design": "gpt2",
+      "file": "candidate-6.webp",
+      "original_sha256": "232bd50b9fc4e5d7aed18bbde698c226e7479516e632e10a26af12d508146612",
+      "sha256": "c07d934c26b6e34bb6e65534f49353d54b54f2f24b24da39d603fe9d8b66c217"
+    }
+  ],
+  "selected": 4
+}
