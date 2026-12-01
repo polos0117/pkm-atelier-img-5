@@ -1,0 +1,228 @@
+{
+  "method": "visual review of original images; no exposure-based regeneration",
+  "reference_selection": 1,
+  "anatomy_tool": "unavailable: mediapipe not installed",
+  "cuts": [
+    {
+      "slot": "light",
+      "style_25d": {
+        "result": "2.5D",
+        "evidence": "blended nose/cheek/chin shading, soft colored contours, graduated skin highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible fingers reviewed; concealed digits not inferred",
+        "overlay_checked": false,
+        "note": "Full body, both legs and arms attached; open gloved hand and curled hand partly occluded."
+      },
+      "notes": "Full body, both legs and arms attached; open gloved hand and curled hand partly occluded."
+    },
+    {
+      "slot": "casual1",
+      "style_25d": {
+        "result": "2.5D",
+        "evidence": "blended nose/cheek/chin shading, soft colored contours, graduated skin highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible fingers reviewed; concealed digits not inferred",
+        "overlay_checked": false,
+        "note": "Rear three-quarter pose; lace and sheer jacket retained as generated. Both arms/legs attached, fingers partially hidden at hip."
+      },
+      "notes": "Rear three-quarter pose; lace and sheer jacket retained as generated. Both arms/legs attached, fingers partially hidden at hip."
+    },
+    {
+      "slot": "casual2",
+      "style_25d": {
+        "result": "2.5D",
+        "evidence": "blended nose/cheek/chin shading, soft colored contours, graduated skin highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible fingers reviewed; concealed digits not inferred",
+        "overlay_checked": false,
+        "note": "Close face crop; both shoulder/upper-arm connections visible; hands and lower limbs outside frame."
+      },
+      "notes": "Close face crop; both shoulder/upper-arm connections visible; hands and lower limbs outside frame."
+    },
+    {
+      "slot": "casual3",
+      "style_25d": {
+        "result": "2.5D",
+        "evidence": "blended nose/cheek/chin shading, soft colored contours, graduated skin highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible fingers reviewed; concealed digits not inferred",
+        "overlay_checked": false,
+        "note": "Two arms attached, balloon grip and ticket brushing fingers partly occluded; skirt bowl supported by structure rather than extra hand."
+      },
+      "notes": "Two arms attached, balloon grip and ticket brushing fingers partly occluded; skirt bowl supported by structure rather than extra hand."
+    },
+    {
+      "slot": "casual4",
+      "style_25d": {
+        "result": "2.5D",
+        "evidence": "blended nose/cheek/chin shading, soft colored contours, graduated skin highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible fingers reviewed; concealed digits not inferred",
+        "overlay_checked": false,
+        "note": "Both arms join shoulders; popcorn grip partly hidden; hand on rail has five digits. Source ear accessory remains."
+      },
+      "notes": "Both arms join shoulders; popcorn grip partly hidden; hand on rail has five digits. Source ear accessory remains."
+    },
+    {
+      "slot": "casual5",
+      "style_25d": {
+        "result": "2.5D",
+        "evidence": "blended nose/cheek/chin shading, soft colored contours, graduated skin highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible fingers reviewed; concealed digits not inferred",
+        "overlay_checked": false,
+        "note": "Two cup-holding arms and bent legs visible; fingers partly hidden by cup; seated sideways rather than astride."
+      },
+      "notes": "Two cup-holding arms and bent legs visible; fingers partly hidden by cup; seated sideways rather than astride."
+    },
+    {
+      "slot": "casual6",
+      "style_25d": {
+        "result": "2.5D",
+        "evidence": "blended nose/cheek/chin shading, soft colored contours, graduated skin highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible fingers reviewed; concealed digits not inferred",
+        "overlay_checked": false,
+        "note": "Two arms, two legs; hand grips and background hands distinguished; standing rather than seated is retained."
+      },
+      "notes": "Two arms, two legs; hand grips and background hands distinguished; standing rather than seated is retained."
+    },
+    {
+      "slot": "casual7",
+      "style_25d": {
+        "result": "2.5D",
+        "evidence": "blended nose/cheek/chin shading, soft colored contours, graduated skin highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible fingers reviewed; concealed digits not inferred",
+        "overlay_checked": false,
+        "note": "Both arms join shoulders and hold harness straps; fingers partly hidden in grips; legs partly outside frame."
+      },
+      "notes": "Both arms join shoulders and hold harness straps; fingers partly hidden in grips; legs partly outside frame."
+    },
+    {
+      "slot": "casual8",
+      "style_25d": {
+        "result": "2.5D",
+        "evidence": "blended nose/cheek/chin shading, soft colored contours, graduated skin highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible fingers reviewed; concealed digits not inferred",
+        "overlay_checked": false,
+        "note": "Chest crop; V-sign hand with folded digits, opposite arm exits frame naturally; source-like trim retained."
+      },
+      "notes": "Chest crop; V-sign hand with folded digits, opposite arm exits frame naturally; source-like trim retained."
+    },
+    {
+      "slot": "casual9",
+      "style_25d": {
+        "result": "2.5D",
+        "evidence": "blended nose/cheek/chin shading, soft colored contours, graduated skin highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible fingers reviewed; concealed digits not inferred",
+        "overlay_checked": false,
+        "note": "Two arms and legs connected, each hand holds one object; event view is closer than planned wide view."
+      },
+      "notes": "Two arms and legs connected, each hand holds one object; event view is closer than planned wide view."
+    },
+    {
+      "slot": "casual10",
+      "style_25d": {
+        "result": "2.5D",
+        "evidence": "blended nose/cheek/chin shading, soft colored contours, graduated skin highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible fingers reviewed; concealed digits not inferred",
+        "overlay_checked": false,
+        "note": "Two arms connected and resting on edge, two legs visible through water; fingers partly overlapped."
+      },
+      "notes": "Two arms connected and resting on edge, two legs visible through water; fingers partly overlapped."
+    },
+    {
+      "slot": "casual11",
+      "style_25d": {
+        "result": "2.5D",
+        "evidence": "blended nose/cheek/chin shading, soft colored contours, graduated skin highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible fingers reviewed; concealed digits not inferred",
+        "overlay_checked": false,
+        "note": "Two arms connect to hands gripping broken prop; fingers partly occluded, legs outside square crop."
+      },
+      "notes": "Two arms connect to hands gripping broken prop; fingers partly occluded, legs outside square crop."
+    },
+    {
+      "slot": "casual90",
+      "style_25d": {
+        "result": "2.5D",
+        "evidence": "blended nose/cheek/chin shading, soft colored contours, graduated skin highlights"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible fingers reviewed; concealed digits not inferred",
+        "overlay_checked": false,
+        "note": "Thumbs up one hand, opposite hand rests on hip; both forearms join upper arms, fingers partly overlapping; lower legs outside crop."
+      },
+      "notes": "Thumbs up one hand, opposite hand rests on hip; both forearms join upper arms, fingers partly overlapping; lower legs outside crop."
+    }
+  ]
+}
