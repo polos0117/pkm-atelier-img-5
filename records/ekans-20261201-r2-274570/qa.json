@@ -1,0 +1,262 @@
+{
+  "light": {
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "issue": "ok",
+      "arms": 2,
+      "legs": "2 or out of frame according to framing",
+      "hands": "보이는 손가락과 엄지 연결을 확인, 가려진 손가락은 추정 수를 기록하지 않음",
+      "overlay_checked": false,
+      "note": "선택 6번. 전신, 양팔·양다리 연결. 한 손을 펼치고 다른 손은 아래로 내림. 얼굴의 코·입술·턱에 입체 음영."
+    },
+    "style_25d": {
+      "판정": "2.5D",
+      "근거": "기준컷과 같은 부드러운 코·입술·턱 음영과 피부 광택, 옷의 입체 재질 표현"
+    },
+    "identity": "선택 6번의 보라색 트윈 드릴 머리, 금빛 눈, 얼굴 유지",
+    "exposure": {
+      "result": "match",
+      "note": "의상 구조의 피부 노출과 중요 부위 가림 확인, 노출을 이유로 재생성하지 않음"
+    }
+  },
+  "casual1": {
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "issue": "ok",
+      "arms": 2,
+      "legs": "2 or out of frame according to framing",
+      "hands": "보이는 손가락과 엄지 연결을 확인, 가려진 손가락은 추정 수를 기록하지 않음",
+      "overlay_checked": false,
+      "note": "선반에 손을 뻗고 다른 팔은 옆으로 내림. 검은 장갑의 겹친 손가락 일부 가려짐."
+    },
+    "style_25d": {
+      "판정": "2.5D",
+      "근거": "기준컷과 같은 부드러운 코·입술·턱 음영과 피부 광택, 옷의 입체 재질 표현"
+    },
+    "identity": "선택 6번의 보라색 트윈 드릴 머리, 금빛 눈, 얼굴 유지",
+    "exposure": {
+      "result": "match",
+      "note": "의상 구조의 피부 노출과 중요 부위 가림 확인, 노출을 이유로 재생성하지 않음"
+    }
+  },
+  "casual2": {
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "issue": "ok",
+      "arms": 2,
+      "legs": "2 or out of frame according to framing",
+      "hands": "보이는 손가락과 엄지 연결을 확인, 가려진 손가락은 추정 수를 기록하지 않음",
+      "overlay_checked": false,
+      "note": "실험실 클로즈업. 입 앞 검지를 든 팔이 어깨에 연결. 다른 팔은 프레임 밖."
+    },
+    "style_25d": {
+      "판정": "2.5D",
+      "근거": "기준컷과 같은 부드러운 코·입술·턱 음영과 피부 광택, 옷의 입체 재질 표현"
+    },
+    "identity": "선택 6번의 보라색 트윈 드릴 머리, 금빛 눈, 얼굴 유지",
+    "exposure": {
+      "result": "match",
+      "note": "의상 구조의 피부 노출과 중요 부위 가림 확인, 노출을 이유로 재생성하지 않음"
+    }
+  },
+  "casual3": {
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "issue": "ok",
+      "arms": 2,
+      "legs": "2 or out of frame according to framing",
+      "hands": "보이는 손가락과 엄지 연결을 확인, 가려진 손가락은 추정 수를 기록하지 않음",
+      "overlay_checked": false,
+      "note": "비눗방울 안 롤러스케이트. 두 팔·두 다리가 자연스럽게 연결되며 양손의 검지와 손가락이 구분됨."
+    },
+    "style_25d": {
+      "판정": "2.5D",
+      "근거": "기준컷과 같은 부드러운 코·입술·턱 음영과 피부 광택, 옷의 입체 재질 표현"
+    },
+    "identity": "선택 6번의 보라색 트윈 드릴 머리, 금빛 눈, 얼굴 유지",
+    "exposure": {
+      "result": "match",
+      "note": "의상 구조의 피부 노출과 중요 부위 가림 확인, 노출을 이유로 재생성하지 않음"
+    }
+  },
+  "casual4": {
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "issue": "ok",
+      "arms": 2,
+      "legs": "2 or out of frame according to framing",
+      "hands": "보이는 손가락과 엄지 연결을 확인, 가려진 손가락은 추정 수를 기록하지 않음",
+      "overlay_checked": false,
+      "note": "야시장 원작 코스튬. 한 손은 이마 근처, 다른 손은 가슴 높이. 양팔과 두 다리 연결."
+    },
+    "style_25d": {
+      "판정": "2.5D",
+      "근거": "기준컷과 같은 부드러운 코·입술·턱 음영과 피부 광택, 옷의 입체 재질 표현"
+    },
+    "identity": "선택 6번의 보라색 트윈 드릴 머리, 금빛 눈, 얼굴 유지",
+    "exposure": {
+      "result": "match",
+      "note": "의상 구조의 피부 노출과 중요 부위 가림 확인, 노출을 이유로 재생성하지 않음"
+    }
+  },
+  "casual5": {
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "issue": "ok",
+      "arms": 2,
+      "legs": "2 or out of frame according to framing",
+      "hands": "보이는 손가락과 엄지 연결을 확인, 가려진 손가락은 추정 수를 기록하지 않음",
+      "overlay_checked": false,
+      "note": "선착장에 앉은 휴식. 가까운 손은 바닥을 짚고 다섯 손가락이 보임. 먼 손은 가려짐."
+    },
+    "style_25d": {
+      "판정": "2.5D",
+      "근거": "기준컷과 같은 부드러운 코·입술·턱 음영과 피부 광택, 옷의 입체 재질 표현"
+    },
+    "identity": "선택 6번의 보라색 트윈 드릴 머리, 금빛 눈, 얼굴 유지",
+    "exposure": {
+      "result": "match",
+      "note": "의상 구조의 피부 노출과 중요 부위 가림 확인, 노출을 이유로 재생성하지 않음"
+    }
+  },
+  "casual6": {
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "issue": "ok",
+      "arms": 2,
+      "legs": "2 or out of frame according to framing",
+      "hands": "보이는 손가락과 엄지 연결을 확인, 가려진 손가락은 추정 수를 기록하지 않음",
+      "overlay_checked": false,
+      "note": "축제 코스프레. 두 손이 그녀의 양팔에 연결됨. 오른쪽 가장자리의 장갑 낀 손은 꽃을 내미는 다른 사람의 손으로 장면 사건에 해당."
+    },
+    "style_25d": {
+      "판정": "2.5D",
+      "근거": "기준컷과 같은 부드러운 코·입술·턱 음영과 피부 광택, 옷의 입체 재질 표현"
+    },
+    "identity": "선택 6번의 보라색 트윈 드릴 머리, 금빛 눈, 얼굴 유지",
+    "exposure": {
+      "result": "match",
+      "note": "의상 구조의 피부 노출과 중요 부위 가림 확인, 노출을 이유로 재생성하지 않음"
+    }
+  },
+  "casual7": {
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "issue": "ok",
+      "arms": 2,
+      "legs": "2 or out of frame according to framing",
+      "hands": "보이는 손가락과 엄지 연결을 확인, 가려진 손가락은 추정 수를 기록하지 않음",
+      "overlay_checked": false,
+      "note": "소파에서 쿠션을 감싼 자세. 두 팔과 두 손이 쿠션 위로 연결. 양다리와 발이 자연스럽게 접힘."
+    },
+    "style_25d": {
+      "판정": "2.5D",
+      "근거": "기준컷과 같은 부드러운 코·입술·턱 음영과 피부 광택, 옷의 입체 재질 표현"
+    },
+    "identity": "선택 6번의 보라색 트윈 드릴 머리, 금빛 눈, 얼굴 유지",
+    "exposure": {
+      "result": "match",
+      "note": "의상 구조의 피부 노출과 중요 부위 가림 확인, 노출을 이유로 재생성하지 않음"
+    }
+  },
+  "casual8": {
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "issue": "ok",
+      "arms": 2,
+      "legs": "2 or out of frame according to framing",
+      "hands": "보이는 손가락과 엄지 연결을 확인, 가려진 손가락은 추정 수를 기록하지 않음",
+      "overlay_checked": false,
+      "note": "여행 가방에 머리카락이 걸린 강바람 사건. 첫 결과는 가로 3:2로 와 계획의 세로 2:3와 불일치, 자유 장면의 가로 구도 문구만 바로잡아 재생성. 노출과 무관."
+    },
+    "style_25d": {
+      "판정": "2.5D",
+      "근거": "기준컷과 같은 부드러운 코·입술·턱 음영과 피부 광택, 옷의 입체 재질 표현"
+    },
+    "identity": "선택 6번의 보라색 트윈 드릴 머리, 금빛 눈, 얼굴 유지",
+    "exposure": {
+      "result": "match",
+      "note": "의상 구조의 피부 노출과 중요 부위 가림 확인, 노출을 이유로 재생성하지 않음"
+    }
+  },
+  "casual9": {
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "issue": "ok",
+      "arms": 2,
+      "legs": "2 or out of frame according to framing",
+      "hands": "보이는 손가락과 엄지 연결을 확인, 가려진 손가락은 추정 수를 기록하지 않음",
+      "overlay_checked": false,
+      "note": "우주선 무중력 사건으로 몸이 뒤집힘. 양팔과 양손이 연결되며 손가락 일부 겹침. 다리는 프레임 밖."
+    },
+    "style_25d": {
+      "판정": "2.5D",
+      "근거": "기준컷과 같은 부드러운 코·입술·턱 음영과 피부 광택, 옷의 입체 재질 표현"
+    },
+    "identity": "선택 6번의 보라색 트윈 드릴 머리, 금빛 눈, 얼굴 유지",
+    "exposure": {
+      "result": "match",
+      "note": "의상 구조의 피부 노출과 중요 부위 가림 확인, 노출을 이유로 재생성하지 않음"
+    }
+  },
+  "casual10": {
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "issue": "ok",
+      "arms": 2,
+      "legs": "2 or out of frame according to framing",
+      "hands": "보이는 손가락과 엄지 연결을 확인, 가려진 손가락은 추정 수를 기록하지 않음",
+      "overlay_checked": false,
+      "note": "나선 미로 균형 도전. 한 발로 서서 다른 발끝으로 공을 굴림, 한 팔은 균형, 다른 손은 패를 듦."
+    },
+    "style_25d": {
+      "판정": "2.5D",
+      "근거": "기준컷과 같은 부드러운 코·입술·턱 음영과 피부 광택, 옷의 입체 재질 표현"
+    },
+    "identity": "선택 6번의 보라색 트윈 드릴 머리, 금빛 눈, 얼굴 유지",
+    "exposure": {
+      "result": "match",
+      "note": "의상 구조의 피부 노출과 중요 부위 가림 확인, 노출을 이유로 재생성하지 않음"
+    }
+  },
+  "casual11": {
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "issue": "ok",
+      "arms": 2,
+      "legs": "2 or out of frame according to framing",
+      "hands": "보이는 손가락과 엄지 연결을 확인, 가려진 손가락은 추정 수를 기록하지 않음",
+      "overlay_checked": false,
+      "note": "대기실 란제리풍 차림. 두 팔은 의자 양쪽에 연결, 손가락 자연스럽게 아래로 내림."
+    },
+    "style_25d": {
+      "판정": "2.5D",
+      "근거": "기준컷과 같은 부드러운 코·입술·턱 음영과 피부 광택, 옷의 입체 재질 표현"
+    },
+    "identity": "선택 6번의 보라색 트윈 드릴 머리, 금빛 눈, 얼굴 유지",
+    "exposure": {
+      "result": "match",
+      "note": "의상 구조의 피부 노출과 중요 부위 가림 확인, 노출을 이유로 재생성하지 않음"
+    }
+  },
+  "casual90": {
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "issue": "ok",
+      "arms": 2,
+      "legs": "2 or out of frame according to framing",
+      "hands": "보이는 손가락과 엄지 연결을 확인, 가려진 손가락은 추정 수를 기록하지 않음",
+      "overlay_checked": false,
+      "note": "매듭 공예 견습생. 양손으로 끈의 양쪽을 잡으며 두 팔이 어깨부터 손까지 연결. 손가락 일부는 끈 잡는 동작으로 겹침."
+    },
+    "style_25d": {
+      "판정": "2.5D",
+      "근거": "기준컷과 같은 부드러운 코·입술·턱 음영과 피부 광택, 옷의 입체 재질 표현"
+    },
+    "identity": "선택 6번의 보라색 트윈 드릴 머리, 금빛 눈, 얼굴 유지",
+    "exposure": {
+      "result": "match",
+      "note": "의상 구조의 피부 노출과 중요 부위 가림 확인, 노출을 이유로 재생성하지 않음"
+    }
+  }
+}
