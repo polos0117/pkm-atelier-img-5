@@ -1,0 +1,243 @@
+{
+  "reviewer": "gpt",
+  "reference_choice": 6,
+  "reference_design": "gpt2",
+  "selected_body_input": "soft_plush; selected GPT2 prompt; source design table unchanged",
+  "anatomy_tool": "unavailable: mediapipe is not installed",
+  "slots": {
+    "light": {
+      "accepted": true,
+      "observations": "청록 눈·연청색 땋은 낮은 업두·얼굴 비율 유지. 양팔·양다리 자연 연결, 장갑 손은 굽힘 일부 가려짐.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits manually inspected; bent/occluded fingers and out-of-frame limbs recorded in observations.",
+        "overlay_checked": false
+      },
+      "exposure": {
+        "status": "match",
+        "note": "의상·노출을 이유로 변경·재생성하지 않음"
+      },
+      "diversity_comparison": "베이커리·축제·무대 뒤·호박조각·킥보드·거울·사진관·세차·떠있는섬·온천·천문대·교실의 실제 이미지에서 배경·활동·의상·프레이밍 비교.",
+      "deviations": "세부 의상·구도·장식 차이는 원본 유지, 관찰 기록."
+    },
+    "casual1": {
+      "accepted": true,
+      "observations": "베이커리 선반에 한 팔을 뻗음, 반대 팔은 몸 옆. 모자·고글 추가는 장면 장식으로 기록.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits manually inspected; bent/occluded fingers and out-of-frame limbs recorded in observations.",
+        "overlay_checked": false
+      },
+      "exposure": {
+        "status": "match",
+        "note": "의상·노출을 이유로 변경·재생성하지 않음"
+      },
+      "diversity_comparison": "베이커리·축제·무대 뒤·호박조각·킥보드·거울·사진관·세차·떠있는섬·온천·천문대·교실의 실제 이미지에서 배경·활동·의상·프레이밍 비교.",
+      "deviations": "세부 의상·구도·장식 차이는 원본 유지, 관찰 기록."
+    },
+    "casual2": {
+      "accepted": true,
+      "observations": "축제에서 아이스크림을 든 성인, 다른 손 일부 가려짐. 원작 귀 장식 잔존 기록.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits manually inspected; bent/occluded fingers and out-of-frame limbs recorded in observations.",
+        "overlay_checked": false
+      },
+      "exposure": {
+        "status": "match",
+        "note": "의상·노출을 이유로 변경·재생성하지 않음"
+      },
+      "diversity_comparison": "베이커리·축제·무대 뒤·호박조각·킥보드·거울·사진관·세차·떠있는섬·온천·천문대·교실의 실제 이미지에서 배경·활동·의상·프레이밍 비교.",
+      "deviations": "세부 의상·구도·장식 차이는 원본 유지, 관찰 기록."
+    },
+    "casual3": {
+      "accepted": true,
+      "observations": "양손으로 시든 꽃다발을 들고 당황한 무대 뒤, 양다리와 발 연결 정상.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits manually inspected; bent/occluded fingers and out-of-frame limbs recorded in observations.",
+        "overlay_checked": false
+      },
+      "exposure": {
+        "status": "match",
+        "note": "의상·노출을 이유로 변경·재생성하지 않음"
+      },
+      "diversity_comparison": "베이커리·축제·무대 뒤·호박조각·킥보드·거울·사진관·세차·떠있는섬·온천·천문대·교실의 실제 이미지에서 배경·활동·의상·프레이밍 비교.",
+      "deviations": "세부 의상·구도·장식 차이는 원본 유지, 관찰 기록."
+    },
+    "casual4": {
+      "accepted": true,
+      "observations": "호박을 조각하는 축제 장면. 칼 든 손·호박 받친 손 분리, 무릎 아래 일부 가려짐.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits manually inspected; bent/occluded fingers and out-of-frame limbs recorded in observations.",
+        "overlay_checked": false
+      },
+      "exposure": {
+        "status": "match",
+        "note": "의상·노출을 이유로 변경·재생성하지 않음"
+      },
+      "diversity_comparison": "베이커리·축제·무대 뒤·호박조각·킥보드·거울·사진관·세차·떠있는섬·온천·천문대·교실의 실제 이미지에서 배경·활동·의상·프레이밍 비교.",
+      "deviations": "세부 의상·구도·장식 차이는 원본 유지, 관찰 기록."
+    },
+    "casual5": {
+      "accepted": true,
+      "observations": "야경 산책로 킥보드 위 균형 자세, 양팔 펼침·양다리 연결 확인.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits manually inspected; bent/occluded fingers and out-of-frame limbs recorded in observations.",
+        "overlay_checked": false
+      },
+      "exposure": {
+        "status": "match",
+        "note": "의상·노출을 이유로 변경·재생성하지 않음"
+      },
+      "diversity_comparison": "베이커리·축제·무대 뒤·호박조각·킥보드·거울·사진관·세차·떠있는섬·온천·천문대·교실의 실제 이미지에서 배경·활동·의상·프레이밍 비교.",
+      "deviations": "세부 의상·구도·장식 차이는 원본 유지, 관찰 기록."
+    },
+    "casual6": {
+      "accepted": true,
+      "observations": "거울 앞 몸 돌린 컷, 카운터에 한 손. 반대 팔과 하체는 구도상 가려짐.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits manually inspected; bent/occluded fingers and out-of-frame limbs recorded in observations.",
+        "overlay_checked": false
+      },
+      "exposure": {
+        "status": "match",
+        "note": "의상·노출을 이유로 변경·재생성하지 않음"
+      },
+      "diversity_comparison": "베이커리·축제·무대 뒤·호박조각·킥보드·거울·사진관·세차·떠있는섬·온천·천문대·교실의 실제 이미지에서 배경·활동·의상·프레이밍 비교.",
+      "deviations": "세부 의상·구도·장식 차이는 원본 유지, 관찰 기록."
+    },
+    "casual7": {
+      "accepted": true,
+      "observations": "코스프레 사진관에서 분리된 카메라를 양손에 듦. 어깨에서 팔 연결 확인.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits manually inspected; bent/occluded fingers and out-of-frame limbs recorded in observations.",
+        "overlay_checked": false
+      },
+      "exposure": {
+        "status": "match",
+        "note": "의상·노출을 이유로 변경·재생성하지 않음"
+      },
+      "diversity_comparison": "베이커리·축제·무대 뒤·호박조각·킥보드·거울·사진관·세차·떠있는섬·온천·천문대·교실의 실제 이미지에서 배경·활동·의상·프레이밍 비교.",
+      "deviations": "세부 의상·구도·장식 차이는 원본 유지, 관찰 기록."
+    },
+    "casual8": {
+      "accepted": true,
+      "observations": "세차 중 스펀지 든 손과 가슴 위 손 분리, 장갑 손가락 일부 가려짐.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits manually inspected; bent/occluded fingers and out-of-frame limbs recorded in observations.",
+        "overlay_checked": false
+      },
+      "exposure": {
+        "status": "match",
+        "note": "의상·노출을 이유로 변경·재생성하지 않음"
+      },
+      "diversity_comparison": "베이커리·축제·무대 뒤·호박조각·킥보드·거울·사진관·세차·떠있는섬·온천·천문대·교실의 실제 이미지에서 배경·활동·의상·프레이밍 비교.",
+      "deviations": "세부 의상·구도·장식 차이는 원본 유지, 관찰 기록."
+    },
+    "casual9": {
+      "accepted": true,
+      "observations": "떠 있는 섬의 얼굴 가까운 컷, 검지를 입에 댄 손과 어깨 연결 확인. 반대 손·하체 프레임 밖.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits manually inspected; bent/occluded fingers and out-of-frame limbs recorded in observations.",
+        "overlay_checked": false
+      },
+      "exposure": {
+        "status": "match",
+        "note": "의상·노출을 이유로 변경·재생성하지 않음"
+      },
+      "diversity_comparison": "베이커리·축제·무대 뒤·호박조각·킥보드·거울·사진관·세차·떠있는섬·온천·천문대·교실의 실제 이미지에서 배경·활동·의상·프레이밍 비교.",
+      "deviations": "세부 의상·구도·장식 차이는 원본 유지, 관찰 기록."
+    },
+    "casual10": {
+      "accepted": true,
+      "observations": "온천에서 지형 분출에 반응. 바위 받친 손·들어 올린 손, 다리 물속 가려짐.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits manually inspected; bent/occluded fingers and out-of-frame limbs recorded in observations.",
+        "overlay_checked": false
+      },
+      "exposure": {
+        "status": "match",
+        "note": "의상·노출을 이유로 변경·재생성하지 않음"
+      },
+      "diversity_comparison": "베이커리·축제·무대 뒤·호박조각·킥보드·거울·사진관·세차·떠있는섬·온천·천문대·교실의 실제 이미지에서 배경·활동·의상·프레이밍 비교.",
+      "deviations": "세부 의상·구도·장식 차이는 원본 유지, 관찰 기록."
+    },
+    "casual11": {
+      "accepted": true,
+      "observations": "천문대 의자에서 무릎 위 손과 접힌 팔. 하체 일부 프레임 밖.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits manually inspected; bent/occluded fingers and out-of-frame limbs recorded in observations.",
+        "overlay_checked": false
+      },
+      "exposure": {
+        "status": "match",
+        "note": "의상·노출을 이유로 변경·재생성하지 않음"
+      },
+      "diversity_comparison": "베이커리·축제·무대 뒤·호박조각·킥보드·거울·사진관·세차·떠있는섬·온천·천문대·교실의 실제 이미지에서 배경·활동·의상·프레이밍 비교.",
+      "deviations": "세부 의상·구도·장식 차이는 원본 유지, 관찰 기록."
+    },
+    "casual90": {
+      "accepted": true,
+      "observations": "마감 후 빈 교실의 원장. 한 손 허리·한 손 귀 옆, 하체는 크롭.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits manually inspected; bent/occluded fingers and out-of-frame limbs recorded in observations.",
+        "overlay_checked": false
+      },
+      "exposure": {
+        "status": "match",
+        "note": "의상·노출을 이유로 변경·재생성하지 않음"
+      },
+      "diversity_comparison": "베이커리·축제·무대 뒤·호박조각·킥보드·거울·사진관·세차·떠있는섬·온천·천문대·교실의 실제 이미지에서 배경·활동·의상·프레이밍 비교.",
+      "deviations": "세부 의상·구도·장식 차이는 원본 유지, 관찰 기록."
+    }
+  }
+}
