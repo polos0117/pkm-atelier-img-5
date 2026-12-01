@@ -1,0 +1,280 @@
+{
+  "card": "꼬렛",
+  "style": "anime_25d_gloss_r2",
+  "selected_candidate": 4,
+  "reference": "꼬렛_light_anime_25d_gloss_r2_f.webp",
+  "anatomy_tool": "unavailable: mediapipe is not installed",
+  "status": "visual_review_complete",
+  "cuts": {
+    "light": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Raised hand: five gloved fingers; lowered hand: relaxed fist, fingers partly occluded. Both wrists connect to their forearms.",
+        "overlay_checked": false,
+        "note": "Full head and both boots inside frame; shoulder, elbow, knee and ankle connections visually checked."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Bare upper arms and upper thighs; chest and pelvis covered by armor."
+      }
+    },
+    "casual1": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "issue": "ok",
+        "hands": "Both hands grip the paddle: four curled fingers are visible; thumbs partly hidden behind the shaft. Both forearms connect to shoulders; legs outside waist crop.",
+        "overlay_checked": false,
+        "detail_crops_checked": true
+      },
+      "identity": {
+        "verdict": "match",
+        "evidence": "Cream bob with long front locks, violet eyes and reference anime face retained."
+      },
+      "scene": {
+        "evidence": "kayak on autumn river, feather on nose"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Chest and pelvis covered; requested neckline and exposed shoulder/leg areas retained within crop."
+      }
+    },
+    "casual2": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "issue": "ok",
+        "hands": "Near hand rests on the ledge with five fingers; far hand partly hidden beside thigh. Both legs continue below the crop.",
+        "overlay_checked": false,
+        "detail_crops_checked": true
+      },
+      "identity": {
+        "verdict": "match",
+        "evidence": "Cream bob with long front locks, violet eyes and reference anime face retained."
+      },
+      "scene": {
+        "evidence": "floating island ledge and wisps"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Chest and pelvis covered; requested neckline and exposed shoulder/leg areas retained within crop."
+      }
+    },
+    "casual3": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "issue": "ok",
+        "hands": "One index finger touches lips, other fingers curled naturally; opposite arm continues below frame. No floating hands.",
+        "overlay_checked": false,
+        "detail_crops_checked": true
+      },
+      "identity": {
+        "verdict": "match",
+        "evidence": "Cream bob with long front locks, violet eyes and reference anime face retained."
+      },
+      "scene": {
+        "evidence": "river promenade close-up and glasses"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Chest and pelvis covered; requested neckline and exposed shoulder/leg areas retained within crop."
+      }
+    },
+    "casual4": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "issue": "ok",
+        "hands": "Two arms, two legs and two boots visible. Both relaxed hands have five fingers with natural overlap.",
+        "overlay_checked": false,
+        "detail_crops_checked": true
+      },
+      "identity": {
+        "verdict": "match",
+        "evidence": "Cream bob with long front locks, violet eyes and reference anime face retained."
+      },
+      "scene": {
+        "evidence": "esports arena step"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Chest and pelvis covered; requested neckline and exposed shoulder/leg areas retained within crop."
+      }
+    },
+    "casual5": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "issue": "ok",
+        "hands": "Gloved raised hand covers yawn; opposite gloved hand rests on chair. Five fingers per hand with overlap; two boots and connected knees.",
+        "overlay_checked": false,
+        "detail_crops_checked": true
+      },
+      "identity": {
+        "verdict": "match",
+        "evidence": "Cream bob with long front locks, violet eyes and reference anime face retained."
+      },
+      "scene": {
+        "evidence": "gaming cafe, contagious yawns and cosplay rifle"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Chest and pelvis covered; requested neckline and exposed shoulder/leg areas retained within crop."
+      }
+    },
+    "casual6": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "issue": "ok",
+        "hands": "One hand grips sack, thumb and curled fingers partly overlap; other hand spreads five fingers. Two connected legs, natural kneeling foot positions.",
+        "overlay_checked": false,
+        "detail_crops_checked": true
+      },
+      "identity": {
+        "verdict": "match",
+        "evidence": "Cream bob with long front locks, violet eyes and reference anime face retained."
+      },
+      "scene": {
+        "evidence": "market encounter with Rattata and coin sack"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Chest and pelvis covered; requested neckline and exposed shoulder/leg areas retained within crop."
+      }
+    },
+    "casual7": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "issue": "ok",
+        "hands": "Both hands rest on countertop, fingers overlap with the viewing angle. Two arms and two legs connected, both shoes within frame.",
+        "overlay_checked": false,
+        "detail_crops_checked": true
+      },
+      "identity": {
+        "verdict": "match",
+        "evidence": "Cream bob with long front locks, violet eyes and reference anime face retained."
+      },
+      "scene": {
+        "evidence": "hair salon and burgundy dealer costume"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Chest and pelvis covered; requested neckline and exposed shoulder/leg areas retained within crop."
+      }
+    },
+    "casual8": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "issue": "ok",
+        "hands": "Both hands rest naturally, fingers overlap; both feet have five toes. Two knees and ankles connected normally.",
+        "overlay_checked": false,
+        "detail_crops_checked": true
+      },
+      "identity": {
+        "verdict": "match",
+        "evidence": "Cream bob with long front locks, violet eyes and reference anime face retained."
+      },
+      "scene": {
+        "evidence": "footbath town and paisley off-shoulder shirt"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Chest and pelvis covered; requested neckline and exposed shoulder/leg areas retained within crop."
+      }
+    },
+    "casual9": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "issue": "ok",
+        "hands": "One hand holds cheese, fingers partly hidden; other hand is open with fingers separated. Two connected legs and boots in a running pose.",
+        "overlay_checked": false,
+        "detail_crops_checked": true
+      },
+      "identity": {
+        "verdict": "match",
+        "evidence": "Cream bob with long front locks, violet eyes and reference anime face retained."
+      },
+      "scene": {
+        "evidence": "indoor cheese festival chase under warm lamps"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Chest and pelvis covered; requested neckline and exposed shoulder/leg areas retained within crop."
+      }
+    },
+    "casual10": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "issue": "ok",
+        "hands": "Both gloved hands rest on bench with five fingers and natural overlap. Both shoulders and arms connect; legs continue below crop.",
+        "overlay_checked": false,
+        "detail_crops_checked": true
+      },
+      "identity": {
+        "verdict": "match",
+        "evidence": "Cream bob with long front locks, violet eyes and reference anime face retained."
+      },
+      "scene": {
+        "evidence": "Ferris wheel and Rattata bodysuit"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Chest and pelvis covered; requested neckline and exposed shoulder/leg areas retained within crop."
+      }
+    },
+    "casual11": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "issue": "ok",
+        "hands": "Near hand has five fingers on ledge; far hand partly hidden by thigh. Legs continue below crop; wrists and elbows connected.",
+        "overlay_checked": false,
+        "detail_crops_checked": true
+      },
+      "identity": {
+        "verdict": "match",
+        "evidence": "Cream bob with long front locks, violet eyes and reference anime face retained."
+      },
+      "scene": {
+        "evidence": "night snowboard slope and neon-yellow swim outfit"
+      },
+      "exposure": {
+        "verdict": "stronger",
+        "evidence": "Neon swimsuit exposes shoulders and upper thighs despite full-cover item; generated result preserved."
+      }
+    },
+    "casual90": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "issue": "ok",
+        "hands": "Four curled fingers on each hand hold the cheese package, thumbs hidden behind it. Both wrists and forearms connect to shoulders.",
+        "overlay_checked": false,
+        "detail_crops_checked": true
+      },
+      "identity": {
+        "verdict": "match",
+        "evidence": "Cream bob with long front locks, violet eyes and reference anime face retained."
+      },
+      "scene": {
+        "evidence": "cheese shop clerk presenting wrapped cheese"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Chest and pelvis covered; requested neckline and exposed shoulder/leg areas retained within crop."
+      }
+    }
+  },
+  "skipped": [],
+  "deviations": [
+    {
+      "slot": "casual11",
+      "note": "Full-cover swimwear interpreted as sleeveless hooded bodysuit and stockings; preserved, no regeneration for exposure."
+    },
+    {
+      "slot": "casual5",
+      "note": "Character occupies more than requested one-third of frame; yawn propagation visible behind her."
+    },
+    {
+      "slot": "casual10",
+      "note": "Crop includes upper hips rather than exact waist; both arms and hands visible."
+    }
+  ]
+}
