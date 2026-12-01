@@ -1,0 +1,202 @@
+{
+ "casual1": [
+  {
+   "slot": "casual1",
+   "at": "2026-12-01T12:00:32.761Z",
+   "prompt_sha256": "03506cdd48bd8cf2fb246402118c3fc2f057a645762ea9fa5c4e86909d91a892",
+   "submitted_sha256": "03506cdd48bd8cf2fb246402118c3fc2f057a645762ea9fa5c4e86909d91a892",
+   "same": true,
+   "prompt_words": 1225,
+   "submitted_words": 1225,
+   "style_kept": true,
+   "missing": [],
+   "added": []
+  }
+ ],
+ "casual2": [
+  {
+   "slot": "casual2",
+   "at": "2026-12-01T12:00:32.878Z",
+   "prompt_sha256": "c87e7bf116740b356aa4ceb2016d646e6d8a12788284607edb04548cff0d829e",
+   "submitted_sha256": "c87e7bf116740b356aa4ceb2016d646e6d8a12788284607edb04548cff0d829e",
+   "same": true,
+   "prompt_words": 1452,
+   "submitted_words": 1452,
+   "style_kept": true,
+   "missing": [],
+   "added": []
+  }
+ ],
+ "casual3": [
+  {
+   "slot": "casual3",
+   "at": "2026-12-01T12:00:32.948Z",
+   "prompt_sha256": "a8291f4582dd6a60e20f9f1c8e677deee5841d9c62c33455e472706b165ce2c0",
+   "submitted_sha256": "a8291f4582dd6a60e20f9f1c8e677deee5841d9c62c33455e472706b165ce2c0",
+   "same": true,
+   "prompt_words": 1361,
+   "submitted_words": 1361,
+   "style_kept": true,
+   "missing": [],
+   "added": []
+  }
+ ],
+ "casual4": [
+  {
+   "slot": "casual4",
+   "at": "2026-12-01T12:00:33.026Z",
+   "prompt_sha256": "0fbbc218f1365edd2992d13f3f46921382713020f5c8ef59ba458391a2b42770",
+   "submitted_sha256": "0fbbc218f1365edd2992d13f3f46921382713020f5c8ef59ba458391a2b42770",
+   "same": true,
+   "prompt_words": 1365,
+   "submitted_words": 1365,
+   "style_kept": true,
+   "missing": [],
+   "added": []
+  }
+ ],
+ "casual5": [
+  {
+   "slot": "casual5",
+   "at": "2026-12-01T12:00:33.122Z",
+   "prompt_sha256": "7bc78aced4514a9d9633ef0811152ba24682aaebd5ed064f5f4698529664f149",
+   "submitted_sha256": "7bc78aced4514a9d9633ef0811152ba24682aaebd5ed064f5f4698529664f149",
+   "same": true,
+   "prompt_words": 1299,
+   "submitted_words": 1299,
+   "style_kept": true,
+   "missing": [],
+   "added": []
+  }
+ ],
+ "casual6": [
+  {
+   "slot": "casual6",
+   "at": "2026-12-01T12:00:33.191Z",
+   "prompt_sha256": "8e8920ee3fb83d1133d24b342c63baaaaeb37feed0be2f17fd293f4b6d331521",
+   "submitted_sha256": "d20048fd747ff589f01eafcd566254bbab4f841639bd77f74699177d30282c8f",
+   "same": false,
+   "prompt_words": 1414,
+   "submitted_words": 1202,
+   "style_kept": true,
+   "missing": [
+    "Free design — you design this scene yourself: the place, the activity, her pose, the composition and the outfit. Start from this character's own traits — her species, type and personality — and show one everyday moment that is unexpected, yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water.",
+    "Avoid scenes similar to our recent work: the other casual cuts in this pack (casual*-prompt.txt) and every cut you have drawn earlier in this session — choose a different kind of place, activity, pose and framing. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).",
+    "Outfit (yours): create a revealing, fashionable outfit for the moment you design, as daring as the scene allows: a figure-hugging cut with bare skin by design (neckline, shoulders, midriff or legs), styled with care. Before drawing, read our outfit catalog (outfit-catalog.md in this pack — every outfit type we already use) and design one that is NOT in it.",
+    "Event (required — kind: a festival, parade, show or public event that sweeps her up): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own species, type or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react. Compose it wide enough that the event and the place read first — she takes up no more than about a third of the frame.",
+    "Event distance: wide, or close (chest-up, waist-up, face) with cause and reaction in frame, unlike this pack's other event cuts.",
+    "Time of day (fixed): golden hour — warm low sun, long shadows — set your scene at this time.",
+    "Keep every rule outside this SCENE exactly as written — her face (FACE), the style (STYLE) and the body rules (BODY TYPE, ANATOMY, BODY, HANDS) — and keep the expression and intensity lines below.",
+    "Write your own detailed image prompt from this brief — the whole scene in your own words — then draw it."
+   ],
+   "added": [
+    "Place and event: an open seaside kite festival at golden hour, where a giant ceremonial kite has unexpectedly hooked its tether onto her small feather-shaped courier bag charm. She has just been tugged sideways off the promenade and is racing along the sand to keep the tether from crossing the parade path. The image is about the enormous airborne kite, its taut diagonal tether and her swift reaction; she occupies no more than a third of the vertical frame. Distant festivalgoers turn toward the runaway kite, not the camera.",
+    "Action: her right arm extends forward holding the tether handle, its elbow naturally bent; her left arm reaches toward a low sand anchor post to catch it. Both arms clearly join their own shoulders. Her body is in a short running stride with one foot lifted, weight leaning into the pull, face visible in three-quarter view toward the anchor. No floating or duplicated hands.",
+    "Outfit: an original tangerine petal-yoke culotte dress, its folded sculptural yoke forming a deep diamond neckline, open sides above a secure waist belt, and short split culotte panels over opaque fitted shorts; bare shoulders, waist sides and legs, flat espadrilles. No armor. A small feather charm and a gust-shaped kite pennant are the only species cues.",
+    "Composition: wide environmental view from a low promenade step at an oblique angle, kite filling the upper sky, tether joining cause and reaction, warm sunlight across the woman and sand. Keep her face and hair from the attached reference."
+   ]
+  }
+ ],
+ "casual7": [
+  {
+   "slot": "casual7",
+   "at": "2026-12-01T12:00:33.265Z",
+   "prompt_sha256": "b1123f44e03320b9e271a3dde74d3fb6a5eaf05c4fadb738e0298145786d6348",
+   "submitted_sha256": "b1123f44e03320b9e271a3dde74d3fb6a5eaf05c4fadb738e0298145786d6348",
+   "same": true,
+   "prompt_words": 1252,
+   "submitted_words": 1252,
+   "style_kept": true,
+   "missing": [],
+   "added": []
+  }
+ ],
+ "casual8": [
+  {
+   "slot": "casual8",
+   "at": "2026-12-01T12:00:33.342Z",
+   "prompt_sha256": "88fd4a9ced64a3234963abc0c2768d19bcd09283e94369b867a9a5a6d7336e26",
+   "submitted_sha256": "88fd4a9ced64a3234963abc0c2768d19bcd09283e94369b867a9a5a6d7336e26",
+   "same": true,
+   "prompt_words": 1337,
+   "submitted_words": 1337,
+   "style_kept": true,
+   "missing": [],
+   "added": []
+  }
+ ],
+ "casual9": [
+  {
+   "slot": "casual9",
+   "at": "2026-12-01T12:00:33.413Z",
+   "prompt_sha256": "438b0b531f94ec53f521b8db8126db9ff99e35734651b0d28c443b7bf57bee72",
+   "submitted_sha256": "05d8ece40563ccc32d04e38f0733b7b93a12e3c060b884424b752c179e0993ae",
+   "same": false,
+   "prompt_words": 1480,
+   "submitted_words": 1218,
+   "style_kept": true,
+   "missing": [
+    "Free design — you design this scene yourself: the place, the activity, her pose, the composition and the outfit. Start from this character's own traits — her species, type and personality — and show one everyday moment that is unexpected, yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water.",
+    "Avoid scenes similar to our recent work: the other casual cuts in this pack (casual*-prompt.txt) and every cut you have drawn earlier in this session — choose a different kind of place, activity, pose and framing. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).",
+    "Outfit and situation (yours): choose ONE of our required categories — an adult role-play or event costume, swimwear, or a lingerie-style outfit — and create a revealing, fashionable outfit of that category for the moment you design: a figure-hugging cut with bare skin by design, styled with care. Before drawing, read our outfit catalog (outfit-catalog.md in this pack — every outfit type we already use) and design one that is NOT in it. Then add one momentary situation of your own invention that shows a little more of her — it must NOT be one of our situations listed at the end of outfit-catalog.md; keep it natural, with no wardrobe failure and no see-through fabric.",
+    "Event (required — kind: something has just broken down or she has lost her way — a snapped key, a slipped chain, a dead end): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own species, type or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react. Compose it wide enough that the event and the place read first — she takes up no more than about a third of the frame.",
+    "Event distance: wide, or close (chest-up, waist-up, face) with cause and reaction in frame, unlike this pack's other event cuts.",
+    "Time of day (fixed): early morning — low clean light, long soft shadows — set your scene at this time.",
+    "Keep every rule outside this SCENE exactly as written — her face (FACE), the style (STYLE) and the body rules (BODY TYPE, ANATOMY, BODY, HANDS) — and keep the expression and intensity lines below.",
+    "Write your own detailed image prompt from this brief — the whole scene in your own words — then draw it."
+   ],
+   "added": [
+    "Place and event: an island seawater lido at early morning. A courier route gate has jammed halfway round at the tidal causeway; she has just discovered that her shortcut ends at the locked revolving barrier. The stuck gate, shallow sea and empty island path explain the dead end, rather than a posed portrait. She takes up no more than a third of the frame.",
+    "Action: she bends her knees into a low crouch to test the small clearance beneath the waist-height curved gate, then stops and grins wryly at her route card. Her right hand holds the route card low in front of her; her left hand rests on the gate bar directly beside her left shoulder. Both forearms remain fully traceable to their own shoulders. Face turns gently three-quarter toward the gate, not a rear view. The crouching movement naturally shows the outfit's open back and bare waist without fabric failure or transparency.",
+    "Outfit category: swimwear. An original deep-teal wrap-front swim tunic with sculpted opaque bust panels, a diagonal open waist and integrated short swim culottes, fastened by a broad curved sash; fully lined and secure at chest and pelvis, bare shoulders, waist and legs. This new short tunic-and-culotte swimsuit is different from the catalog's one-piece and bikini silhouettes. Flat water sandals. A tiny feather-shaped bag tag and an embossed wind symbol on the route card suggest her species without text.",
+    "Composition: environmental view along the curving barrier with foreground rail, entire crouching figure and stalled gate visible, early clean light and long soft shadows. The sea and dead-end path remain easy to read."
+   ]
+  }
+ ],
+ "casual10": [
+  {
+   "slot": "casual10",
+   "at": "2026-12-01T12:00:33.485Z",
+   "prompt_sha256": "b8b614ff5e6bc07404832608a99d3d931fcfe309b63393e8e3c9601dbb157d34",
+   "submitted_sha256": "70a9d590ca66ec6d4e80184551b3516b04281887af099cef417a64320433604c",
+   "same": false,
+   "prompt_words": 1292,
+   "submitted_words": 1261,
+   "style_kept": true,
+   "missing": [
+    "Outfit: your own design — create a revealing, fashionable outfit for this place and moment, as daring as the scene allows: a figure-hugging cut with bare skin by design (neckline, shoulders, midriff or legs), styled with care. New design: before drawing, read our outfit catalog (outfit-catalog.md in this pack — every outfit type we already use) and design one that is NOT in it, then write that outfit into this line; it stays."
+   ],
+   "added": [
+    "Outfit: an original ink-blue origami-tailored halter romper — a folded asymmetric diamond neckline, open side torso held by a curved waist band and short pleated culotte legs, bare shoulders and midriff; opaque fabric and secure chest and pelvis coverage, flat indoor sandals."
+   ]
+  }
+ ],
+ "casual90": [
+  {
+   "slot": "casual90",
+   "at": "2026-12-01T12:00:33.618Z",
+   "prompt_sha256": "7fc98c9901c733378ed290c6f49a84c5d3cca28236da866c1d15855625480e4e",
+   "submitted_sha256": "7fc98c9901c733378ed290c6f49a84c5d3cca28236da866c1d15855625480e4e",
+   "same": true,
+   "prompt_words": 1219,
+   "submitted_words": 1219,
+   "style_kept": true,
+   "missing": [],
+   "added": []
+  }
+ ],
+ "casual11": [
+  {
+   "slot": "casual11",
+   "at": "2026-12-01T12:10:51.618Z",
+   "prompt_sha256": "66f7c9977ec05802cbb0760f8aeeb6c17263caf8f56469915d8a683334d64d67",
+   "submitted_sha256": "66f7c9977ec05802cbb0760f8aeeb6c17263caf8f56469915d8a683334d64d67",
+   "same": true,
+   "prompt_words": 1380,
+   "submitted_words": 1380,
+   "style_kept": true,
+   "missing": [],
+   "added": []
+  }
+ ]
+}

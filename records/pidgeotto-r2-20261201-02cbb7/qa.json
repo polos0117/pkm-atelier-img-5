@@ -1,0 +1,197 @@
+{
+ "reviewer": "gpt",
+ "anatomy_tool": "unavailable: mediapipe is not installed; manual visual review used",
+ "cuts": {
+  "light": {
+   "status": "accepted_by_user",
+   "style_25d": "painted nose, cheek and jaw gradients; restrained coloured contours; dimensional armor",
+   "anatomy": {
+    "arms": 2,
+    "legs": 2,
+    "hands": "open hand has five visible fingers; relaxed fist has partly hidden digits; both joined to forearms",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "face_reason": "User selected candidate 1; original first design retained. No facial redesign in casual prompts."
+  },
+  "casual1": {
+   "status": "reviewed",
+   "observations": "Floating full body in floral black monokini, both arms visible; both hands trace to shoulders; feet and legs distinct. Original reddish brown hair with white streaks and amber eyes retained. Returned daylight rather than requested neon night.",
+   "anatomy": {
+    "arms": 2,
+    "legs": 2,
+    "hands": "five digits on each open hand, thumb sides consistent",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "style_25d": "soft nose and lip shading, painted cheek gradients",
+   "exposure": "match",
+   "deviation": "requested night; result daylight; preserved without regeneration"
+  },
+  "casual90": {
+   "status": "reviewed",
+   "observations": "Courier in rain, cap feather pin, parcel held at chest. Two upper arms trace from shoulders; gripping hand digits partly occluded by box. Returned vertical image instead of square, and parcel is on opposite side from prompt.",
+   "anatomy": {
+    "arms": 2,
+    "legs": "outside frame",
+    "hands": "one gripping hand, four fingers visible and thumb hidden by parcel; other arm leaves frame continuously",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "style_25d": "dimensional nose and jaw with glossy highlights",
+   "exposure": "match",
+   "deviation": "square plan rendered vertical; hand side mirrored; preserved"
+  },
+  "casual7": {
+   "status": "reviewed",
+   "observations": "Cowgirl blue fringed vest and shorts in white museum gallery; hair-tucking hand traces continuously from right shoulder, opposite arm down with relaxed hand. Head to thigh crop; square frame instead of portrait.",
+   "anatomy": {
+    "arms": 2,
+    "legs": "upper thighs visible, lower legs outside crop",
+    "hands": "raised hand fingers partly overlap hair; lowered hand fingers partly overlap, no extra detached digits visible",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "style_25d": "painted cheek and nose shading with soft linework",
+   "exposure": "match",
+   "deviation": "returned square image; preserved"
+  },
+  "casual2": {
+   "status": "reviewed",
+   "observations": "Snowy moonlit glade, pale seafoam cape-bodice-trousers with blowing ribbon; looking over shoulder without hyperrotation. Near arm rests on hip, far arm runs down beside body.",
+   "anatomy": {
+    "arms": 2,
+    "legs": "partly outside crop",
+    "hands": "gripping or relaxed fingers partly occluded; no detached or extra hand visible",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "style_25d": "soft cheek, nose, lip and jaw gradients; dimensional hair and fabric highlights",
+   "exposure": "match",
+   "deviation": "returned square instead of portrait"
+  },
+  "casual8": {
+   "status": "reviewed",
+   "observations": "Space elevator window and planet curve; profile face, pink yukata, near hand on glass. One forearm continuously joins visible shoulder, far arm drops out of frame. Four long fingers visible together, thumb obscured at glass.",
+   "anatomy": {
+    "arms": 2,
+    "legs": "partly outside crop",
+    "hands": "gripping or relaxed fingers partly occluded; no detached or extra hand visible",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "style_25d": "soft cheek, nose, lip and jaw gradients; dimensional hair and fabric highlights",
+   "exposure": "match",
+   "deviation": "float is conveyed by hair, lower body outside crop"
+  },
+  "casual9": {
+   "status": "reviewed",
+   "observations": "At curved tidal gate, crouching with both feet supported; right hand holds route card and left hand touches rail, each traced to own shoulder. Swimsuit drape remains opaque.",
+   "anatomy": {
+    "arms": 2,
+    "legs": 2,
+    "hands": "gripping or relaxed fingers partly occluded; no detached or extra hand visible",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "style_25d": "soft cheek, nose, lip and jaw gradients; dimensional hair and fabric highlights",
+   "exposure": "match",
+   "deviation": "figure is larger than the requested environmental scale"
+  },
+  "casual3": {
+   "status": "reviewed",
+   "observations": "Pidgeotto short hooded dress in cinema aisle, halted mid-step looking down at costume, one hand at collar and other at dress edge; both legs and boots visible.",
+   "anatomy": {
+    "arms": 2,
+    "legs": 2,
+    "hands": "visible fingers partially occluded by grips; both hands connect through wrists to own shoulders; no extra detached limbs",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "style_25d": "painted nose and cheek gradients with dimensional garment seams",
+   "exposure": "match",
+   "deviation": "costume-recognition reaction conveyed without other main figure"
+  },
+  "casual10": {
+   "status": "reviewed",
+   "observations": "Arm-wrestling contest at penthouse table, she leans forward, one hand grips table edge and opposite hand grips opponent. Both feet support her stance; opponent arm is clearly separate. Background spectators react to contest.",
+   "anatomy": {
+    "arms": 2,
+    "legs": 2,
+    "hands": "visible fingers partially occluded by grips; both hands connect through wrists to own shoulders; no extra detached limbs",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "style_25d": "painted nose and cheek gradients with dimensional garment seams",
+   "exposure": "match",
+   "deviation": "high oblique camera instead of straight overhead; subject larger than requested one-third"
+  },
+  "casual6": {
+   "status": "reviewed",
+   "observations": "Runaway kite festival in sunset, she runs toward anchor ring while holding reel in opposite hand. Open hand shows five fingers with thumb below; reel grip partly occludes other digits. Legs join naturally with one lifted back, one forward. Kite is visibly a constructed fabric kite with tether.",
+   "anatomy": {
+    "arms": 2,
+    "legs": 2,
+    "hands": "five on open hand in cut6; other digits partly occluded by cloth or grip; no disconnected limb",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "style_25d": "soft dimensional face shading and fabric highlights, consistent reddish hair with white streaks",
+   "exposure": "match",
+   "deviation": "subject larger than requested one-third; final clothing is wrap tunic over shorts"
+  },
+  "casual11": {
+   "status": "reviewed",
+   "observations": "Sneeze reaction at cushioned window seat with floating feathers, both hands holding cloth at face, both upper arms trace to shoulders. Kneeling legs fold naturally; one foot partly visible behind and other hidden by folded pose. Deep green opaque teddy and stockings.",
+   "anatomy": {
+    "arms": 2,
+    "legs": 2,
+    "hands": "five on open hand in cut6; other digits partly occluded by cloth or grip; no disconnected limb",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "style_25d": "soft dimensional face shading and fabric highlights, consistent reddish hair with white streaks",
+   "exposure": "match",
+   "deviation": "feathers emerge around hair rather than absent hood/sleeves; scene preserves the sneeze event"
+  },
+  "casual4": {
+   "status": "reviewed",
+   "observations": "Hot drink held with both hands at carousel, head lowered toward steam and cup, cream bikini with blue cape styling, reddish hair and amber eyes retained. Both forearms meet shoulders; digits wrap around handle and cup with natural occlusion.",
+   "anatomy": {
+    "arms": 2,
+    "legs": "outside crop",
+    "hands": "four fingers around cup plus thumb partly hidden; handle hand fingers overlap naturally; no floating hands",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "style_25d": "painted nose and lip gradients with warm cheek shading",
+   "exposure": "match",
+   "deviation": "signature detail rendered as wing brooch; design accuracy of named cosplay is not independently established"
+  },
+  "casual5": {
+   "status": "reviewed",
+   "observations": "Mauve silk wrapped eveningwear by open car at dusk, glossy deep-red lips; both upper arms attach to shoulders and leave frame continuously, hands and legs outside close crop. Soft nose and jaw gradients retain reference face.",
+   "anatomy": {
+    "arms": 2,
+    "legs": "outside frame",
+    "hands": "outside frame, no floating hands",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "style_25d": "painted cheeks and nose, glossy lip modelling with fine contours",
+   "exposure": "match",
+   "deviation": "frame wider than face-only close-up; face turned opposite horizontal direction from plan"
+  }
+ },
+ "recent_comparison": {
+  "cards": [
+   "구구",
+   "딱충이",
+   "뿔충이"
+  ],
+  "images": "Each card current edition casual1, casual2, casual3; fetched thumbnails inspected in recent-comparison.jpg",
+  "observations": "Compared scenes are beach promenade, magic library, lantern steps; bookstore closeup, garden picnic, cauldron; greenhouse, ski terrace, running street. Pidgeotto returned scenes so far are back-floating in a cove, museum cowgirl, parcel courier in rain, with distinct action and outfit silhouettes."
+ },
+ "style": "anime_25d_gloss_r2",
+ "summary": "Selected light + casual1..11 + casual90 all reviewed; pose/framing deviations recorded, no regeneration for exposure."
+}
