@@ -1,0 +1,245 @@
+{
+  "method": "Visual inspection of returned full-resolution images; automatic anatomy tool unavailable (mediapipe missing).",
+  "reference_selection": 2,
+  "cuts": {
+    "light": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible digits natural; occlusion described in note",
+        "overlay_checked": false,
+        "note": "Two attached arms and two complete legs; open glove hand has five digits, lowered fist partially occludes curled fingers. Full head and boots visible."
+      },
+      "identity": "same lavender bob, eyes and face as selected reference",
+      "exposure": {
+        "result": "match",
+        "note": "Generated image preserved; no exposure-based regeneration."
+      }
+    },
+    "casual1": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible digits natural; occlusion described in note",
+        "overlay_checked": false,
+        "note": "Both arms attach to shoulders; lowered hand and shoe-carrying hand are natural. Lower legs outside square framing. Spa wrap, wet surfaces and shoes match scene."
+      },
+      "identity": "same lavender bob, eyes and face as selected reference",
+      "exposure": {
+        "result": "match",
+        "note": "Generated image preserved; no exposure-based regeneration."
+      }
+    },
+    "casual2": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible digits natural; occlusion described in note",
+        "overlay_checked": false,
+        "note": "Both shoulders continue to upper arms; raised sunglasses hand is gloved with fingers naturally curled, other hand outside frame. Source costume motifs retained: noted, not regenerated."
+      },
+      "identity": "same lavender bob, eyes and face as selected reference",
+      "exposure": {
+        "result": "match",
+        "note": "Generated image preserved; no exposure-based regeneration."
+      }
+    },
+    "casual3": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible digits natural; occlusion described in note",
+        "overlay_checked": false,
+        "note": "Two attached arms and legs. One hand enters chalk pouch, other releases chalk; visible fingertips natural, occluded fingers not counted. Glider frame crosses the body without replacing limbs."
+      },
+      "identity": "same lavender bob, eyes and face as selected reference",
+      "exposure": {
+        "result": "match",
+        "note": "Generated image preserved; no exposure-based regeneration."
+      }
+    },
+    "casual4": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible digits natural; occlusion described in note",
+        "overlay_checked": false,
+        "note": "Two attached arms ending at the ball and cloth; some fingers occluded by ball/cloth. Both thighs visible; lower legs outside frame. Companion is separate from her."
+      },
+      "identity": "same lavender bob, eyes and face as selected reference",
+      "exposure": {
+        "result": "match",
+        "note": "Generated image preserved; no exposure-based regeneration."
+      }
+    },
+    "casual5": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible digits natural; occlusion described in note",
+        "overlay_checked": false,
+        "note": "Two arms and legs. Reaching hand shows five spread digits; other hand gathers fabric, fingers partly occluded. Running/pursuit event visible."
+      },
+      "identity": "same lavender bob, eyes and face as selected reference",
+      "exposure": {
+        "result": "match",
+        "note": "Generated image preserved; no exposure-based regeneration."
+      }
+    },
+    "casual6": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible digits natural; occlusion described in note",
+        "overlay_checked": false,
+        "note": "Both arms attach to shoulders; both gloved hands hold phone, fingertips partially occluded by phone. Legs outside portrait frame."
+      },
+      "identity": "same lavender bob, eyes and face as selected reference",
+      "exposure": {
+        "result": "match",
+        "note": "Generated image preserved; no exposure-based regeneration."
+      }
+    },
+    "casual8": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible digits natural; occlusion described in note",
+        "overlay_checked": false,
+        "note": "Two arms support boxes; one hand spreads fingers at side, the other holds base with partly hidden digits. Two legs and feet with natural joints. Stacked gift boxes and hotel event visible."
+      },
+      "identity": "same lavender bob, eyes and face as selected reference",
+      "exposure": {
+        "result": "match",
+        "note": "Generated image preserved; no exposure-based regeneration."
+      }
+    },
+    "casual9": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "natural visible digits; occlusion noted",
+        "overlay_checked": false,
+        "note": "Both arms and hands attach naturally; fingers curled around camera and lens cap with partly occluded fingertips. Both thighs continue into cropped knees. Seated amphitheatre pose and camera visible."
+      },
+      "identity": "lavender bob, eyes and face match reference",
+      "exposure": {
+        "result": "match",
+        "note": "No returned image regenerated for exposure."
+      }
+    },
+    "casual10": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "natural visible digits; occlusion noted",
+        "overlay_checked": false,
+        "note": "Full body with two arms raised to scarf ends and two legs. Both feet in sandals, one raised. Natural joints, no duplicated hands or feet. Hotel dance scene and exhausted guests visible."
+      },
+      "identity": "lavender bob, eyes and face match reference",
+      "exposure": {
+        "result": "match",
+        "note": "No returned image regenerated for exposure."
+      }
+    },
+    "casual11": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "natural visible digits; occlusion noted",
+        "overlay_checked": false,
+        "note": "Two arms attach naturally, one visible hand rests on seat showing five fingers, far hand occluded behind torso. Both jean-clad legs end in sneakers. Poolside lounge scene and glasses visible."
+      },
+      "identity": "lavender bob, eyes and face match reference",
+      "exposure": {
+        "result": "match",
+        "note": "No returned image regenerated for exposure."
+      }
+    },
+    "casual90": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "natural visible digits; occlusion noted",
+        "overlay_checked": false,
+        "note": "Two upper arms and forearms join clasped hands on lap. Fingers partly occluded by clasp. Both bent knees together with one shoe partly visible under dress. Pastel apron and knee-length dress match moderate plan."
+      },
+      "identity": "lavender bob, eyes and face match reference",
+      "exposure": {
+        "result": "match",
+        "note": "No returned image regenerated for exposure."
+      }
+    },
+    "casual7": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "whisk hand curled fingers partly occluded; resting hand with five natural digits",
+        "overlay_checked": false,
+        "note": "Two arms attached, knees together with feet behind body partly occluded. Whisk, overflowing berry cake and separate companion visible."
+      },
+      "identity": "same lavender bob and face",
+      "exposure": {
+        "result": "match",
+        "note": "returned image preserved"
+      }
+    }
+  },
+  "attempts": [
+    {
+      "slot": "casual4",
+      "attempt": 1,
+      "result": "moderation_blocked_other_no_image"
+    },
+    {
+      "slot": "casual4",
+      "attempt": 2,
+      "result": "returned_same_prompt"
+    },
+    {
+      "slot": "casual90",
+      "attempt": 1,
+      "result": "moderation_blocked_sexual_no_image",
+      "request_id": "eedff56a-b07c-441d-bed6-a310dd55dc77"
+    },
+    {
+      "slot": "casual90",
+      "attempt": 2,
+      "result": "moderation_blocked_sexual_no_image",
+      "request_id": "f94d7f98-cfea-47ae-86ac-c6fa854ffe6e"
+    },
+    {
+      "slot": "casual90",
+      "attempt": 3,
+      "result": "returned",
+      "plan": "PLAN90.json",
+      "level": "moderate"
+    }
+  ]
+}
