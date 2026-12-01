@@ -1,0 +1,236 @@
+{
+ "light": {
+  "anatomy": {
+   "issue": "ok",
+   "tool": "unavailable: mediapipe module not installed",
+   "arms": 2,
+   "legs": 2,
+   "hands": "양팔·양다리 자연 연결. 열린 손 5지, 반대 손 장갑 주먹은 일부 가려짐.",
+   "overlay_checked": false,
+   "note": "양팔·양다리 자연 연결. 열린 손 5지, 반대 손 장갑 주먹은 일부 가려짐."
+  },
+  "style_25d": {
+   "판정": "pass",
+   "근거": "얼굴 코·입술·턱의 부드러운 입체 음영, 색 윤곽과 광택 피부. 평면 셀 음영 아님."
+  },
+  "identity": "선택 2번의 갈색 뻗친 긴 머리·금빛 눈·얼굴 비율 유지",
+  "original_sha256": "fb9d2e31fe751055a0feb570aa3e54020cb88ebbce8cc7e38c94cdbb0c43e751",
+  "output_sha256": "28f298b3232c4002137bdbc2d336a7ac8e01daebb4ec0fa0813291314fe218e8"
+ },
+ "casual1": {
+  "anatomy": {
+   "issue": "ok",
+   "tool": "unavailable: mediapipe module not installed",
+   "arms": 2,
+   "legs": 2,
+   "hands": "양어깨와 위팔 자연 연결; 펜 쥔 손 5지, 반대 손 프레임 밖.",
+   "overlay_checked": false,
+   "note": "양어깨와 위팔 자연 연결; 펜 쥔 손 5지, 반대 손 프레임 밖."
+  },
+  "style_25d": {
+   "판정": "pass",
+   "근거": "얼굴 코·입술·턱의 부드러운 입체 음영, 색 윤곽과 광택 피부. 평면 셀 음영 아님."
+  },
+  "identity": "선택 2번의 갈색 뻗친 긴 머리·금빛 눈·얼굴 비율 유지",
+  "original_sha256": "048e04f30f1a4becb1a0d9b58592c4b307ff2e96b7fa76e2feae0595b960f188",
+  "output_sha256": "ca36ad2340f4cf130ccf76bf85a4d916e0079c8b5cbe093fbaa7657bea7d5cb3"
+ },
+ "casual2": {
+  "anatomy": {
+   "issue": "ok",
+   "tool": "unavailable: mediapipe module not installed",
+   "arms": 2,
+   "legs": 2,
+   "hands": "양팔·양다리 연결 정상; 양손은 바느질 그립과 장갑에 일부 가려짐.",
+   "overlay_checked": false,
+   "note": "양팔·양다리 연결 정상; 양손은 바느질 그립과 장갑에 일부 가려짐."
+  },
+  "style_25d": {
+   "판정": "pass",
+   "근거": "얼굴 코·입술·턱의 부드러운 입체 음영, 색 윤곽과 광택 피부. 평면 셀 음영 아님."
+  },
+  "identity": "선택 2번의 갈색 뻗친 긴 머리·금빛 눈·얼굴 비율 유지",
+  "original_sha256": "cd17769da53e94bb2cc6f1f628b942849bdcfdf655f5f0954b1b83da07019cb5",
+  "output_sha256": "8ca84d6ac8739418407b72fbdd36155100e27f48eb1edd62400bc5739f7e2a4e"
+ },
+ "casual3": {
+  "anatomy": {
+   "issue": "ok",
+   "tool": "unavailable: mediapipe module not installed",
+   "arms": 2,
+   "legs": 2,
+   "hands": "무중력 웅크린 양다리·발 자연 연결; 양손 손가락 5지, 일부 다리에 겹침.",
+   "overlay_checked": false,
+   "note": "무중력 웅크린 양다리·발 자연 연결; 양손 손가락 5지, 일부 다리에 겹침."
+  },
+  "style_25d": {
+   "판정": "pass",
+   "근거": "얼굴 코·입술·턱의 부드러운 입체 음영, 색 윤곽과 광택 피부. 평면 셀 음영 아님."
+  },
+  "identity": "선택 2번의 갈색 뻗친 긴 머리·금빛 눈·얼굴 비율 유지",
+  "original_sha256": "a87a2dd0cb2b853e311045db6465139a169987381dabe9d4a86856b9d5e8ff75",
+  "output_sha256": "56dc2b321471f4a13fdb205c85772f9d5aebd1aea197200363a87ae54c921717"
+ },
+ "casual4": {
+  "anatomy": {
+   "issue": "ok",
+   "tool": "unavailable: mediapipe module not installed",
+   "arms": 2,
+   "legs": 2,
+   "hands": "양팔·양다리 연결 정상; 오른손 가리키는 그립, 왼손 지도 그립 일부 가려짐.",
+   "overlay_checked": false,
+   "note": "양팔·양다리 연결 정상; 오른손 가리키는 그립, 왼손 지도 그립 일부 가려짐."
+  },
+  "style_25d": {
+   "판정": "pass",
+   "근거": "얼굴 코·입술·턱의 부드러운 입체 음영, 색 윤곽과 광택 피부. 평면 셀 음영 아님."
+  },
+  "identity": "선택 2번의 갈색 뻗친 긴 머리·금빛 눈·얼굴 비율 유지",
+  "original_sha256": "9ecb7aee7ff07bd407fbe3e86b2e6c0412dea687dc360d338fc5a60bf4630d4d",
+  "output_sha256": "2ee917e5241381ce382d11d5e3cc5b98c4413277dbdf65db7fc1be9a19283ff0"
+ },
+ "casual5": {
+  "anatomy": {
+   "issue": "ok",
+   "tool": "unavailable: mediapipe module not installed",
+   "arms": 2,
+   "legs": 2,
+   "hands": "양팔·양다리·두 발 연결 정상; 열린 손 각각 5지.",
+   "overlay_checked": false,
+   "note": "양팔·양다리·두 발 연결 정상; 열린 손 각각 5지."
+  },
+  "style_25d": {
+   "판정": "pass",
+   "근거": "얼굴 코·입술·턱의 부드러운 입체 음영, 색 윤곽과 광택 피부. 평면 셀 음영 아님."
+  },
+  "identity": "선택 2번의 갈색 뻗친 긴 머리·금빛 눈·얼굴 비율 유지",
+  "original_sha256": "5bfd759d606c23f998b1de6d73c9406c79d20b6bf6e120c86c132941026a5739",
+  "output_sha256": "47055ffd18564256b8276a0a089b9e5fabf49ccde840f390c14fca5523637c7e"
+ },
+ "casual6": {
+  "anatomy": {
+   "issue": "ok",
+   "tool": "unavailable: mediapipe module not installed",
+   "arms": 2,
+   "legs": 2,
+   "hands": "양팔·양손 자연 연결; 양손 5지, 하체 수면 아래.",
+   "overlay_checked": false,
+   "note": "양팔·양손 자연 연결; 양손 5지, 하체 수면 아래."
+  },
+  "style_25d": {
+   "판정": "pass",
+   "근거": "얼굴 코·입술·턱의 부드러운 입체 음영, 색 윤곽과 광택 피부. 평면 셀 음영 아님."
+  },
+  "identity": "선택 2번의 갈색 뻗친 긴 머리·금빛 눈·얼굴 비율 유지",
+  "original_sha256": "d6830b5def8ea96bef71fdbaa5dcff30d14a4757fae98fc63c69857c3ec4b6da",
+  "output_sha256": "4a9448734a49ddd0975f095eda2f42b6bb9e0d65498373b9b4d27507750c5f8a"
+ },
+ "casual7": {
+  "anatomy": {
+   "issue": "ok",
+   "tool": "unavailable: mediapipe module not installed",
+   "arms": 2,
+   "legs": 2,
+   "hands": "양팔 연결 정상; 선반에 닿는 손 일부 프레임 경계, 내려둔 손 5지 일부 겹침. 하체 크롭.",
+   "overlay_checked": false,
+   "note": "양팔 연결 정상; 선반에 닿는 손 일부 프레임 경계, 내려둔 손 5지 일부 겹침. 하체 크롭."
+  },
+  "style_25d": {
+   "판정": "pass",
+   "근거": "얼굴 코·입술·턱의 부드러운 입체 음영, 색 윤곽과 광택 피부. 평면 셀 음영 아님."
+  },
+  "identity": "선택 2번의 갈색 뻗친 긴 머리·금빛 눈·얼굴 비율 유지",
+  "original_sha256": "c12c98348c23200661a3fd0ac7fb031eee787704632fb633eb46e9c83866327d",
+  "output_sha256": "bf1147229cd1bac065b43d32615b59be5db22fb9feaa15e297da24d460e71176"
+ },
+ "casual8": {
+  "anatomy": {
+   "issue": "ok",
+   "tool": "unavailable: mediapipe module not installed",
+   "arms": 2,
+   "legs": 2,
+   "hands": "양어깨·위팔 연결 정상; 솜사탕 그립 일부 손가락 겹침, 반대 손 크롭.",
+   "overlay_checked": false,
+   "note": "양어깨·위팔 연결 정상; 솜사탕 그립 일부 손가락 겹침, 반대 손 크롭."
+  },
+  "style_25d": {
+   "판정": "pass",
+   "근거": "얼굴 코·입술·턱의 부드러운 입체 음영, 색 윤곽과 광택 피부. 평면 셀 음영 아님."
+  },
+  "identity": "선택 2번의 갈색 뻗친 긴 머리·금빛 눈·얼굴 비율 유지",
+  "original_sha256": "57b2b997e3404b90d499eeb7039f6700a07bdf7dbe0486fd1d7410cd17907e8d",
+  "output_sha256": "aea89c275327133ceed359eba8e421818f85e2fe09e9fa11f6428d4b7eeceda4"
+ },
+ "casual9": {
+  "anatomy": {
+   "issue": "ok",
+   "tool": "unavailable: mediapipe module not installed",
+   "arms": 2,
+   "legs": 2,
+   "hands": "양팔·무릎 꿇은 두 다리 연결 정상; 등불 그립 일부 가려짐, 무릎 위 손 5지.",
+   "overlay_checked": false,
+   "note": "양팔·무릎 꿇은 두 다리 연결 정상; 등불 그립 일부 가려짐, 무릎 위 손 5지."
+  },
+  "style_25d": {
+   "판정": "pass",
+   "근거": "얼굴 코·입술·턱의 부드러운 입체 음영, 색 윤곽과 광택 피부. 평면 셀 음영 아님."
+  },
+  "identity": "선택 2번의 갈색 뻗친 긴 머리·금빛 눈·얼굴 비율 유지",
+  "original_sha256": "18fb33b0066e8e612902c46c8b69f9c75cc5f2083cc5616658bec22326000abd",
+  "output_sha256": "dce721184c0fbedf742e58b390cae221814e11ee8b61e8de8b282c594c998f05"
+ },
+ "casual10": {
+  "anatomy": {
+   "issue": "ok",
+   "tool": "unavailable: mediapipe module not installed",
+   "arms": 2,
+   "legs": 2,
+   "hands": "쪼그린 두 다리와 발 자연 연결; 뻗는 손·받치는 손 각각 5지.",
+   "overlay_checked": false,
+   "note": "쪼그린 두 다리와 발 자연 연결; 뻗는 손·받치는 손 각각 5지."
+  },
+  "style_25d": {
+   "판정": "pass",
+   "근거": "얼굴 코·입술·턱의 부드러운 입체 음영, 색 윤곽과 광택 피부. 평면 셀 음영 아님."
+  },
+  "identity": "선택 2번의 갈색 뻗친 긴 머리·금빛 눈·얼굴 비율 유지",
+  "original_sha256": "9b06fb315d8306fe260928ed6f40650a1b9bbfb30016e8c544c1c35d6b6b0d24",
+  "output_sha256": "7b6b9d5055c09012a874f46abb3490c6d83ebca9c3b959e4379c94950ed0ea8b"
+ },
+ "casual11": {
+  "anatomy": {
+   "issue": "ok",
+   "tool": "unavailable: mediapipe module not installed",
+   "arms": 2,
+   "legs": 2,
+   "hands": "양팔 자연 연결; 눈 받는 손 5지 일부 겹침, 손잡이 쥔 손 일부 가려짐. 하체 크롭.",
+   "overlay_checked": false,
+   "note": "양팔 자연 연결; 눈 받는 손 5지 일부 겹침, 손잡이 쥔 손 일부 가려짐. 하체 크롭."
+  },
+  "style_25d": {
+   "판정": "pass",
+   "근거": "얼굴 코·입술·턱의 부드러운 입체 음영, 색 윤곽과 광택 피부. 평면 셀 음영 아님."
+  },
+  "identity": "선택 2번의 갈색 뻗친 긴 머리·금빛 눈·얼굴 비율 유지",
+  "original_sha256": "1d707aff391495bba4e5e3e8b44066eafc0904254b0d764f53a519a4fb06ee48",
+  "output_sha256": "3395b3189a67ee677a06cae6ecf794042c81661ce26d190659b7ddfd14f83be0"
+ },
+ "casual90": {
+  "anatomy": {
+   "issue": "ok",
+   "tool": "unavailable: mediapipe module not installed",
+   "arms": 2,
+   "legs": 2,
+   "hands": "양팔 자연 연결; 종이봉투 양손 그립 각 5지 일부 봉투 뒤. 하체 크롭.",
+   "overlay_checked": false,
+   "note": "양팔 자연 연결; 종이봉투 양손 그립 각 5지 일부 봉투 뒤. 하체 크롭."
+  },
+  "style_25d": {
+   "판정": "pass",
+   "근거": "얼굴 코·입술·턱의 부드러운 입체 음영, 색 윤곽과 광택 피부. 평면 셀 음영 아님."
+  },
+  "identity": "선택 2번의 갈색 뻗친 긴 머리·금빛 눈·얼굴 비율 유지",
+  "original_sha256": "78f63fad60dcd32b6ffc5cdc083ae5ccd96acb0ca7984511a3ac5a42c8591840",
+  "output_sha256": "2107105500b290de8a199136cee83d3f97008b4d558b58ac24b7ba08e6e5c04c"
+ }
+}
