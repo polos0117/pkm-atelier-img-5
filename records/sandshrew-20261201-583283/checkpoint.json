@@ -1,0 +1,54 @@
+{
+  "card": "모래두지",
+  "style": "anime_25d_gloss_r2",
+  "status": "ready_to_publish",
+  "worktree": "/workspace/worktrees/sandshrew-583283",
+  "branch": "sandshrew-583283",
+  "images": [
+    {
+      "number": 1,
+      "path": "/workspace/scratch/5832830eeb63/generated_images/exec-5dfbeb29-5ca2-4531-a54f-1f6059b4473d.png",
+      "design": "ours1",
+      "sha256": "a31a2a35669fc35c0f1792fc0d5b39672875e5bc35c4f0faf59e3efdf51d88ba"
+    },
+    {
+      "number": 2,
+      "path": "/workspace/scratch/5832830eeb63/generated_images/exec-6fd4271a-5248-4b9d-b955-7f568bf0e010.png",
+      "design": "ours1",
+      "sha256": "91aedf3fffcf1a1a21668d04a886729a5860a122754b16d7246cc3ccc708c0a4"
+    },
+    {
+      "number": 3,
+      "path": "/workspace/scratch/5832830eeb63/generated_images/exec-3b2f96f9-65e4-4715-b73d-447f261b55ca.png",
+      "design": "ours2",
+      "sha256": "7db0c7babfd1f2f8f437b0e630df541aacfdeb7e179eb9f416261b4119507847"
+    },
+    {
+      "number": 4,
+      "path": "/workspace/scratch/5832830eeb63/generated_images/exec-3f8077ef-ca81-4760-80ed-06f1c1774ce3.png",
+      "design": "ours2",
+      "sha256": "ab269dab3390d1f5278b9e13a939d24432cd1e90d58896c1a740cecc24b79fd1"
+    },
+    {
+      "number": 5,
+      "path": "/workspace/scratch/5832830eeb63/generated_images/exec-c2ff9e3c-9637-4803-a095-221c799fd713.png",
+      "design": "gpt_free",
+      "sha256": "85ea32b93a433cb922d05e17724289fbef151f1b7721b91c0cac49134380fed3"
+    },
+    {
+      "number": 6,
+      "path": "/workspace/scratch/5832830eeb63/generated_images/exec-d5674df3-a0ec-4fb0-b731-99701ee517bf.png",
+      "design": "gpt_free",
+      "sha256": "054c72004029d29263ca349c371de59d7c93df27c76cefcb59f7c786b2c7a653"
+    }
+  ],
+  "anatomy_tool": "unavailable: mediapipe missing",
+  "visual_review": "All six have one head, two attached arms, two attached legs and full body framing. Open hands display five fingers; closed fingers are partially occluded. No gross detached or extra limbs observed. Faces show blended nose and cheek shading. Final selected image will receive detailed hand review before publication.",
+  "published": false,
+  "selected": 2,
+  "reference": "/workspace/scratch/5832830eeb63/generated_images/exec-6fd4271a-5248-4b9d-b955-7f568bf0e010.png",
+  "design": "ours1",
+  "reservation_commit": "d10c628c17cb24151c9838c995f0bffc23213784",
+  "completed": 13,
+  "requested": 13
+}
