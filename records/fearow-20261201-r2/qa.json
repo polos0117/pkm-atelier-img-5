@@ -1,0 +1,255 @@
+{
+  "card": "깨비드릴조",
+  "style": "anime_25d_gloss_r2",
+  "cuts": [
+    {
+      "slot": "light",
+      "selection": 6,
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "two natural hands with five fingers; some digits overlap in relaxed poses",
+        "issue": "ok",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "soft dimensional face and skin shading"
+      }
+    },
+    {
+      "slot": "casual1",
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "two natural attached hands; five fingers where visible, overlapping or cropped digits noted by framing",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "visual inspection of generated image; no detached or duplicated limbs observed"
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "blended cheek, nose and chin shading; fine coloured outlines and dimensional cloth"
+      },
+      "reference_selection": 6,
+      "original_sha256": "58fb0f6bef5bcaf219f9341b38c569121ce1c4c67bcc2c1e9ac1b57ee8d5a389",
+      "prompt_exception": null
+    },
+    {
+      "slot": "casual2",
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "two natural attached hands; five fingers where visible, overlapping or cropped digits noted by framing",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "visual inspection of generated image; no detached or duplicated limbs observed"
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "blended cheek, nose and chin shading; fine coloured outlines and dimensional cloth"
+      },
+      "reference_selection": 6,
+      "original_sha256": "4e054386e70ae1e96b38c826c57693ec204a44e6a210770668ed6f540236e909",
+      "prompt_exception": null
+    },
+    {
+      "slot": "casual3",
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "two natural attached hands; five fingers where visible, overlapping or cropped digits noted by framing",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "visual inspection of generated image; no detached or duplicated limbs observed"
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "blended cheek, nose and chin shading; fine coloured outlines and dimensional cloth"
+      },
+      "reference_selection": 6,
+      "original_sha256": "6f38c7545937ef74c9a17e5a26b1324b30f487e30a6fcf7e56b26a32be11205a",
+      "prompt_exception": null
+    },
+    {
+      "slot": "casual4",
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "two natural attached hands; five fingers where visible, overlapping or cropped digits noted by framing",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "visual inspection of generated image; no detached or duplicated limbs observed"
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "blended cheek, nose and chin shading; fine coloured outlines and dimensional cloth"
+      },
+      "reference_selection": 6,
+      "original_sha256": "b56048441ad8eea356fad03dc31a429eb98e5b8f4659f4debc848416d976450e",
+      "prompt_exception": null
+    },
+    {
+      "slot": "casual5",
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "two natural attached hands; five fingers where visible, overlapping or cropped digits noted by framing",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "visual inspection of generated image; no detached or duplicated limbs observed"
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "blended cheek, nose and chin shading; fine coloured outlines and dimensional cloth"
+      },
+      "reference_selection": 6,
+      "original_sha256": "149da814522209cc0ee770de9ef2af41e354671acb5495ebbdc2aaf38cde06f8",
+      "prompt_exception": "GPT free scene per IMAGE_RULES"
+    },
+    {
+      "slot": "casual6",
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "two natural attached hands; five fingers where visible, overlapping or cropped digits noted by framing",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "visual inspection of generated image; no detached or duplicated limbs observed"
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "blended cheek, nose and chin shading; fine coloured outlines and dimensional cloth"
+      },
+      "reference_selection": 6,
+      "original_sha256": "96066aa397230ae501606ebe58bec70f002aa7451752bb226f35b28dab70f8f6",
+      "prompt_exception": "GPT free Outfit line per IMAGE_RULES"
+    },
+    {
+      "slot": "casual7",
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "two natural attached hands; five fingers where visible, overlapping or cropped digits noted by framing",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "visual inspection of generated image; no detached or duplicated limbs observed"
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "blended cheek, nose and chin shading; fine coloured outlines and dimensional cloth"
+      },
+      "reference_selection": 6,
+      "original_sha256": "02a6213382f9cd9440e74494813e31492540079335d2a0d6a94b60f29b5e315a",
+      "prompt_exception": null
+    },
+    {
+      "slot": "casual8",
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "two natural attached hands; five fingers where visible, overlapping or cropped digits noted by framing",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "visual inspection of generated image; no detached or duplicated limbs observed"
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "blended cheek, nose and chin shading; fine coloured outlines and dimensional cloth"
+      },
+      "reference_selection": 6,
+      "original_sha256": "81e9f107def9adf7c79f3cd0c941483ba62b12c732a9fd26fc946346b0c563f5",
+      "prompt_exception": "GPT free scene per IMAGE_RULES"
+    },
+    {
+      "slot": "casual9",
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "two natural attached hands; five fingers where visible, overlapping or cropped digits noted by framing",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "visual inspection of generated image; no detached or duplicated limbs observed"
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "blended cheek, nose and chin shading; fine coloured outlines and dimensional cloth"
+      },
+      "reference_selection": 6,
+      "original_sha256": "3b11ee00617c873857ac0d00ecf9f6edc3427e772745f160ad96d1bf5ef8e3cc",
+      "prompt_exception": null
+    },
+    {
+      "slot": "casual10",
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "two natural attached hands; five fingers where visible, overlapping or cropped digits noted by framing",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "visual inspection of generated image; no detached or duplicated limbs observed"
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "blended cheek, nose and chin shading; fine coloured outlines and dimensional cloth"
+      },
+      "reference_selection": 6,
+      "original_sha256": "4fcf6d8289051bbbabb57925a9c798e2b01cbe6c0e1c9844810f5628a7c19c97",
+      "prompt_exception": null
+    },
+    {
+      "slot": "casual11",
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "two natural attached hands; five fingers where visible, overlapping or cropped digits noted by framing",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "visual inspection of generated image; no detached or duplicated limbs observed"
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "blended cheek, nose and chin shading; fine coloured outlines and dimensional cloth"
+      },
+      "reference_selection": 6,
+      "original_sha256": "949f8a8d1524e7779c2e5f2cb338233ead3feada138671ffa259832c969b7de2",
+      "prompt_exception": null
+    },
+    {
+      "slot": "casual90",
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "two natural attached hands; five fingers where visible, overlapping or cropped digits noted by framing",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "visual inspection of generated image; no detached or duplicated limbs observed"
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "blended cheek, nose and chin shading; fine coloured outlines and dimensional cloth"
+      },
+      "reference_selection": 6,
+      "original_sha256": "aaa9b43b736440992368dbf47d476c1a621bc26c3fbd3cf5dc5ba67627af2688",
+      "prompt_exception": null
+    }
+  ],
+  "notes": [
+    "casual3 has only one visible hand; second arm exits the lower crop naturally",
+    "casual90 fingers interlace; some digits partly occluded",
+    "casual10 has an added open cardigan; retained as clothing-detail variation"
+  ]
+}
