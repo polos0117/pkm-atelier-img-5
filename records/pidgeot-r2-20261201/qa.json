@@ -1,0 +1,293 @@
+{
+  "card": "피죤투",
+  "selection": 1,
+  "cuts": [
+    {
+      "slot": "casual1",
+      "file": "피죤투_anime_25d_gloss_r2_f_casual1.webp",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "original_sha256": "ef2a5c8f1354f39891cbc346da92813840a304a926eed755cfbbf3e618e65ae5",
+      "webp_sha256": "195ab04eef47e3f16909f0d8ae636a2ec02aef8dd84f1773563e11e0c463aa3f",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "해변에서 새가 올라앉는 손과 반대팔 연결, 맨발과 양다리 확인",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "evidence": "코·턱·입술의 부드러운 입체 음영과 피부의 세밀한 하이라이트"
+      }
+    },
+    {
+      "slot": "casual2",
+      "file": "피죤투_anime_25d_gloss_r2_f_casual2.webp",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "original_sha256": "b74f2c46bbe2e33a6b9594f22ec1d61e98bb4eb5d54d66685263018674e300f7",
+      "webp_sha256": "d90b1c7c7edb8b63b232d0708e295f5fc4f3a865f273bd5ed918e1052424bf37",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "재채기하며 손수건을 든 손과 펼친 반대손, 양다리 연결",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "evidence": "코·턱·입술의 부드러운 입체 음영과 피부의 세밀한 하이라이트"
+      }
+    },
+    {
+      "slot": "casual3",
+      "file": "피죤투_anime_25d_gloss_r2_f_casual3.webp",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "original_sha256": "b4f0442856e8d15f5519e1246da8ac74b17f0b50c19ca01eb18163510a04426e",
+      "webp_sha256": "8c1965c912361abf921993f36fbe07ce1f5d634de91b445d8afbaed0a28d015e",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "컵을 잡은 양손 손가락은 컵에 일부 가림, 양쪽 어깨에서 위팔 이어짐",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "evidence": "코·턱·입술의 부드러운 입체 음영과 피부의 세밀한 하이라이트"
+      }
+    },
+    {
+      "slot": "casual4",
+      "file": "피죤투_anime_25d_gloss_r2_f_casual4.webp",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "original_sha256": "ccfbfcca159f87cc43fadf43a76513101c51828a590ea8c31e58c732f55874a7",
+      "webp_sha256": "44de61d470f107074e4af4e389c2cd769a41641d062c2945b935c6033ba55e82",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "난간 위 손은 다섯 손가락, 반대팔 몸 뒤 가림",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "evidence": "코·턱·입술의 부드러운 입체 음영과 피부의 세밀한 하이라이트"
+      }
+    },
+    {
+      "slot": "casual5",
+      "file": "피죤투_anime_25d_gloss_r2_f_casual5.webp",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "original_sha256": "7aefcc97f9511119b315068b5b577f43ff4d2c7e6f6f2f152856bdd9c4967072",
+      "webp_sha256": "209e9341665e49140adbe5ee1f537da5f2cd2bedeaf0a31b3bb4345ce187882d",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "얼굴 가까운 컷, 두 어깨와 위팔은 프레임 밖으로 자연스럽게 연결",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "evidence": "코·턱·입술의 부드러운 입체 음영과 피부의 세밀한 하이라이트"
+      }
+    },
+    {
+      "slot": "casual6",
+      "file": "피죤투_anime_25d_gloss_r2_f_casual6.webp",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "original_sha256": "f0553bfaced597605c4f711c56c4b1134673ace346bc25de908538828d4a426f",
+      "webp_sha256": "0723d02d7b7e31b976848cadc40e1bdaa4c97c3eadeac9bb5007cf8bb3a69b86",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "연 막대를 잡은 양손 손가락 일부 가림, 계단에 올린 다리와 지지 다리 연결",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "evidence": "코·턱·입술의 부드러운 입체 음영과 피부의 세밀한 하이라이트"
+      }
+    },
+    {
+      "slot": "casual7",
+      "file": "피죤투_anime_25d_gloss_r2_f_casual7.webp",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "original_sha256": "c6789b479ef8f6b8a9ef677b5902e253a690c7e26d7db9d1e07b0aa2b11fbc8f",
+      "webp_sha256": "d4486a3922da834be665fbce93f94b6583120ae1613c0bc720b0b503fa8f6304",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "머리 위 양손 겹침과 손목 연결, 손가락 일부 겹침",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "evidence": "코·턱·입술의 부드러운 입체 음영과 피부의 세밀한 하이라이트"
+      }
+    },
+    {
+      "slot": "casual8",
+      "file": "피죤투_anime_25d_gloss_r2_f_casual8.webp",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "original_sha256": "49557184e6747a6224a6e01f187d69b4c3a8c9042554fa64c0400ad0fb752b84",
+      "webp_sha256": "7d9b5f19ba5f3024aa9c45cf3c1545e76c4f347638d55a0cc39a8e7b07b0ecf4",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "브이 손과 의자 위 손 연결, 하체 프레임 밖",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "evidence": "코·턱·입술의 부드러운 입체 음영과 피부의 세밀한 하이라이트"
+      }
+    },
+    {
+      "slot": "casual9",
+      "file": "피죤투_anime_25d_gloss_r2_f_casual9.webp",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "original_sha256": "ef839e62e581c1f5e3b161d4d1664baa15177ed6c259773cb73c3d52a24a8763",
+      "webp_sha256": "508278f80f60e35b050ec1569f5db039748a1a25df7f91469f5fdd25d353af31",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "앉은 자세의 팔과 다리 관절 연결 확인",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "evidence": "코·턱·입술의 부드러운 입체 음영과 피부의 세밀한 하이라이트"
+      }
+    },
+    {
+      "slot": "casual10",
+      "file": "피죤투_anime_25d_gloss_r2_f_casual10.webp",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "original_sha256": "0e22b3d5dfa893690618a06c1d540efda19139ae151448dfd08802446d0e0543",
+      "webp_sha256": "cdacd1e3c499363eeba603301fdb8eb966505dfe3f61f18909d7efe5946464f6",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "꽃다발 잡은 손은 꽃 포장에 일부 가림, 펼친 손 다섯 손가락",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "evidence": "코·턱·입술의 부드러운 입체 음영과 피부의 세밀한 하이라이트"
+      }
+    },
+    {
+      "slot": "casual11",
+      "file": "피죤투_anime_25d_gloss_r2_f_casual11.webp",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "original_sha256": "921be8d99d0d70737c255745fc47ceba1c4f58f970e834ff3be1b31be43fdf84",
+      "webp_sha256": "202b8f240bee271c5310ed902f342468d744fc1d6335c5d2d431bba87b03c1ce",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "선반으로 뻗는 팔과 반대팔 연결 확인",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "evidence": "코·턱·입술의 부드러운 입체 음영과 피부의 세밀한 하이라이트"
+      }
+    },
+    {
+      "slot": "casual90",
+      "file": "피죤투_anime_25d_gloss_r2_f_casual90.webp",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "original_sha256": "38f2b37aa3ba4e5223aa6300e8e7a397c44975c15ac2dd5fd3734b33e3bb81d7",
+      "webp_sha256": "941594d8c89f7c07f6d0671d163ad91ffbe7c43612bb1ad18a4b6906ef819e9c",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "상자를 든 손과 반대팔 연결, 업무 소품 잡은 손가락 일부 가림",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "evidence": "코·턱·입술의 부드러운 입체 음영과 피부의 세밀한 하이라이트"
+      }
+    },
+    {
+      "slot": "light",
+      "file": "피죤투_light_anime_25d_gloss_r2_f.webp",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "original_sha256": "6605500345a7247f5d69327382750fa5426c79a95ab11b0f7d6c47c4a782bb50",
+      "webp_sha256": "6605500345a7247f5d69327382750fa5426c79a95ab11b0f7d6c47c4a782bb50",
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "경장 1번 선택, 양팔·양다리 연결, 장갑 손가락 일부 겹침",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "evidence": "코·턱·입술의 부드러운 입체 음영과 피부의 세밀한 하이라이트"
+      }
+    }
+  ],
+  "diversity": "해변·공방·퍼레이드·푸드트럭·관중석·연 축제·피팅룸·회전찻잔·찜질방·꽃시장·방탈출·택배 업무의 장소·활동·옷 실루엣과 프레이밍을 대조했다."
+}
