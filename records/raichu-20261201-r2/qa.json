@@ -17,5 +17,230 @@
    "evidence": "Blended nose, cheek and lip shadows; dimensional skin highlights and shaded armor."
   }
  },
- "status": "selected_light_casual_pending"
+ "status": "all_13_generated_reviewed",
+ "skipped": [],
+ "counts": {
+  "light": 1,
+  "casual": 11,
+  "own": 1
+ },
+ "automatic_anatomy_tool": "unavailable: mediapipe missing",
+ "no_exposure_based_regeneration": true,
+ "reference_choice": 4,
+ "casual1": {
+  "anatomy": {
+   "tool": "unavailable: mediapipe missing",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Near hand has five digits; far hand hidden.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Visual review of original; cropped or hidden limbs recorded rather than inferred visible."
+  },
+  "style_25d": {
+   "judgement": "2.5D",
+   "evidence": "Blended face shading at nose, cheek and lip; strand highlights, dimensional cloth and smooth skin light."
+  },
+  "observed": "Live-house rail and open ink-black shirt with lingerie; one near hand rests on the rail, far arm occluded by torso.",
+  "deviations_retained": "Upper-body turn and neckline differ slightly; retained.",
+  "reference_identity": "Orange zigzag-spiked hair, grey eyes and adult face retained; all cuts reference selected original directly."
+ },
+ "casual2": {
+  "anatomy": {
+   "tool": "unavailable: mediapipe missing",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Two gloved hands hold needle and cloth; individual fingers partly occluded by grip.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Visual review of original; cropped or hidden limbs recorded rather than inferred visible."
+  },
+  "style_25d": {
+   "judgement": "2.5D",
+   "evidence": "Blended face shading at nose, cheek and lip; strand highlights, dimensional cloth and smooth skin light."
+  },
+  "observed": "On the airship deck she stitches her costume trim, thread at her lips; the event overrides the planned cocktail pose.",
+  "deviations_retained": "Costume has a skirt-like hanging panel instead of only bodysuit; retained as outfit-detail deviation.",
+  "reference_identity": "Orange zigzag-spiked hair, grey eyes and adult face retained; all cuts reference selected original directly."
+ },
+ "casual3": {
+  "anatomy": {
+   "tool": "unavailable: mediapipe missing",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Raised palm five digits; resting hand five, partly overlapped by thigh.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Visual review of original; cropped or hidden limbs recorded rather than inferred visible."
+  },
+  "style_25d": {
+   "judgement": "2.5D",
+   "evidence": "Blended face shading at nose, cheek and lip; strand highlights, dimensional cloth and smooth skin light."
+  },
+  "observed": "Morning lantern quay, departing ferry and static-floating paper stubs; seated on stone steps.",
+  "deviations_retained": "She occupies more than one third of frame; hair ornaments remain. Retained as framing and source-accessory deviations.",
+  "reference_identity": "Orange zigzag-spiked hair, grey eyes and adult face retained; all cuts reference selected original directly."
+ },
+ "casual4": {
+  "anatomy": {
+   "tool": "unavailable: mediapipe missing",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Raised gripping hand five with thumb partly hidden by tambourine; other arm exits crop below shoulder.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Visual review of original; cropped or hidden limbs recorded rather than inferred visible."
+  },
+  "style_25d": {
+   "judgement": "2.5D",
+   "evidence": "Blended face shading at nose, cheek and lip; strand highlights, dimensional cloth and smooth skin light."
+  },
+  "observed": "Lilac homewear at the boudoir window with raised tambourine and confetti.",
+  "deviations_retained": "Frontal three-quarter face instead of full profile; retained.",
+  "reference_identity": "Orange zigzag-spiked hair, grey eyes and adult face retained; all cuts reference selected original directly."
+ },
+ "casual5": {
+  "anatomy": {
+   "tool": "unavailable: mediapipe missing",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Two interlaced hands, individual fingers partly occluded in clasp.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Visual review of original; cropped or hidden limbs recorded rather than inferred visible."
+  },
+  "style_25d": {
+   "judgement": "2.5D",
+   "evidence": "Blended face shading at nose, cheek and lip; strand highlights, dimensional cloth and smooth skin light."
+  },
+  "observed": "Snowy tree-lined car kerb, grey silk robe and slip, both arms stretching overhead.",
+  "deviations_retained": "Hands touch top frame edge; retained as slight crop.",
+  "reference_identity": "Orange zigzag-spiked hair, grey eyes and adult face retained; all cuts reference selected original directly."
+ },
+ "casual6": {
+  "anatomy": {
+   "tool": "unavailable: mediapipe missing",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Near fan hand five digits with grip occlusion; far arm outside crop with shoulder present.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Visual review of original; cropped or hidden limbs recorded rather than inferred visible."
+  },
+  "style_25d": {
+   "judgement": "2.5D",
+   "evidence": "Blended face shading at nose, cheek and lip; strand highlights, dimensional cloth and smooth skin light."
+  },
+  "observed": "Baseball stands, red fine-knit outfit and folding fan just beneath eyes.",
+  "deviations_retained": "Daylight instead of evening; retained as time/detail deviation.",
+  "reference_identity": "Orange zigzag-spiked hair, grey eyes and adult face retained; all cuts reference selected original directly."
+ },
+ "casual7": {
+  "anatomy": {
+   "tool": "unavailable: mediapipe missing",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Both her hands show five with paper-grip occlusion; separate fan hands belong to required event.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Visual review of original; cropped or hidden limbs recorded rather than inferred visible."
+  },
+  "style_25d": {
+   "judgement": "2.5D",
+   "evidence": "Blended face shading at nose, cheek and lip; strand highlights, dimensional cloth and smooth skin light."
+  },
+  "observed": "Maid event costume in dusk office; accepts a fan drawing in both hands, fan hands enter from foreground as required event.",
+  "deviations_retained": "No extra limb on main figure; event hands are explicitly prescribed.",
+  "reference_identity": "Orange zigzag-spiked hair, grey eyes and adult face retained; all cuts reference selected original directly."
+ },
+ "casual8": {
+  "anatomy": {
+   "tool": "unavailable: mediapipe missing",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Both hands extended; five on near hand, some far fingers overlap; two bare feet on board.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Visual review of original; cropped or hidden limbs recorded rather than inferred visible."
+  },
+  "style_25d": {
+   "judgement": "2.5D",
+   "evidence": "Blended face shading at nose, cheek and lip; strand highlights, dimensional cloth and smooth skin light."
+  },
+  "observed": "Seafoam shaped surf wrap, both arms out for balance on a wave-pool board.",
+  "deviations_retained": "Headband remains and frame closer than environmental brief; retained.",
+  "reference_identity": "Orange zigzag-spiked hair, grey eyes and adult face retained; all cuts reference selected original directly."
+ },
+ "casual9": {
+  "anatomy": {
+   "tool": "unavailable: mediapipe missing",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Both open hands show five digits; both feet and legs connected.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Visual review of original; cropped or hidden limbs recorded rather than inferred visible."
+  },
+  "style_25d": {
+   "judgement": "2.5D",
+   "evidence": "Blended face shading at nose, cheek and lip; strand highlights, dimensional cloth and smooth skin light."
+  },
+  "observed": "Festival puppet screen and brass lamp respond to her electric palm; plum performer costume and audience visible.",
+  "deviations_retained": "She occupies more than one third; projected shadow becomes decorative face likeness. Event is visible; retained.",
+  "reference_identity": "Orange zigzag-spiked hair, grey eyes and adult face retained; all cuts reference selected original directly."
+ },
+ "casual10": {
+  "anatomy": {
+   "tool": "unavailable: mediapipe missing",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Shoulders connect to both upper arms, hands outside chest-up crop.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Visual review of original; cropped or hidden limbs recorded rather than inferred visible."
+  },
+  "style_25d": {
+   "judgement": "2.5D",
+   "evidence": "Blended face shading at nose, cheek and lip; strand highlights, dimensional cloth and smooth skin light."
+  },
+  "observed": "Escape-room study, purple Evelynn-inspired costume with pointed gold trim and purple signature gems.",
+  "deviations_retained": "Winter coat and scarf are not visible; retained as costume detail mismatch, not a generation failure.",
+  "reference_identity": "Orange zigzag-spiked hair, grey eyes and adult face retained; all cuts reference selected original directly."
+ },
+ "casual11": {
+  "anatomy": {
+   "tool": "unavailable: mediapipe missing",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Switch hand has pointing index with other digits partly folded; opposite open hand five digits, legs and feet connected.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Visual review of original; cropped or hidden limbs recorded rather than inferred visible."
+  },
+  "style_25d": {
+   "judgement": "2.5D",
+   "evidence": "Blended face shading at nose, cheek and lip; strand highlights, dimensional cloth and smooth skin light."
+  },
+  "observed": "Practice field, finger touches switch, all lamps turn on and background people shield their eyes.",
+  "deviations_retained": "High oblique camera rather than exact overhead, retained.",
+  "reference_identity": "Orange zigzag-spiked hair, grey eyes and adult face retained; all cuts reference selected original directly."
+ },
+ "casual90": {
+  "anatomy": {
+   "tool": "unavailable: mediapipe missing",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Key hand five with fingers partly occluded around ring; free hand five digits.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Visual review of original; cropped or hidden limbs recorded rather than inferred visible."
+  },
+  "style_25d": {
+   "judgement": "2.5D",
+   "evidence": "Blended face shading at nose, cheek and lip; strand highlights, dimensional cloth and smooth skin light."
+  },
+  "observed": "Bumper-car team leader walking beside track, holding control key low, cropped jacket and shorts.",
+  "deviations_retained": "First attempt returned no image; exact same bold prompt succeeded second attempt.",
+  "reference_identity": "Orange zigzag-spiked hair, grey eyes and adult face retained; all cuts reference selected original directly."
+ }
 }
