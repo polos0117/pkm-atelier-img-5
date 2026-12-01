@@ -224,5 +224,12 @@
       },
       "notes": "Thumbs up one hand, opposite hand rests on hip; both forearms join upper arms, fingers partly overlapping; lower legs outside crop."
     }
+  ],
+  "corrections": [
+    {
+      "slot": "casual3",
+      "reason": "Corrected mistakenly authored midday scene to fixed early-morning festival. No exposure-based regeneration.",
+      "previous_original_sha256": "77ffd28accad896847c21e0b5394b4d98212a1bc7f763d07dc94ef00988eb7d9"
+    }
   ]
 }
