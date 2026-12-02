@@ -1,0 +1,238 @@
+[
+ {
+  "slot": "light",
+  "number": 2,
+  "style_25d": {
+   "verdict": "2.5D",
+   "evidence": "Blended cheek, nose, chin shading and restrained coloured face outlines; layered reflective armor."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe missing",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Raised palm shows five fingers including thumb; lowered loose fist has folded and partly occluded digits, no extra detached hand seen.",
+   "overlay_checked": false,
+   "note": "Both arms and legs joined normally; elbows, knees and ankles visually checked."
+  },
+  "notes": [
+   "Armour openings at shoulders or thighs also appear in some candidates; preserved as generated, no censorship-based regeneration."
+  ]
+ },
+ {
+  "slot": "casual1",
+  "style_25d": {
+   "verdict": "2.5D",
+   "evidence": "Soft blended cheek, nose and chin shading; colored face contours and dimensional clothing."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Subject larger than the free brief third-frame suggestion; dead end and map remain readable.",
+   "overlay_checked": false,
+   "note": "Visually inspected limbs, wrists and visible fingers; occluded parts recorded."
+  },
+  "notes": "Subject larger than the free brief third-frame suggestion; dead end and map remain readable.",
+  "regenerated": false
+ },
+ {
+  "slot": "casual2",
+  "style_25d": {
+   "verdict": "2.5D",
+   "evidence": "Soft blended cheek, nose and chin shading; colored face contours and dimensional clothing."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Far arm partly occluded behind the body; natural shoulder line, no detached limb.",
+   "overlay_checked": false,
+   "note": "Visually inspected limbs, wrists and visible fingers; occluded parts recorded."
+  },
+  "notes": "Far arm partly occluded behind the body; natural shoulder line, no detached limb.",
+  "regenerated": false
+ },
+ {
+  "slot": "casual3",
+  "style_25d": {
+   "verdict": "2.5D",
+   "evidence": "Soft blended cheek, nose and chin shading; colored face contours and dimensional clothing."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": "out of frame",
+   "hands": "Grip partly hides fingers; square source reduced without cropping.",
+   "overlay_checked": false,
+   "note": "Visually inspected limbs, wrists and visible fingers; occluded parts recorded."
+  },
+  "notes": "Grip partly hides fingers; square source reduced without cropping.",
+  "regenerated": false
+ },
+ {
+  "slot": "casual4",
+  "style_25d": {
+   "verdict": "2.5D",
+   "evidence": "Soft blended cheek, nose and chin shading; colored face contours and dimensional clothing."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Swim romper rendered closer to a one-piece; side waist openings and stepping event visible.",
+   "overlay_checked": false,
+   "note": "Visually inspected limbs, wrists and visible fingers; occluded parts recorded."
+  },
+  "notes": "Swim romper rendered closer to a one-piece; side waist openings and stepping event visible.",
+  "regenerated": false
+ },
+ {
+  "slot": "casual5",
+  "style_25d": {
+   "verdict": "2.5D",
+   "evidence": "Soft blended cheek, nose and chin shading; colored face contours and dimensional clothing."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Hands rest on knees, both legs and feet attached; wide sand-castle event visible.",
+   "overlay_checked": false,
+   "note": "Visually inspected limbs, wrists and visible fingers; occluded parts recorded."
+  },
+  "notes": "Hands rest on knees, both legs and feet attached; wide sand-castle event visible.",
+  "regenerated": false
+ },
+ {
+  "slot": "casual6",
+  "style_25d": {
+   "verdict": "2.5D",
+   "evidence": "Soft blended cheek, nose and chin shading; colored face contours and dimensional clothing."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": "out of frame",
+   "hands": "Profile is the planned view; cone grip partly hides fingers.",
+   "overlay_checked": false,
+   "note": "Visually inspected limbs, wrists and visible fingers; occluded parts recorded."
+  },
+  "notes": "Profile is the planned view; cone grip partly hides fingers.",
+  "regenerated": false
+ },
+ {
+  "slot": "casual7",
+  "style_25d": {
+   "verdict": "2.5D",
+   "evidence": "Soft blended cheek, nose and chin shading; colored face contours and dimensional clothing."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Side view is planned; two distinct arms lead to tack grips.",
+   "overlay_checked": false,
+   "note": "Visually inspected limbs, wrists and visible fingers; occluded parts recorded."
+  },
+  "notes": "Side view is planned; two distinct arms lead to tack grips.",
+  "regenerated": false
+ },
+ {
+  "slot": "casual8",
+  "style_25d": {
+   "verdict": "2.5D",
+   "evidence": "Soft blended cheek, nose and chin shading; colored face contours and dimensional clothing."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": "out of frame",
+   "hands": "High shelf grip partly hides the thumbs. Source fabric transparency retained as generated.",
+   "overlay_checked": false,
+   "note": "Visually inspected limbs, wrists and visible fingers; occluded parts recorded."
+  },
+  "notes": "High shelf grip partly hides the thumbs. Source fabric transparency retained as generated.",
+  "regenerated": false
+ },
+ {
+  "slot": "casual9",
+  "style_25d": {
+   "verdict": "2.5D",
+   "evidence": "Soft blended cheek, nose and chin shading; colored face contours and dimensional clothing."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": "out of frame",
+   "hands": "Face close crop: shoulders and upper arms continue naturally past image edges; hands and legs out of frame.",
+   "overlay_checked": false,
+   "note": "Visually inspected limbs, wrists and visible fingers; occluded parts recorded."
+  },
+  "notes": "Face close crop: shoulders and upper arms continue naturally past image edges; hands and legs out of frame.",
+  "regenerated": false
+ },
+ {
+  "slot": "casual10",
+  "style_25d": {
+   "verdict": "2.5D",
+   "evidence": "Soft blended cheek, nose and chin shading; colored face contours and dimensional clothing."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": "out of frame",
+   "hands": "One hand holds a photo, other hangs naturally, no extra limb.",
+   "overlay_checked": false,
+   "note": "Visually inspected limbs, wrists and visible fingers; occluded parts recorded."
+  },
+  "notes": "One hand holds a photo, other hangs naturally, no extra limb.",
+  "regenerated": false
+ },
+ {
+  "slot": "casual11",
+  "style_25d": {
+   "verdict": "2.5D",
+   "evidence": "Soft blended cheek, nose and chin shading; colored face contours and dimensional clothing."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Kneeling skate pose; two legs, floor hand and cone hand each attached naturally.",
+   "overlay_checked": false,
+   "note": "Visually inspected limbs, wrists and visible fingers; occluded parts recorded."
+  },
+  "notes": "Kneeling skate pose; two legs, floor hand and cone hand each attached naturally.",
+  "regenerated": false
+ },
+ {
+  "slot": "casual90",
+  "style_25d": {
+   "verdict": "2.5D",
+   "evidence": "Soft blended cheek, nose and chin shading; colored face contours and dimensional clothing."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": "out of frame",
+   "hands": "Interlaced hands have overlapping and partly hidden fingers; two wrists visible.",
+   "overlay_checked": false,
+   "note": "Visually inspected limbs, wrists and visible fingers; occluded parts recorded."
+  },
+  "notes": "Interlaced hands have overlapping and partly hidden fingers; two wrists visible.",
+  "regenerated": false
+ }
+]
