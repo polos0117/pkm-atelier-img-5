@@ -1,0 +1,370 @@
+{
+  "card": "파라섹트",
+  "style": "anime_25d_gloss_r2",
+  "selected_candidate": 6,
+  "reference_design": "gpt2",
+  "tool": "built-in image_gen",
+  "no_exposure_regeneration": true,
+  "skipped": [],
+  "recent_visual_comparison": {
+    "characters": [
+      "라플레시아",
+      "냄새꼬",
+      "뚜벅쵸"
+    ],
+    "files": [
+      "라플레시아_anime_25d_gloss_r2_f_casual1.webp",
+      "냄새꼬_anime_25d_gloss_r2_f_casual1.webp",
+      "뚜벅쵸_anime_25d_gloss_r2_f_casual1.webp"
+    ],
+    "observations": "Recent examples: greenhouse lantern handling, arcade booth turn, indoor dressing towel crouch. Current completed cuts instead use pirate ride petal, guitar beside park fountain, rooftop sparkler closeup, orbital drink, carousel ice pop, wide tram strand tuck, stadium counter and mushroom farm rest."
+  },
+  "cuts": {
+    "casual9": {
+      "identity": {
+        "verdict": "match",
+        "evidence": "Same white braided chignon, teal eyes, facial proportions and soft skin rendering as selected candidate 6."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended nose, cheek and lip shading, fine colored contours and dimensional fabric highlights."
+      },
+      "scene": {
+        "verdict": "pass_with_notes",
+        "evidence": "Football stands and daylight, emerald fan-fold playsuit, both cream shoes visible and hand at counter.",
+        "note": "Body faces more toward camera than planned rear three-quarter; minor orientation discrepancy recorded."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3); visual inspection",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Lowered near hand shows five fingers; other hand rests on counter with some fingers overlapping. Two attached arms, two normal legs.",
+        "overlay_checked": false,
+        "issue": "ok"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline and exposed skin read while chest and pelvis remain securely covered."
+      }
+    },
+    "casual2": {
+      "identity": {
+        "verdict": "match",
+        "evidence": "Same white braided chignon, teal eyes, facial proportions and soft skin rendering as selected candidate 6."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended nose, cheek and lip shading, fine colored contours and dimensional fabric highlights."
+      },
+      "scene": {
+        "verdict": "pass",
+        "evidence": "Pirate-ship bench and lap bar, moss-green tied coveralls and cream tank; a fingertip touches the petal on her cheek.",
+        "note": "No detached or reversed hands observed."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3); visual inspection",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Cheek-touch hand has index extended and other digits curled; left grip on lap bar has fingers partly overlapping. Two continuous forearms.",
+        "overlay_checked": false,
+        "issue": "ok"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline and exposed skin read while chest and pelvis remain securely covered."
+      }
+    },
+    "casual90": {
+      "identity": {
+        "verdict": "match",
+        "evidence": "Same white braided chignon, teal eyes, facial proportions and soft skin rendering as selected candidate 6."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended nose, cheek and lip shading, fine colored contours and dimensional fabric highlights."
+      },
+      "scene": {
+        "verdict": "pass_with_notes",
+        "evidence": "Mushroom grower resting upright on wooden seat between log shelves; tank, rubber apron, shorts and boots.",
+        "note": "Own cut bold first try; original furniture reads as a chair rather than plain stool, recorded only."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3); visual inspection",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Right hand rests on thigh with five digits; left hand on seat with bent fingers and thumb partly behind seat. Both feet in boots.",
+        "overlay_checked": false,
+        "issue": "ok"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline and exposed skin read while chest and pelvis remain securely covered."
+      }
+    },
+    "casual4": {
+      "identity": {
+        "verdict": "match",
+        "evidence": "Same white braided chignon, teal eyes, facial proportions and soft skin rendering as selected candidate 6."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended nose, cheek and lip shading, fine colored contours and dimensional fabric highlights."
+      },
+      "scene": {
+        "verdict": "pass_with_notes",
+        "evidence": "Plum cotton yukata, rooftop lanterns, sparklers and close face crop.",
+        "note": "Mushroom hair ornament carried over; minor source accent, recorded only."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3); visual inspection",
+        "arms": 2,
+        "legs": 2,
+        "hands": "One visible hand grips sparkler, fingers partly curled; both shoulder/upper-arm connections read correctly, other hand outside crop.",
+        "overlay_checked": false,
+        "issue": "ok"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline and exposed skin read while chest and pelvis remain securely covered."
+      }
+    },
+    "casual7": {
+      "identity": {
+        "verdict": "match",
+        "evidence": "Same white braided chignon, teal eyes, facial proportions and soft skin rendering as selected candidate 6."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended nose, cheek and lip shading, fine colored contours and dimensional fabric highlights."
+      },
+      "scene": {
+        "verdict": "pass",
+        "evidence": "Purple backless halter mini dress and yellow sash, carousel, peeling an ice-pop wrapper; Cat’s Eye Rui Kisugi cosplay.",
+        "note": "No clear extra digits observed."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3); visual inspection",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Right hand peels wrapper, left hand holds stick, digits naturally curled around objects; both arms continuous.",
+        "overlay_checked": false,
+        "issue": "ok"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline and exposed skin read while chest and pelvis remain securely covered."
+      }
+    },
+    "casual1": {
+      "identity": {
+        "verdict": "match",
+        "evidence": "Same white braided chignon, teal eyes, facial proportions and soft skin rendering as selected candidate 6."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended nose, cheek and lip shading, fine colored contours and dimensional fabric highlights."
+      },
+      "scene": {
+        "verdict": "pass_with_notes",
+        "evidence": "Autumn market at midday, widening ring of luminous mushrooms, ink-blue side-laced tunic and cream boots, tray held up.",
+        "note": "Main figure is larger than the suggested one-third environmental scale; scene cause and background reactions still read, recorded only."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3); visual inspection",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Right tray-support fingers partly hidden under basket; left open hand has five fingers and a continuous wrist. Both legs and boots visible.",
+        "overlay_checked": false,
+        "issue": "ok"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline and exposed skin read while chest and pelvis remain securely covered."
+      }
+    },
+    "casual3": {
+      "identity": {
+        "verdict": "match",
+        "evidence": "Same white braided chignon, teal eyes, facial proportions and soft skin rendering as selected candidate 6."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended nose, cheek and lip shading, fine colored contours and dimensional fabric highlights."
+      },
+      "scene": {
+        "verdict": "pass",
+        "evidence": "Black plunging one-piece, park fountain, guitar case and kneeling pose; open-eyed laugh.",
+        "note": "Pose, profile and crop vary slightly from plan; record only."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3); visual inspection",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Left hand supports guitar neck with thumb partially obscured; right hand at case has five fingers. Knees are bent normally.",
+        "overlay_checked": false,
+        "issue": "ok"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline and exposed skin read while chest and pelvis remain securely covered."
+      }
+    },
+    "casual11": {
+      "identity": {
+        "verdict": "match",
+        "evidence": "Same white braided chignon, teal eyes, facial proportions and soft skin rendering as selected candidate 6."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended nose, cheek and lip shading, fine colored contours and dimensional fabric highlights."
+      },
+      "scene": {
+        "verdict": "pass_with_notes",
+        "evidence": "Daylit home entry, red and yellow mushroom cap costume, bodysuit, long gloves, tights and heels; lying on rug with knees bent.",
+        "note": "Standing pose differs from planned full-body stance, and gloves retain plate-like source details; minor pose/costume deviations recorded without regeneration."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3); visual inspection",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two hands cradle cheeks with fingers partly occluded by face; continuous forearms from both shoulders, two bent legs with separate heel shoes.",
+        "overlay_checked": false,
+        "issue": "ok"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline and exposed skin read while chest and pelvis remain securely covered."
+      }
+    },
+    "casual5": {
+      "identity": {
+        "verdict": "match",
+        "evidence": "Same white braided chignon, teal eyes, facial proportions and soft skin rendering as selected candidate 6."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended nose, cheek and lip shading, fine colored contours and dimensional fabric highlights."
+      },
+      "scene": {
+        "verdict": "pass_with_notes",
+        "evidence": "Orbital observation windows and Earth horizon; copper editorial garment and drink pouch.",
+        "note": "Mushroom hair accessory is more prominent than subtle source influence; recorded without regeneration."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3); visual inspection",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Right pouch hand has curled fingers, thumb partly behind pouch; left relaxed hand shows five digits on an attached wrist.",
+        "overlay_checked": false,
+        "issue": "ok"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline and exposed skin read while chest and pelvis remain securely covered."
+      }
+    },
+    "casual8": {
+      "identity": {
+        "verdict": "match",
+        "evidence": "Same white braided chignon, teal eyes, facial proportions and soft skin rendering as selected candidate 6."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended nose, cheek and lip shading, fine colored contours and dimensional fabric highlights."
+      },
+      "scene": {
+        "verdict": "pass",
+        "evidence": "Wide wooden tram interior, blue-grey uniform-inspired party costume, one hand tucking a strand, handbag in other.",
+        "note": "No detached hands; main figure and tram depth are distinct."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3); visual inspection",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Right raised hand near ear has partly occluded curled digits; left fingers wrap handbag handle; two normal legs and heels.",
+        "overlay_checked": false,
+        "issue": "ok"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline and exposed skin read while chest and pelvis remain securely covered."
+      }
+    },
+    "casual10": {
+      "identity": {
+        "verdict": "match",
+        "evidence": "Same white braided chignon, teal eyes, facial proportions and soft skin rendering as selected candidate 6."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended nose, cheek and lip shading, fine colored contours and dimensional fabric highlights."
+      },
+      "scene": {
+        "verdict": "pass_with_notes",
+        "evidence": "Mountain lodge at blue hour with fireplace and counter; sleepy woman in blush lined harness bodysuit in a silk hammock.",
+        "note": "One call returned no image; same prompt succeeded on second call. Slight wink/asymmetric eye opening recorded."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3); visual inspection",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Right fist at eye partly hides fingers; left hand grips hammock with curled fingers. Both bare feet each show five toes; two normally attached legs.",
+        "overlay_checked": false,
+        "issue": "ok"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline and exposed skin read while chest and pelvis remain securely covered."
+      }
+    },
+    "casual6": {
+      "identity": {
+        "verdict": "match",
+        "evidence": "Same white braided chignon, teal eyes, facial proportions and soft skin rendering as selected candidate 6."
+      },
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended nose, cheek and lip shading, fine colored contours and dimensional fabric highlights."
+      },
+      "scene": {
+        "verdict": "pass",
+        "evidence": "Neon ferry landing, pigeon returns mushroom seal on left forearm; deep violet hostess outfit and rolled timetable.",
+        "note": "Closer crop differs from the initially planned everyday framing; follows authorised free-scene note."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3); visual inspection",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Left hand relaxed beyond bird perch with naturally bent digits; right fingers wrap rolled paper and partly occlude thumb. Two arms continuous.",
+        "overlay_checked": false,
+        "issue": "ok"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline and exposed skin read while chest and pelvis remain securely covered."
+      }
+    },
+    "light": {
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Blended nose, cheek and lip shading; fine colored facial contours and dimensional armor reflections."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Raised palm has five digits; lowered fingers partly curled or overlapping. No detached hands or extra digit observed.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Human joint direction; both feet and head within frame."
+      }
+    }
+  },
+  "attempts": {
+    "casual10": {
+      "calls": 2,
+      "first_result": "no image returned; rejection reason unavailable",
+      "second_result": "success, identical prompt"
+    }
+  }
+}

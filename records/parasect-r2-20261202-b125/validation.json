@@ -1,0 +1,6 @@
+{
+  "reference_body_test": "passed",
+  "guard": "passed",
+  "patch": "passed",
+  "existing_prompt_pack_test": "fails at tests/prompt-pack.cjs:360, clothes shade assertion; identical failure reproduced with unmodified HEAD tool"
+}

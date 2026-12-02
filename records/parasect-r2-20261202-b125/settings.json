@@ -1,0 +1,242 @@
+{
+ "version": 5,
+ "card": "파라섹트",
+ "no": 47,
+ "style": "anime_25d_gloss_r2",
+ "plan": "/workspace/scratch/b12599e5724b/parasect-plan.json",
+ "note": "고칠 수 있는 칸만 있다. 자리마다 고정인 것(출력·인물 기준·장갑 폼·폭주 기준·첨부)은 tools/prompt-pack.cjs 가 정한다. 다 쓰면 build.",
+ "slots": {
+  "light": {
+   "motifs": "",
+   "formOverride": "",
+   "headFeature": "",
+   "faceDesignOn": true,
+   "params": {
+    "body type": "an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy"
+   },
+   "scene": {
+    "expr": "",
+    "pose": "",
+    "orient": "",
+    "frame": "",
+    "lens": "",
+    "aspect": "2:3",
+    "camera": "",
+    "scene": "",
+    "outfit": "",
+    "custom": "",
+    "action": {
+     "category": "",
+     "example": "",
+     "timing": "",
+     "equipment": "",
+     "power": "",
+     "effects": "",
+     "speed": "",
+     "environment": ""
+    }
+   },
+   "exposure": "",
+   "exposure_why": "",
+   "mecha": {
+    "set": {
+     "silhouette": "skirt_plate"
+    },
+    "fx": [
+     {
+      "key": "hand",
+      "type": "grass"
+     },
+     {
+      "key": "aura",
+      "type": "bug"
+     },
+     {
+      "key": "orbit",
+      "type": "grass"
+     }
+    ]
+   },
+   "mecha_auto": {
+    "set": {
+     "silhouette": "skirt_plate"
+    },
+    "fx": [
+     {
+      "key": "hand",
+      "type": "grass"
+     },
+     {
+      "key": "aura",
+      "type": "bug"
+     },
+     {
+      "key": "orbit",
+      "type": "grass"
+     }
+    ]
+   },
+   "mecha_recent": [],
+   "mecha_why": "",
+   "mecha_alt": {
+    "set": {
+     "silhouette": "frame_exposed"
+    },
+    "fx": [
+     {
+      "key": "hand",
+      "type": "grass"
+     },
+     {
+      "key": "aura",
+      "type": "bug"
+     },
+     {
+      "key": "orbit",
+      "type": "grass"
+     }
+    ]
+   },
+   "mecha_alt_auto": {
+    "set": {
+     "silhouette": "frame_exposed"
+    },
+    "fx": [
+     {
+      "key": "hand",
+      "type": "grass"
+     },
+     {
+      "key": "aura",
+      "type": "bug"
+     },
+     {
+      "key": "orbit",
+      "type": "grass"
+     }
+    ]
+   },
+   "mecha_alt_why": ""
+  },
+  "casual1": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "Seasonal event design: at a midday autumn harvest fair she has accidentally awakened a ring of bioluminescent mushroom lanterns in the market paving; the glowing ring is expanding around her and stalls cast pools of green light despite noon. In an environmental wide view she is one third of the frame, standing at the centre with her own right hand lifting a shallow woven collection tray and her own left arm extended palm down toward the growing ring. Distant stallholders turn toward the sudden light. Her face turns gently toward the camera. Outfit: a fitted ink-blue felt mini tunic with a deep sculpted triangular neckline, bare shoulders, a braided cord lattice cut into both waist sides, and two diagonal suede tabs at its hem, with cream calf boots. Opaque structured chest and lower coverage, no armor or mushroom clothing. Keep the fixed midday and expression lines.",
+   "why": {
+    "custom": "Free-design slot authorised by its generated brief: concrete new scene/outfit after reviewing catalog and all planned cuts."
+   },
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual2": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual3": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual4": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual5": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual6": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "Unexpected arrival design: on a neon-lit night ferry landing a courier pigeon lands on her extended left forearm carrying her misplaced small mushroom-shaped harvest seal. She had lost it during a journey and recognises its return. In a close waist-up view both the bird, seal and her face are clear; her right hand holds a rolled ferry timetable low near her waist, each arm attached visibly to its shoulder. Outfit category adult event role-play: a deep-violet velvet ferry-hostess costume with a curved brass toggle yoke over a deeply plunging opaque fitted bodice, a short folded side-panel skirt, bare shoulders and open sides at the waist. As the pigeon lands she reaches diagonally across the dock rail, the designed open side of the bodice rotating into view; the garment is securely fitted, intact and fully opaque. No existing uniforms or lettering. One tiny mushroom earring only. Keep the fixed neon night and expression lines.",
+   "why": {
+    "custom": "Free-design slot authorised by its generated brief: concrete new scene/outfit after reviewing catalog and all planned cuts."
+   },
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual7": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual8": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual9": {
+   "scene": "",
+   "outfit": "A 1940s-inspired fitted emerald faille fan-fold playsuit with an interlocking saddle-shaped neckline, a diamond-shaped open waist framed by rolled piping, curved sculptural hip tabs over opaque tailored short bottoms, and cream lace-up stadium shoes; bare shoulders, deep neckline, exposed waist and thighs, fully secure chest and pelvis coverage.",
+   "camera": "",
+   "custom": "",
+   "why": {
+    "outfit": "Free-design slot authorised by its generated brief: concrete new scene/outfit after reviewing catalog and all planned cuts."
+   },
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual10": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual11": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  }
+ },
+ "reference_body": {
+  "value": "softly plush and curvy — a full bust, a soft, gently rounded tummy, wide soft hips and full thighs",
+  "why": "User selected candidate 6 (GPT 2); carry the selected body type rather than the design-table default."
+ }
+}
