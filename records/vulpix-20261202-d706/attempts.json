@@ -1,0 +1,23 @@
+{
+ "light": {
+  "selected_number": 6,
+  "generated_candidates": 6
+ },
+ "daily": {
+  "slots_requested": 12,
+  "slots_successful": 12,
+  "successful_images_regenerated_for_exposure": false
+ },
+ "casual90": [
+  {
+   "try": 1,
+   "outcome": "blocked_no_image",
+   "request_id": "40fe5232-fb42-47d6-9fc6-86f470e44d32"
+  },
+  {
+   "try": 2,
+   "outcome": "success",
+   "same_prompt": true
+  }
+ ]
+}
