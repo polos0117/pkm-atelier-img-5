@@ -1,0 +1,57 @@
+{
+  "card": "라플레시아",
+  "style": "anime_25d_gloss_r2",
+  "worktree": "/workspace/worktrees/vileplume-20261202",
+  "candidates": [
+    {
+      "number": 1,
+      "path": "/workspace/scratch/fcb05567671e/generated_images/exec-a1a7cc32-f4a4-4817-8d08-fd1983d85d07.png",
+      "prompt": "light-prompt.txt",
+      "sha256": "2d403865598615bc79ff9ca03cc3fcf7187f0dbb4cb9e686343802863ef55311",
+      "submitted_sha256": "35d64c084c4430dbe003d861f68d9f579b2b59595910d6ee2ff699e19e963014",
+      "status": "awaiting_user_selection"
+    },
+    {
+      "number": 2,
+      "path": "/workspace/scratch/fcb05567671e/generated_images/exec-7be57627-17fa-4c58-9d02-e15fbf526688.png",
+      "prompt": "light-prompt.txt",
+      "sha256": "d75e3574e3dfa0b406f42aed9c51b323067020a8253db9cc8be28b149c0d4a39",
+      "submitted_sha256": "35d64c084c4430dbe003d861f68d9f579b2b59595910d6ee2ff699e19e963014",
+      "status": "awaiting_user_selection"
+    },
+    {
+      "number": 3,
+      "path": "/workspace/scratch/fcb05567671e/generated_images/exec-4239d5d0-996b-43ba-b075-ffe14c87606d.png",
+      "prompt": "light-prompt2.txt",
+      "sha256": "bbce052168cc4f28bc0a4780ba91dbeb610f03e1cea1417b268156cbdd1b5580",
+      "submitted_sha256": "65bfd5ed8aa43c06a158f55feee4914e9b9adbca742e0b21834a903579f314ab",
+      "status": "awaiting_user_selection"
+    },
+    {
+      "number": 4,
+      "path": "/workspace/scratch/fcb05567671e/generated_images/exec-ff9750f1-c698-4eff-ab7d-ae72db8f90e3.png",
+      "prompt": "light-prompt2.txt",
+      "sha256": "dd4d23d3a8b9dfcff81e33f0bd68f28aae1c7327f0db4a2600b10bf423801e64",
+      "submitted_sha256": "65bfd5ed8aa43c06a158f55feee4914e9b9adbca742e0b21834a903579f314ab",
+      "status": "awaiting_user_selection"
+    },
+    {
+      "number": 5,
+      "path": "/workspace/scratch/fcb05567671e/generated_images/exec-eb36acd4-56ae-4ca4-9671-1fd513df945a.png",
+      "prompt": "gpt1-prompt.txt",
+      "sha256": "a650c1f3be5d1d316d50a31ab9f42eca039c92fea06fde48d1a54ce6babe6eca",
+      "submitted_sha256": "08ab31a8888f52737890183dbec396bb27189804dde0dff262e15585f96263da",
+      "status": "awaiting_user_selection"
+    },
+    {
+      "number": 6,
+      "path": "/workspace/scratch/fcb05567671e/generated_images/exec-c3a1d129-819a-4720-aacd-2f896d160caf.png",
+      "prompt": "gpt2-prompt.txt",
+      "sha256": "b318dd83bbc056d342c72009370301d5eda79c68989b639f61aeef82134e4215",
+      "submitted_sha256": "6e2042a2b4381b132babe506212e6b88795c13759661eef1e95cb700ef7a3462",
+      "status": "awaiting_user_selection"
+    }
+  ],
+  "uploaded": false,
+  "anatomy_tool": "unavailable: mediapipe missing"
+}
