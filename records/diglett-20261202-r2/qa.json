@@ -1,0 +1,377 @@
+{
+ "card": "디그다",
+ "selected_mecha": 1,
+ "requested_count": 13,
+ "generated_count": 13,
+ "regeneration_count": 0,
+ "blocked": [],
+ "skipped": [],
+ "anatomy_tool": "unavailable: mediapipe not installed",
+ "cuts": [
+  {
+   "slot": "light",
+   "file": "디그다_light_anime_25d_gloss_r2_f.webp",
+   "anatomy": {
+    "issue": "ok",
+    "tool": "unavailable: mediapipe not installed",
+    "overlay_checked": false,
+    "note": "Two arms and legs in full view; five gloved fingers on open palm, bent fingers partly hidden in the loose fist.",
+    "manual_full_image_and_hand_crops_checked": true
+   },
+   "identity": {
+    "verdict": "pass",
+    "evidence": "Reference adult face, brown eyes, long layered brown waves and same light skin retained."
+   },
+   "style_25d": {
+    "verdict": "pass",
+    "evidence": "Blended cheek, nose and lip shading with soft contour and layered material reflections; face not flat cel shading."
+   },
+   "exposure": {
+    "verdict": "match_or_stronger",
+    "evidence": "Upper-thigh openings also visible beyond the planned shoulder and neckline openings."
+   },
+   "scene": "Standing card pose with brown long waves, pink-brown hard armor and earthen light.",
+   "notes": "Upper-thigh openings also visible beyond the planned shoulder and neckline openings.",
+   "submitted_sha256": "b6d8f194acb3bde6f7f54032cb541d07c26a5f08df486daf5c77c1d96085fc30",
+   "submitted_same": true
+  },
+  {
+   "slot": "casual1",
+   "file": "디그다_anime_25d_gloss_r2_f_casual1.webp",
+   "anatomy": {
+    "issue": "ok",
+    "tool": "unavailable: mediapipe not installed",
+    "overlay_checked": false,
+    "note": "Two connected upper arms visible; right hand presses earpiece with two fingers while remaining digits curl; other hand and legs outside crop.",
+    "manual_full_image_and_hand_crops_checked": true
+   },
+   "identity": {
+    "verdict": "pass",
+    "evidence": "Reference adult face, brown eyes, long layered brown waves and same light skin retained."
+   },
+   "style_25d": {
+    "verdict": "pass",
+    "evidence": "Blended cheek, nose and lip shading with soft contour and layered material reflections; face not flat cel shading."
+   },
+   "exposure": {
+    "verdict": "match_or_stronger",
+    "evidence": "Neckline and shoulders visible as requested; outfit follows strapless Cut rather than tank straps."
+   },
+   "scene": "Close view of coral strapless top, fingerless glove and in-ear monitor; diving observation window behind her.",
+   "notes": "Neckline and shoulders visible as requested; outfit follows strapless Cut rather than tank straps.",
+   "submitted_sha256": "1025c649ad650065f7e6186d656abfbac44aa4703da876825e047ab0dbd423b4",
+   "submitted_same": true
+  },
+  {
+   "slot": "casual2",
+   "file": "디그다_anime_25d_gloss_r2_f_casual2.webp",
+   "anatomy": {
+    "issue": "ok",
+    "tool": "unavailable: mediapipe not installed",
+    "overlay_checked": false,
+    "note": "Two arms connected; curled chin-support hand and headphone grip have naturally overlapping fingers; legs outside crop.",
+    "manual_full_image_and_hand_crops_checked": true
+   },
+   "identity": {
+    "verdict": "pass",
+    "evidence": "Reference adult face, brown eyes, long layered brown waves and same light skin retained."
+   },
+   "style_25d": {
+    "verdict": "pass",
+    "evidence": "Blended cheek, nose and lip shading with soft contour and layered material reflections; face not flat cel shading."
+   },
+   "exposure": {
+    "verdict": "match_or_stronger",
+    "evidence": "Sleeveless suit variant; chest securely covered."
+   },
+   "scene": "Fuchsia suit, goggles, headphones, cheek smudge and warm studio window.",
+   "notes": "Sleeveless suit variant; chest securely covered.",
+   "submitted_sha256": "b50f1d4c93b31e8fdc623f324172c0f47883ca959dd6682306af116f3fd832bf",
+   "submitted_same": true
+  },
+  {
+   "slot": "casual3",
+   "file": "디그다_anime_25d_gloss_r2_f_casual3.webp",
+   "anatomy": {
+    "issue": "ok",
+    "tool": "unavailable: mediapipe not installed",
+    "overlay_checked": false,
+    "note": "Two real arms, two legs; five visible digits on smoothing hand and mirror-side hand. Reflected body belongs to the same person.",
+    "manual_full_image_and_hand_crops_checked": true
+   },
+   "identity": {
+    "verdict": "pass",
+    "evidence": "Reference adult face, brown eyes, long layered brown waves and same light skin retained."
+   },
+   "style_25d": {
+    "verdict": "pass",
+    "evidence": "Blended cheek, nose and lip shading with soft contour and layered material reflections; face not flat cel shading."
+   },
+   "exposure": {
+    "verdict": "match_or_stronger",
+    "evidence": "Costume is more revealing at hips; retained as generated. Camera is oblique rather than directly overhead."
+   },
+   "scene": "Back-checking mirror scene in snowy-night diner, brown-pink Diglett bodysuit and tights.",
+   "notes": "Costume is more revealing at hips; retained as generated. Camera is oblique rather than directly overhead.",
+   "submitted_sha256": "6566551fe898aef514346e65c44adbd590c4acfa09007b791734a9ca9b7f3c0d",
+   "submitted_same": true
+  },
+  {
+   "slot": "casual4",
+   "file": "디그다_anime_25d_gloss_r2_f_casual4.webp",
+   "anatomy": {
+    "issue": "ok",
+    "tool": "unavailable: mediapipe not installed",
+    "overlay_checked": false,
+    "note": "Two connected arms; rope hand has natural bent digits, free hand five fingers; knees below crop.",
+    "manual_full_image_and_hand_crops_checked": true
+   },
+   "identity": {
+    "verdict": "pass",
+    "evidence": "Reference adult face, brown eyes, long layered brown waves and same light skin retained."
+   },
+   "style_25d": {
+    "verdict": "pass",
+    "evidence": "Blended cheek, nose and lip shading with soft contour and layered material reflections; face not flat cel shading."
+   },
+   "exposure": {
+    "verdict": "match_or_stronger",
+    "evidence": "Opaque denim and cropped top; natural look-back retained."
+   },
+   "scene": "Wet denim short overalls, snowy resort, sled rope and drifting bubbles.",
+   "notes": "Opaque denim and cropped top; natural look-back retained.",
+   "submitted_sha256": "d6a97d04b410035d9b8c97118f3d2f6a752b467ce389a073a717aad5abd589aa",
+   "submitted_same": true
+  },
+  {
+   "slot": "casual5",
+   "file": "디그다_anime_25d_gloss_r2_f_casual5.webp",
+   "anatomy": {
+    "issue": "ok",
+    "tool": "unavailable: mediapipe not installed",
+    "overlay_checked": false,
+    "note": "Raised arm traces to shoulder; camera strap grip has four curled fingers with thumb partly hidden; other upper arm continues below crop. Legs outside crop.",
+    "manual_full_image_and_hand_crops_checked": true
+   },
+   "identity": {
+    "verdict": "pass",
+    "evidence": "Reference adult face, brown eyes, long layered brown waves and same light skin retained."
+   },
+   "style_25d": {
+    "verdict": "pass",
+    "evidence": "Blended cheek, nose and lip shading with soft contour and layered material reflections; face not flat cel shading."
+   },
+   "exposure": {
+    "verdict": "match_or_stronger",
+    "evidence": "Signature Hawk emblem visible; metal costume waist trim is part of cosplay."
+   },
+   "scene": "Casca-inspired burgundy halter dress and Hawk emblem, camera strap lifted over head under stage lights.",
+   "notes": "Signature Hawk emblem visible; metal costume waist trim is part of cosplay.",
+   "submitted_sha256": "3a0740459a1c58060032c019aa2379ff03f491bc9bd15912f487632b74c8487e",
+   "submitted_same": true
+  },
+  {
+   "slot": "casual6",
+   "file": "디그다_anime_25d_gloss_r2_f_casual6.webp",
+   "anatomy": {
+    "issue": "ok",
+    "tool": "unavailable: mediapipe not installed",
+    "overlay_checked": false,
+    "note": "Two arms and legs, five visible fingers in raised open palm; grip fingers overlap on mold handle; feet and elbow joins natural.",
+    "manual_full_image_and_hand_crops_checked": true
+   },
+   "identity": {
+    "verdict": "pass",
+    "evidence": "Reference adult face, brown eyes, long layered brown waves and same light skin retained."
+   },
+   "style_25d": {
+    "verdict": "pass",
+    "evidence": "Blended cheek, nose and lip shading with soft contour and layered material reflections; face not flat cel shading."
+   },
+   "exposure": {
+    "verdict": "match_or_stronger",
+    "evidence": "Hands assigned to opposite image sides from the written right/left assignment; apron panel flares but is not visibly held. Story action present."
+   },
+   "scene": "Turquoise confectioner outfit, lifted cake mold, collapsing castle cake and flour cloud at outdoor contest.",
+   "notes": "Hands assigned to opposite image sides from the written right/left assignment; apron panel flares but is not visibly held. Story action present.",
+   "submitted_sha256": "d12430e13ac4d65a83467c319ada023217dee5f38a0a6907f107490d8c967a77",
+   "submitted_same": true
+  },
+  {
+   "slot": "casual7",
+   "file": "디그다_anime_25d_gloss_r2_f_casual7.webp",
+   "anatomy": {
+    "issue": "ok",
+    "tool": "unavailable: mediapipe not installed",
+    "overlay_checked": false,
+    "note": "Both shoulders continue into arms; right hand touches cheek with five digits partly overlapping, far hand and legs outside crop.",
+    "manual_full_image_and_hand_crops_checked": true
+   },
+   "identity": {
+    "verdict": "pass",
+    "evidence": "Reference adult face, brown eyes, long layered brown waves and same light skin retained."
+   },
+   "style_25d": {
+    "verdict": "pass",
+    "evidence": "Blended cheek, nose and lip shading with soft contour and layered material reflections; face not flat cel shading."
+   },
+   "exposure": {
+    "verdict": "match_or_stronger",
+    "evidence": "Closer crop retains shoulder and neckline exposure; more torso shown than the planned face-close framing."
+   },
+   "scene": "Aubergine satin robe and slip, cheek touch, berry orchard and lanterns; same long brown hair.",
+   "notes": "Closer crop retains shoulder and neckline exposure; more torso shown than the planned face-close framing.",
+   "submitted_sha256": "9724d475a6e55a08903970254d4b026aecbfae9143dcc01102783db87fb8e15c",
+   "submitted_same": true
+  },
+  {
+   "slot": "casual8",
+   "file": "디그다_anime_25d_gloss_r2_f_casual8.webp",
+   "anatomy": {
+    "issue": "ok",
+    "tool": "unavailable: mediapipe not installed",
+    "overlay_checked": false,
+    "note": "Two connected arms, five fingers in extended hand, resting palm partly occluded by rail; two legs and shoes visible.",
+    "manual_full_image_and_hand_crops_checked": true
+   },
+   "identity": {
+    "verdict": "pass",
+    "evidence": "Reference adult face, brown eyes, long layered brown waves and same light skin retained."
+   },
+   "style_25d": {
+    "verdict": "pass",
+    "evidence": "Blended cheek, nose and lip shading with soft contour and layered material reflections; face not flat cel shading."
+   },
+   "exposure": {
+    "verdict": "match_or_stronger",
+    "evidence": "Outfit and cape event retained; front three-quarter orientation replaces the planned rear orientation."
+   },
+   "scene": "Cobalt cape-panel romper swirling in roller-coaster front car, clear daylight, silver shoes.",
+   "notes": "Outfit and cape event retained; front three-quarter orientation replaces the planned rear orientation.",
+   "submitted_sha256": "3cbb21b7c2c44f346a7b90d6ebead1ce8ca9040ac75ac3fa78ebb704a89c7cee",
+   "submitted_same": true
+  },
+  {
+   "slot": "casual9",
+   "file": "디그다_anime_25d_gloss_r2_f_casual9.webp",
+   "anatomy": {
+    "issue": "ok",
+    "tool": "unavailable: mediapipe not installed",
+    "overlay_checked": false,
+    "note": "Two connected arms; pointing hand with curled spare digits and cookie palm have five digits each; legs cropped.",
+    "manual_full_image_and_hand_crops_checked": true
+   },
+   "identity": {
+    "verdict": "pass",
+    "evidence": "Reference adult face, brown eyes, long layered brown waves and same light skin retained."
+   },
+   "style_25d": {
+    "verdict": "pass",
+    "evidence": "Blended cheek, nose and lip shading with soft contour and layered material reflections; face not flat cel shading."
+   },
+   "exposure": {
+    "verdict": "match_or_stronger",
+    "evidence": "Violet folded top and champagne skort; fashion remains independent of mecha palette."
+   },
+   "scene": "Deadpan cookie prank, visible miniature sand tunnel, cookie in palm and reacting distant attendant in warm dining lounge.",
+   "notes": "Violet folded top and champagne skort; fashion remains independent of mecha palette.",
+   "submitted_sha256": "2737e17fc21397be7003cdd256532a74cce6b993537a85d3f145769f7fefcfe5",
+   "submitted_same": true
+  },
+  {
+   "slot": "casual10",
+   "file": "디그다_anime_25d_gloss_r2_f_casual10.webp",
+   "anatomy": {
+    "issue": "ok",
+    "tool": "unavailable: mediapipe not installed",
+    "overlay_checked": false,
+    "note": "Two connected arms and resting hands, five fingers with overlap on each; legs cropped by planned waist-up frame.",
+    "manual_full_image_and_hand_crops_checked": true
+   },
+   "identity": {
+    "verdict": "pass",
+    "evidence": "Reference adult face, brown eyes, long layered brown waves and same light skin retained."
+   },
+   "style_25d": {
+    "verdict": "pass",
+    "evidence": "Blended cheek, nose and lip shading with soft contour and layered material reflections; face not flat cel shading."
+   },
+   "exposure": {
+    "verdict": "match_or_stronger",
+    "evidence": "Swimwear rendered as connected monokini rather than separate bikini; retained as outfit detail variation. Front angle rather than rear angle."
+   },
+   "scene": "Slate leopard swimwear and buckle detail on neon-lit riverside cycle path.",
+   "notes": "Swimwear rendered as connected monokini rather than separate bikini; retained as outfit detail variation. Front angle rather than rear angle.",
+   "submitted_sha256": "84fcc6297db7f2cfebc08bd6740a15b4784d533303b651813fc1e192694e1ade",
+   "submitted_same": true
+  },
+  {
+   "slot": "casual11",
+   "file": "디그다_anime_25d_gloss_r2_f_casual11.webp",
+   "anatomy": {
+    "issue": "ok",
+    "tool": "unavailable: mediapipe not installed",
+    "overlay_checked": false,
+    "note": "Main woman has two raised arms, five fingers each, two bent legs and natural bare feet. Friend arms wrap her waist separately; no limb merged into main figure.",
+    "manual_full_image_and_hand_crops_checked": true
+   },
+   "identity": {
+    "verdict": "pass",
+    "evidence": "Reference adult face, brown eyes, long layered brown waves and same light skin retained."
+   },
+   "style_25d": {
+    "verdict": "pass",
+    "evidence": "Blended cheek, nose and lip shading with soft contour and layered material reflections; face not flat cel shading."
+   },
+   "exposure": {
+    "verdict": "match_or_stronger",
+    "evidence": "Friend is required by the event; main figure larger than the one-third environmental composition target."
+   },
+   "scene": "Friend lifts her off floor by wooden bath beside blossom-filled window; black blouse and draped lower garment.",
+   "notes": "Friend is required by the event; main figure larger than the one-third environmental composition target.",
+   "submitted_sha256": "20b29cdf8ca93c424291a2d399c3f0fddb0cbe487f72092159aea0028c0bf047",
+   "submitted_same": true
+  },
+  {
+   "slot": "casual90",
+   "file": "디그다_anime_25d_gloss_r2_f_casual90.webp",
+   "anatomy": {
+    "issue": "ok",
+    "tool": "unavailable: mediapipe not installed",
+    "overlay_checked": false,
+    "note": "Two connected arms; trowel grip five fingers with handle occlusion, planted hand five; one planted boot and one folded-back boot, two knees.",
+    "manual_full_image_and_hand_crops_checked": true
+   },
+   "identity": {
+    "verdict": "pass",
+    "evidence": "Reference adult face, brown eyes, long layered brown waves and same light skin retained."
+   },
+   "style_25d": {
+    "verdict": "pass",
+    "evidence": "Blended cheek, nose and lip shading with soft contour and layered material reflections; face not flat cel shading."
+   },
+   "exposure": {
+    "verdict": "match_or_stronger",
+    "evidence": "Deeper shirt opening than plain work shirt; fully opaque and chest/pelvis covered."
+   },
+   "scene": "Night root-vegetable farm; straw hat, tied denim shirt, shorts, garden trowel and harvested roots.",
+   "notes": "Deeper shirt opening than plain work shirt; fully opaque and chest/pelvis covered.",
+   "submitted_sha256": "e66e599f1950738ea7927c8b6fba12203599c4c030b4d4086aec8f1b2087a0cc",
+   "submitted_same": true
+  }
+ ],
+ "diversity": {
+  "verdict": "pass",
+  "evidence": "Pool backstage close-up, art studio, mirror diner, snowy slope, cosplay stage, cake contest, orchard portrait, coaster car, sleeper-train lounge, riverside night, bathhouse event and farm; varied crops, outfits, hand jobs and light."
+ },
+ "recent_comparison": {
+  "cards": [
+   "라플레시아",
+   "냄새꼬",
+   "뚜벅쵸"
+  ],
+  "images": "Two existing thumbnails per card, viewed as a contact sheet.",
+  "verdict": "pass",
+  "evidence": "Recent market parasol, supermarket, city lingerie, hot bath, berry market and popcorn scenes differ from current monitor, studio, mirror, slope, cosplay, cake, orchard, coaster, cookie-tunnel, riverside, hug and farm scene combinations."
+ }
+}
