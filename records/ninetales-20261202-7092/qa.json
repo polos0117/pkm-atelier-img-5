@@ -1,0 +1,232 @@
+{
+ "card": "나인테일",
+ "style": "anime_25d_gloss_r2",
+ "selected_candidate": 5,
+ "expected": 13,
+ "generated": 13,
+ "regenerations": [],
+ "skipped": [],
+ "cuts": {
+  "light": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Five-digit hand structure; fingers partly occluded in grips, overlapping hands or by crop. Both arms connected; one hand open and other lowered in gauntlet.",
+    "overlay_checked": false,
+    "issue": "ok",
+    "note": "Full body, natural joints, human limb count; reviewed visually at original resolution."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Softly blended facial shading around nose and lips, strand highlights and dimensional material shading."
+   },
+   "identity": "Reference braid, gold-white hair, red eyes and face structure preserved.",
+   "scene_note": "Chosen candidate 5 preserved without regeneration."
+  },
+  "casual1": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Five-digit hand structure; fingers partly occluded in grips, overlapping hands or by crop. Empty bath, stone bench, token in left hand and right palm on stone. Event scale is closer than requested; retained as composition variance.",
+    "overlay_checked": false,
+    "issue": "ok",
+    "note": "Empty bath, stone bench, token in left hand and right palm on stone. Event scale is closer than requested; retained as composition variance."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Softly blended facial shading around nose and lips, strand highlights and dimensional material shading."
+   },
+   "identity": "Reference braid, gold-white hair, red eyes and face structure preserved.",
+   "scene_note": "Empty bath, stone bench, token in left hand and right palm on stone. Event scale is closer than requested; retained as composition variance."
+  },
+  "casual2": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Five-digit hand structure; fingers partly occluded in grips, overlapping hands or by crop. Carousel pole and cone held separately; seated on horse. Reference braid maintained.",
+    "overlay_checked": false,
+    "issue": "ok",
+    "note": "Carousel pole and cone held separately; seated on horse. Reference braid maintained."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Softly blended facial shading around nose and lips, strand highlights and dimensional material shading."
+   },
+   "identity": "Reference braid, gold-white hair, red eyes and face structure preserved.",
+   "scene_note": "Carousel pole and cone held separately; seated on horse. Reference braid maintained."
+  },
+  "casual3": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Five-digit hand structure; fingers partly occluded in grips, overlapping hands or by crop. Tray and cabinet each held by the correct arm; melting stars and reaction remain visible. Figure larger than requested; retained as framing variance.",
+    "overlay_checked": false,
+    "issue": "ok",
+    "note": "Tray and cabinet each held by the correct arm; melting stars and reaction remain visible. Figure larger than requested; retained as framing variance."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Softly blended facial shading around nose and lips, strand highlights and dimensional material shading."
+   },
+   "identity": "Reference braid, gold-white hair, red eyes and face structure preserved.",
+   "scene_note": "Tray and cabinet each held by the correct arm; melting stars and reaction remain visible. Figure larger than requested; retained as framing variance."
+  },
+  "casual4": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Five-digit hand structure; fingers partly occluded in grips, overlapping hands or by crop. Photo pinched by right hand; left arm continues below crop. Indigo cutout knit; roof laundry backdrop.",
+    "overlay_checked": false,
+    "issue": "ok",
+    "note": "Photo pinched by right hand; left arm continues below crop. Indigo cutout knit; roof laundry backdrop."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Softly blended facial shading around nose and lips, strand highlights and dimensional material shading."
+   },
+   "identity": "Reference braid, gold-white hair, red eyes and face structure preserved.",
+   "scene_note": "Photo pinched by right hand; left arm continues below crop. Indigo cutout knit; roof laundry backdrop."
+  },
+  "casual5": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Five-digit hand structure; fingers partly occluded in grips, overlapping hands or by crop. Both hands grip handlebars; both legs connected, near foot on ground. Lavender outfit and bridge visible.",
+    "overlay_checked": false,
+    "issue": "ok",
+    "note": "Both hands grip handlebars; both legs connected, near foot on ground. Lavender outfit and bridge visible."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Softly blended facial shading around nose and lips, strand highlights and dimensional material shading."
+   },
+   "identity": "Reference braid, gold-white hair, red eyes and face structure preserved.",
+   "scene_note": "Both hands grip handlebars; both legs connected, near foot on ground. Lavender outfit and bridge visible."
+  },
+  "casual6": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Five-digit hand structure; fingers partly occluded in grips, overlapping hands or by crop. Right hand V sign near face, left arm rests on chair; wet cocktail dress and arcade visible.",
+    "overlay_checked": false,
+    "issue": "ok",
+    "note": "Right hand V sign near face, left arm rests on chair; wet cocktail dress and arcade visible."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Softly blended facial shading around nose and lips, strand highlights and dimensional material shading."
+   },
+   "identity": "Reference braid, gold-white hair, red eyes and face structure preserved.",
+   "scene_note": "Right hand V sign near face, left arm rests on chair; wet cocktail dress and arcade visible."
+  },
+  "casual7": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Five-digit hand structure; fingers partly occluded in grips, overlapping hands or by crop. Left hand covers mouth, right arm reaches toward the small sparked fire; rain, camper and lake readable.",
+    "overlay_checked": false,
+    "issue": "ok",
+    "note": "Left hand covers mouth, right arm reaches toward the small sparked fire; rain, camper and lake readable."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Softly blended facial shading around nose and lips, strand highlights and dimensional material shading."
+   },
+   "identity": "Reference braid, gold-white hair, red eyes and face structure preserved.",
+   "scene_note": "Left hand covers mouth, right arm reaches toward the small sparked fire; rain, camper and lake readable."
+  },
+  "casual8": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Five-digit hand structure; fingers partly occluded in grips, overlapping hands or by crop. Two arms connected, near hand on hip and far hand lowered; bunny Zack costume, sword prop, coaster setting.",
+    "overlay_checked": false,
+    "issue": "ok",
+    "note": "Two arms connected, near hand on hip and far hand lowered; bunny Zack costume, sword prop, coaster setting."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Softly blended facial shading around nose and lips, strand highlights and dimensional material shading."
+   },
+   "identity": "Reference braid, gold-white hair, red eyes and face structure preserved.",
+   "scene_note": "Two arms connected, near hand on hip and far hand lowered; bunny Zack costume, sword prop, coaster setting."
+  },
+  "casual9": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Five-digit hand structure; fingers partly occluded in grips, overlapping hands or by crop. Right hand holds lipstick at lower lip, far arm outside crop; bustier and ears are cloth costume pieces.",
+    "overlay_checked": false,
+    "issue": "ok",
+    "note": "Right hand holds lipstick at lower lip, far arm outside crop; bustier and ears are cloth costume pieces."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Softly blended facial shading around nose and lips, strand highlights and dimensional material shading."
+   },
+   "identity": "Reference braid, gold-white hair, red eyes and face structure preserved.",
+   "scene_note": "Right hand holds lipstick at lower lip, far arm outside crop; bustier and ears are cloth costume pieces."
+  },
+  "casual10": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Five-digit hand structure; fingers partly occluded in grips, overlapping hands or by crop. Both hands work a zipper behind torso with elbows connected; mirror reflection is her reflection, not a second figure.",
+    "overlay_checked": false,
+    "issue": "ok",
+    "note": "Both hands work a zipper behind torso with elbows connected; mirror reflection is her reflection, not a second figure."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Softly blended facial shading around nose and lips, strand highlights and dimensional material shading."
+   },
+   "identity": "Reference braid, gold-white hair, red eyes and face structure preserved.",
+   "scene_note": "Both hands work a zipper behind torso with elbows connected; mirror reflection is her reflection, not a second figure."
+  },
+  "casual11": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Five-digit hand structure; fingers partly occluded in grips, overlapping hands or by crop. Both hands grip opposite sides of headband, each connected to matching raised upper arm; red event costume and cafe.",
+    "overlay_checked": false,
+    "issue": "ok",
+    "note": "Both hands grip opposite sides of headband, each connected to matching raised upper arm; red event costume and cafe."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Softly blended facial shading around nose and lips, strand highlights and dimensional material shading."
+   },
+   "identity": "Reference braid, gold-white hair, red eyes and face structure preserved.",
+   "scene_note": "Both hands grip opposite sides of headband, each connected to matching raised upper arm; red event costume and cafe."
+  },
+  "casual90": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Five-digit hand structure; fingers partly occluded in grips, overlapping hands or by crop. Hands folded low, overlapping fingers partly hidden; two arms connected; shrine maiden outfit, bells, gate and shrine.",
+    "overlay_checked": false,
+    "issue": "ok",
+    "note": "Hands folded low, overlapping fingers partly hidden; two arms connected; shrine maiden outfit, bells, gate and shrine."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Softly blended facial shading around nose and lips, strand highlights and dimensional material shading."
+   },
+   "identity": "Reference braid, gold-white hair, red eyes and face structure preserved.",
+   "scene_note": "Hands folded low, overlapping fingers partly hidden; two arms connected; shrine maiden outfit, bells, gate and shrine."
+  }
+ }
+}
