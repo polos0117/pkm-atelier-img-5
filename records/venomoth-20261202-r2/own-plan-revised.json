@@ -1,0 +1,44 @@
+{
+ "session": "venomoth-own-replan-20261202",
+ "planner": "tools/casual-plan.cjs",
+ "characters": [
+  {
+   "card": "도나리",
+   "species": "venomoth-20261202",
+   "own_only": true,
+   "cuts": [
+    {
+     "treeV": 2,
+     "era": "in_pokemon",
+     "place": "pw_lodge",
+     "ofam": "everyday",
+     "preset": "ankles_sit",
+     "use": "",
+     "posture": "sit_chair",
+     "support": "back_seat",
+     "frame": "full_body",
+     "body": "front_3q",
+     "head": "with_body",
+     "camera": "eye",
+     "right": "lap",
+     "left": "natural",
+     "legs": "ankles_crossed",
+     "gaze": "camera",
+     "time": "lamplight",
+     "depth": "flat",
+     "own": "all",
+     "placeText": "an optician's shop — wall displays of glasses frames, a lens grinding bench, an eye chart-free test lane and soft lamps",
+     "scene": "she is the shop owner sitting upright on a stool, resting a moment and thinking over the day's orders",
+     "outfit": "an optician look fitted to her body — a short white lab coat open over a fitted top and short skirt, bare legs, a pair of lens-shaped earrings",
+     "job_ko": "안경점 주인",
+     "cut": 90,
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+     },
+     "aspect": "2:3"
+    }
+   ]
+  }
+ ]
+}

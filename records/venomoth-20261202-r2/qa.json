@@ -212,19 +212,19 @@
         "hands": "Visible hands visually reviewed; fingers partially occluded by grips or frame where applicable.",
         "overlay_checked": false,
         "issue": "ok",
-        "note": "Two hands rest on thigh and chair arm; two legs and shoes visible, optician displays and lens grinder visible. Similarity score 212 to Igglybuff own cut: fixed own-job scene, outside 11-cut planning set; recorded rather than silently marked pass."
+        "note": "Both hands connected: one on knee, other on chair edge; crossed legs and shoes visible. Central composition in optician shop; face and purple wavy hair match selected reference."
       },
       "identity": "same selected reference face and hairstyle",
       "exposure": {
         "verdict": "match",
         "evidence": "Designed neckline, shoulders or midriff visible as appropriate to outfit; generated result retained without exposure-based regeneration."
       },
-      "visual_evidence": "Two hands rest on thigh and chair arm; two legs and shoes visible, optician displays and lens grinder visible. Similarity score 212 to Igglybuff own cut: fixed own-job scene, outside 11-cut planning set; recorded rather than silently marked pass."
+      "visual_evidence": "Both hands connected: one on knee, other on chair edge; crossed legs and shoes visible. Central composition in optician shop; face and purple wavy hair match selected reference."
     }
   },
   "skipped": [],
   "similarity": {
     "ordinary_casual_1_to_11": "pass, no duplicate_of or same_as_own flags",
-    "own90": "review note: duplicate_of Igglybuff own90 at 212; own job cut not counted in ordinary set"
+    "own90": "pass after replanning; nearest other character score 248, duplicate threshold 215"
   }
 }

@@ -28,5 +28,10 @@
     "path": "/workspace/scratch/92e73a9445d4/generated_images/exec-a348efa0-a05a-463b-8cd5-0535ad733da2.png",
     "reason": "Planner replaced missing immersion scene after original plus two retries failed activity check.",
     "sha256": "9f82454d6557ee1665842b4fa17c87eefa482867ff038f50d1876dd7b8d3ba8b"
+  },
+  {
+    "slot": "casual90_original",
+    "sha256": "29aaab6ad056ca5865e9787fc71824071fc329ea30925fda86f0853022665381",
+    "reason": "Similarity score 212 below duplicate threshold 215; replanned through own planner with new session seed. Initial image preserved in Git history."
   }
 ]

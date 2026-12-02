@@ -213,7 +213,7 @@
       "slot": "casual90",
       "card": "도나리",
       "style": "anime_25d_gloss_r2",
-      "original_sha256": "29aaab6ad056ca5865e9787fc71824071fc329ea30925fda86f0853022665381",
+      "original_sha256": "960e9d652ec4bf3ca376346acb1f640de99b5de8e41821b0cdea79a15bbf82e1",
       "output": "도나리_anime_25d_gloss_r2_f_casual90.webp",
       "size": [
         1024,
@@ -223,10 +223,11 @@
         1024,
         1536
       ],
-      "webp_sha256": "bf6547f5039be1b2cdaea453e1dbea100d12a51df14c8318c98801b3a28e1049",
-      "submitted_sha256": "c4c15e2848c16b01d38e47669715f00c6a8ac7857f28b6565e164c0a2e64453a"
+      "webp_sha256": "58d296f1432454ed42dd913853bcee168cd92cfe3f93dde9fb87c66943dbcb94",
+      "submitted_sha256": "42efcd741755dd185e92eb764be734e679caeb9b045cc3b3cbcac4f06a0e9c73"
     }
   ],
   "reference_selection_reason": "User chose candidate 1 (ours1); authoritative identity is this image, not later outputs.",
-  "face_comparison_basis": "Original design pack near references: Trubbish, Illumise, Manaphy; selected face follows our supplied design."
+  "face_comparison_basis": "Original design pack near references: Trubbish, Illumise, Manaphy; selected face follows our supplied design.",
+  "own_plan": "own-plan-revised.json"
 }
