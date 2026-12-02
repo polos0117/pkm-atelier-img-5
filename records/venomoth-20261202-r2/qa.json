@@ -1,0 +1,230 @@
+{
+  "cuts": {
+    "light": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands visually reviewed; fingers partially occluded by grips or frame where applicable.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Full body, two attached arms and legs; open palm and lowered hand visible."
+      },
+      "identity": "same selected reference face and hairstyle",
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline, shoulders or midriff visible as appropriate to outfit; generated result retained without exposure-based regeneration."
+      },
+      "visual_evidence": "Full body, two attached arms and legs; open palm and lowered hand visible."
+    },
+    "casual1": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands visually reviewed; fingers partially occluded by grips or frame where applicable.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Both arms visible, one hand touching lantern and other gripping ribbon. Wide event framing is closer than brief; preserved as framing deviation."
+      },
+      "identity": "same selected reference face and hairstyle",
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline, shoulders or midriff visible as appropriate to outfit; generated result retained without exposure-based regeneration."
+      },
+      "visual_evidence": "Both arms visible, one hand touching lantern and other gripping ribbon. Wide event framing is closer than brief; preserved as framing deviation."
+    },
+    "casual2": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands visually reviewed; fingers partially occluded by grips or frame where applicable.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Two hands raised with surprise; both legs and shoes visible in mall."
+      },
+      "identity": "same selected reference face and hairstyle",
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline, shoulders or midriff visible as appropriate to outfit; generated result retained without exposure-based regeneration."
+      },
+      "visual_evidence": "Two hands raised with surprise; both legs and shoes visible in mall."
+    },
+    "casual3": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands visually reviewed; fingers partially occluded by grips or frame where applicable.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "One hand by ear, other down; lower legs outside square frame. Creature costume is planned."
+      },
+      "identity": "same selected reference face and hairstyle",
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline, shoulders or midriff visible as appropriate to outfit; generated result retained without exposure-based regeneration."
+      },
+      "visual_evidence": "One hand by ear, other down; lower legs outside square frame. Creature costume is planned."
+    },
+    "casual4": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands visually reviewed; fingers partially occluded by grips or frame where applicable.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "One visible hand tucking hair connects through raised forearm and shoulder; opposite arm and legs outside close frame. Original 2:3 result retained; two unnecessary retries documented."
+      },
+      "identity": "same selected reference face and hairstyle",
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline, shoulders or midriff visible as appropriate to outfit; generated result retained without exposure-based regeneration."
+      },
+      "visual_evidence": "One visible hand tucking hair connects through raised forearm and shoulder; opposite arm and legs outside close frame. Original 2:3 result retained; two unnecessary retries documented."
+    },
+    "casual5": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands visually reviewed; fingers partially occluded by grips or frame where applicable.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Both hands brace counter; fingers visible, arms connect to shoulders; legs outside waist-up frame."
+      },
+      "identity": "same selected reference face and hairstyle",
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline, shoulders or midriff visible as appropriate to outfit; generated result retained without exposure-based regeneration."
+      },
+      "visual_evidence": "Both hands brace counter; fingers visible, arms connect to shoulders; legs outside waist-up frame."
+    },
+    "casual6": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands visually reviewed; fingers partially occluded by grips or frame where applicable.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Replanned final: both hands grip cup, fingers partly hidden by cup; two bare feet on rocky bank; waterfall and steam visible. Original pool immersion absent in three attempts."
+      },
+      "identity": "same selected reference face and hairstyle",
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline, shoulders or midriff visible as appropriate to outfit; generated result retained without exposure-based regeneration."
+      },
+      "visual_evidence": "Replanned final: both hands grip cup, fingers partly hidden by cup; two bare feet on rocky bank; waterfall and steam visible. Original pool immersion absent in three attempts."
+    },
+    "casual7": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands visually reviewed; fingers partially occluded by grips or frame where applicable.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Two arms down beside body, both legs and sandals visible on forest trail."
+      },
+      "identity": "same selected reference face and hairstyle",
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline, shoulders or midriff visible as appropriate to outfit; generated result retained without exposure-based regeneration."
+      },
+      "visual_evidence": "Two arms down beside body, both legs and sandals visible on forest trail."
+    },
+    "casual8": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands visually reviewed; fingers partially occluded by grips or frame where applicable.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "One hand draws glowing line, other arm down; lower legs outside square frame."
+      },
+      "identity": "same selected reference face and hairstyle",
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline, shoulders or midriff visible as appropriate to outfit; generated result retained without exposure-based regeneration."
+      },
+      "visual_evidence": "One hand draws glowing line, other arm down; lower legs outside square frame."
+    },
+    "casual9": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands visually reviewed; fingers partially occluded by grips or frame where applicable.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "One palm shades eyes, other grips ring; two legs visible on platform. Event framing closer than brief; preserved as framing deviation."
+      },
+      "identity": "same selected reference face and hairstyle",
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline, shoulders or midriff visible as appropriate to outfit; generated result retained without exposure-based regeneration."
+      },
+      "visual_evidence": "One palm shades eyes, other grips ring; two legs visible on platform. Event framing closer than brief; preserved as framing deviation."
+    },
+    "casual10": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands visually reviewed; fingers partially occluded by grips or frame where applicable.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "One hand shades eyes, other holds mask; full figure in ballroom."
+      },
+      "identity": "same selected reference face and hairstyle",
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline, shoulders or midriff visible as appropriate to outfit; generated result retained without exposure-based regeneration."
+      },
+      "visual_evidence": "One hand shades eyes, other holds mask; full figure in ballroom."
+    },
+    "casual11": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands visually reviewed; fingers partially occluded by grips or frame where applicable.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Two arms visible, legs float at bent knees; feet partly hidden by jeans and crop; orbital windows show planet."
+      },
+      "identity": "same selected reference face and hairstyle",
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline, shoulders or midriff visible as appropriate to outfit; generated result retained without exposure-based regeneration."
+      },
+      "visual_evidence": "Two arms visible, legs float at bent knees; feet partly hidden by jeans and crop; orbital windows show planet."
+    },
+    "casual90": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands visually reviewed; fingers partially occluded by grips or frame where applicable.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Two hands rest on thigh and chair arm; two legs and shoes visible, optician displays and lens grinder visible. Similarity score 212 to Igglybuff own cut: fixed own-job scene, outside 11-cut planning set; recorded rather than silently marked pass."
+      },
+      "identity": "same selected reference face and hairstyle",
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Designed neckline, shoulders or midriff visible as appropriate to outfit; generated result retained without exposure-based regeneration."
+      },
+      "visual_evidence": "Two hands rest on thigh and chair arm; two legs and shoes visible, optician displays and lens grinder visible. Similarity score 212 to Igglybuff own cut: fixed own-job scene, outside 11-cut planning set; recorded rather than silently marked pass."
+    }
+  },
+  "skipped": [],
+  "similarity": {
+    "ordinary_casual_1_to_11": "pass, no duplicate_of or same_as_own flags",
+    "own90": "review note: duplicate_of Igglybuff own90 at 212; own job cut not counted in ordinary set"
+  }
+}

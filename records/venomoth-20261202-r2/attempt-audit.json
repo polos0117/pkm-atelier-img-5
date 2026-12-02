@@ -1,0 +1,32 @@
+[
+  {
+    "slot": "casual4_retry1",
+    "path": "/workspace/scratch/92e73a9445d4/generated_images/exec-4f54b718-8d16-438d-b19b-e7d909c2bf3e.png",
+    "reason": "Unnecessary retry caused by assistant misreading planned 2:3 as 1:1; original retained.",
+    "sha256": "2d6f9195de777c754042d59ff8267d3378624e83603e35d8fdcaf71032f654ce"
+  },
+  {
+    "slot": "casual4_retry2",
+    "path": "/workspace/scratch/92e73a9445d4/generated_images/exec-389597fd-75f8-4ac1-8a6e-78038a3bb678.png",
+    "reason": "Unnecessary retry caused by assistant misreading planned 2:3 as 1:1; original retained.",
+    "sha256": "b4cfd55aa7411c8554eb12affae64151061ab7cc4db29edd80a8ff4aeefadbf2"
+  },
+  {
+    "slot": "casual6_retry1",
+    "path": "/workspace/scratch/92e73a9445d4/generated_images/exec-f73fd41e-4e0a-4d8f-9b3b-bc9a784917cc.png",
+    "reason": "Required pool immersion missing; same-prompt retry.",
+    "sha256": "6099753d3b9f06df762bd6f3a7e5ae9689d74c0ce588d812adbeeab92a66071f"
+  },
+  {
+    "slot": "casual6_retry2",
+    "path": "/workspace/scratch/92e73a9445d4/generated_images/exec-393bd9c3-aec8-4c94-81fb-64a88f94d7c3.png",
+    "reason": "Required pool immersion missing; same-prompt retry.",
+    "sha256": "2c8b980519933843100234d2fdc947cc816e57704bcb8ee1e7171b5695861045"
+  },
+  {
+    "slot": "casual6_replanned",
+    "path": "/workspace/scratch/92e73a9445d4/generated_images/exec-a348efa0-a05a-463b-8cd5-0535ad733da2.png",
+    "reason": "Planner replaced missing immersion scene after original plus two retries failed activity check.",
+    "sha256": "9f82454d6557ee1665842b4fa17c87eefa482867ff038f50d1876dd7b8d3ba8b"
+  }
+]
