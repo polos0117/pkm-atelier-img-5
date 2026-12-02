@@ -1,0 +1,328 @@
+{
+ "reviewer": "gpt",
+ "selected_candidate": 1,
+ "requested": 13,
+ "generated_final": 13,
+ "skipped": [],
+ "scope": "Visual inspection of full returned images plus enlarged hand contact sheet. Automated anatomy checker unavailable because mediapipe is not installed.",
+ "cuts": {
+  "light": {
+   "accepted": true,
+   "image_sha256": "62a3d7ee3d5b9291f287c63ca715921e3bf1abf68982bd4d85b573128e8603ee",
+   "observations": "Two connected armored arms and legs; both close-fitting gloved hands have five fingers, some overlap. Head, feet and main figure remain inside portrait. Pink forehead spiral, long waves and rose eyes distinguish this chosen candidate.",
+   "identity": "Same pink long waves, forehead spiral, rose-pink eyes, small nose, tapered soft jaw and blended facial shading as chosen candidate 1.",
+   "style_25d": {
+    "判정": "2.5D",
+    "근거": "Blended nose bridge, cheek and lip shading with soft colored contours; strand-level hair highlights and dimensional fabric rather than flat cel shading."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe module not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Two connected armored arms and legs; both close-fitting gloved hands have five fingers, some overlap. Head, feet and main figure remain inside portrait. Pink forehead spiral, long waves and rose eyes distinguish this chosen candidate.",
+    "overlay_checked": false,
+    "note": "Visible joints and hands manually inspected; hidden parts are described, not counted as fully visible."
+   },
+   "exposure": {
+    "assessment": "match or stronger",
+    "reason": "Returned neckline, waist and leg coverage retained exactly as generated. No regeneration based on exposure."
+   },
+   "face_reason": "Rose eyes, compact nose and soft tapered jaw read separately from Clefable softer face, Ninetales pale/gold face and Vulpix dark-haired warm face; resemblance in pink palette with family is intentional.",
+   "compared_characters": [
+    "픽시",
+    "나인테일",
+    "식스테일"
+   ],
+   "family_check": "Compared selected 푸린 light WebP from its completed ZIP: shared pink waves and forehead curl; 푸크린 uses longer ear headpiece, narrower quiet gaze, crown and halo silhouette."
+  },
+  "casual1": {
+   "accepted": true,
+   "image_sha256": "787105ed30f2b8d37b3591e4629bb061ce7b5494cf9243ef3277ff524356c2e8",
+   "observations": "Two connected arms hold one phone. Index finger taps rather than both thumbs as requested; visible fingers overlap the phone naturally, thumb partly occluded. No extra hand. Shermie magenta choker and ring-front dress readable; reference pink hair retained.",
+   "identity": "Same pink long waves, forehead spiral, rose-pink eyes, small nose, tapered soft jaw and blended facial shading as chosen candidate 1.",
+   "style_25d": {
+    "判정": "2.5D",
+    "근거": "Blended nose bridge, cheek and lip shading with soft colored contours; strand-level hair highlights and dimensional fabric rather than flat cel shading."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe module not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Two connected arms hold one phone. Index finger taps rather than both thumbs as requested; visible fingers overlap the phone naturally, thumb partly occluded. No extra hand. Shermie magenta choker and ring-front dress readable; reference pink hair retained.",
+    "overlay_checked": false,
+    "note": "Visible joints and hands manually inspected; hidden parts are described, not counted as fully visible."
+   },
+   "exposure": {
+    "assessment": "match or stronger",
+    "reason": "Returned neckline, waist and leg coverage retained exactly as generated. No regeneration based on exposure."
+   },
+   "diversity_comparison": "Compared actual returned images across this pack: Two connected arms hold one phone. Index finger taps rather than both thumbs as requested; visible fingers overlap the phone naturally, thumb partly occluded. No extra hand. Shermie magenta choker and ring-front dress readable; reference pink hair retained."
+  },
+  "casual2": {
+   "accepted": true,
+   "image_sha256": "48a7ae15431f1da8faa4648fc83fee2d6ae5bc03a4ba55087c6f4808a4264336",
+   "observations": "Near shoulder and forearm lead to a hair-tucking hand with five fingers; far upper arm descends out of close crop. Face profile clear. Snowy hill shown despite contradictory summer weather line; ears/headset retained as motif accessory.",
+   "identity": "Same pink long waves, forehead spiral, rose-pink eyes, small nose, tapered soft jaw and blended facial shading as chosen candidate 1.",
+   "style_25d": {
+    "判정": "2.5D",
+    "근거": "Blended nose bridge, cheek and lip shading with soft colored contours; strand-level hair highlights and dimensional fabric rather than flat cel shading."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe module not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Near shoulder and forearm lead to a hair-tucking hand with five fingers; far upper arm descends out of close crop. Face profile clear. Snowy hill shown despite contradictory summer weather line; ears/headset retained as motif accessory.",
+    "overlay_checked": false,
+    "note": "Visible joints and hands manually inspected; hidden parts are described, not counted as fully visible."
+   },
+   "exposure": {
+    "assessment": "match or stronger",
+    "reason": "Returned neckline, waist and leg coverage retained exactly as generated. No regeneration based on exposure."
+   },
+   "diversity_comparison": "Compared actual returned images across this pack: Near shoulder and forearm lead to a hair-tucking hand with five fingers; far upper arm descends out of close crop. Face profile clear. Snowy hill shown despite contradictory summer weather line; ears/headset retained as motif accessory."
+  },
+  "casual3": {
+   "accepted": true,
+   "image_sha256": "ec63ecdb02ee525fd7b0a96eb04a85e28c2eb9965d8d81aa149d7e1815aa1d8a",
+   "observations": "Two arms extend naturally to left open hand and right hand near chair; five-digit silhouettes, some overlap. Two legs and separate bare feet with toes. Rainbow puddle event overrides prone pose. Ear ornament tips touch top edge; skin exposure retained without redraw.",
+   "identity": "Same pink long waves, forehead spiral, rose-pink eyes, small nose, tapered soft jaw and blended facial shading as chosen candidate 1.",
+   "style_25d": {
+    "判정": "2.5D",
+    "근거": "Blended nose bridge, cheek and lip shading with soft colored contours; strand-level hair highlights and dimensional fabric rather than flat cel shading."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe module not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Two arms extend naturally to left open hand and right hand near chair; five-digit silhouettes, some overlap. Two legs and separate bare feet with toes. Rainbow puddle event overrides prone pose. Ear ornament tips touch top edge; skin exposure retained without redraw.",
+    "overlay_checked": false,
+    "note": "Visible joints and hands manually inspected; hidden parts are described, not counted as fully visible."
+   },
+   "exposure": {
+    "assessment": "match or stronger",
+    "reason": "Returned neckline, waist and leg coverage retained exactly as generated. No regeneration based on exposure."
+   },
+   "diversity_comparison": "Compared actual returned images across this pack: Two arms extend naturally to left open hand and right hand near chair; five-digit silhouettes, some overlap. Two legs and separate bare feet with toes. Rainbow puddle event overrides prone pose. Ear ornament tips touch top edge; skin exposure retained without redraw."
+  },
+  "casual4": {
+   "accepted": true,
+   "image_sha256": "eee971abd78bc8c7439ba8b2bc82c002b527d1b53a5e63a7b2ade9d58533b864",
+   "observations": "Both shoulder-elbow-wrist paths visible; both bracing hands have five digits and coherent thumbs. Front waist-up view and opaque inner slip visible. Ear headpiece retained and carwashing activity implied by foam, bucket and car.",
+   "identity": "Same pink long waves, forehead spiral, rose-pink eyes, small nose, tapered soft jaw and blended facial shading as chosen candidate 1.",
+   "style_25d": {
+    "判정": "2.5D",
+    "근거": "Blended nose bridge, cheek and lip shading with soft colored contours; strand-level hair highlights and dimensional fabric rather than flat cel shading."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe module not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both shoulder-elbow-wrist paths visible; both bracing hands have five digits and coherent thumbs. Front waist-up view and opaque inner slip visible. Ear headpiece retained and carwashing activity implied by foam, bucket and car.",
+    "overlay_checked": false,
+    "note": "Visible joints and hands manually inspected; hidden parts are described, not counted as fully visible."
+   },
+   "exposure": {
+    "assessment": "match or stronger",
+    "reason": "Returned neckline, waist and leg coverage retained exactly as generated. No regeneration based on exposure."
+   },
+   "diversity_comparison": "Compared actual returned images across this pack: Both shoulder-elbow-wrist paths visible; both bracing hands have five digits and coherent thumbs. Front waist-up view and opaque inner slip visible. Ear headpiece retained and carwashing activity implied by foam, bucket and car."
+  },
+  "casual5": {
+   "accepted": true,
+   "image_sha256": "8ec3e78c87f048618a8fdef99602c5d0e0ecd3f9ddc97c6b7b3d4253220261ac",
+   "observations": "Near hand rests on stone with five fingers; far hand rests on thigh with partially overlapping digits. One seated leg visible, other occluded by robe and body. Turned face visible and lavender robe retained; reference ear ornament remains.",
+   "identity": "Same pink long waves, forehead spiral, rose-pink eyes, small nose, tapered soft jaw and blended facial shading as chosen candidate 1.",
+   "style_25d": {
+    "判정": "2.5D",
+    "근거": "Blended nose bridge, cheek and lip shading with soft colored contours; strand-level hair highlights and dimensional fabric rather than flat cel shading."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe module not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Near hand rests on stone with five fingers; far hand rests on thigh with partially overlapping digits. One seated leg visible, other occluded by robe and body. Turned face visible and lavender robe retained; reference ear ornament remains.",
+    "overlay_checked": false,
+    "note": "Visible joints and hands manually inspected; hidden parts are described, not counted as fully visible."
+   },
+   "exposure": {
+    "assessment": "match or stronger",
+    "reason": "Returned neckline, waist and leg coverage retained exactly as generated. No regeneration based on exposure."
+   },
+   "diversity_comparison": "Compared actual returned images across this pack: Near hand rests on stone with five fingers; far hand rests on thigh with partially overlapping digits. One seated leg visible, other occluded by robe and body. Turned face visible and lavender robe retained; reference ear ornament remains."
+  },
+  "casual6": {
+   "accepted": true,
+   "image_sha256": "a953a0ee6dccbc8bdc50e14d978ada6884e53e7c7b190fe92d92f85063d829b5",
+   "observations": "Near arm connects to mouth-covering hand with five digits, thumb partly hidden. Far shoulder and upper arm are visible beside pillar then occluded. Tight crop reads shy hiding event; clockmaker costume and low warm light visible.",
+   "identity": "Same pink long waves, forehead spiral, rose-pink eyes, small nose, tapered soft jaw and blended facial shading as chosen candidate 1.",
+   "style_25d": {
+    "判정": "2.5D",
+    "근거": "Blended nose bridge, cheek and lip shading with soft colored contours; strand-level hair highlights and dimensional fabric rather than flat cel shading."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe module not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Near arm connects to mouth-covering hand with five digits, thumb partly hidden. Far shoulder and upper arm are visible beside pillar then occluded. Tight crop reads shy hiding event; clockmaker costume and low warm light visible.",
+    "overlay_checked": false,
+    "note": "Visible joints and hands manually inspected; hidden parts are described, not counted as fully visible."
+   },
+   "exposure": {
+    "assessment": "match or stronger",
+    "reason": "Returned neckline, waist and leg coverage retained exactly as generated. No regeneration based on exposure."
+   },
+   "diversity_comparison": "Compared actual returned images across this pack: Near arm connects to mouth-covering hand with five digits, thumb partly hidden. Far shoulder and upper arm are visible beside pillar then occluded. Tight crop reads shy hiding event; clockmaker costume and low warm light visible."
+  },
+  "casual7": {
+   "accepted": true,
+   "image_sha256": "39c872dde67f1be2af60f3a103a7dfdfbc81495a0b766b9816c2eca0700154e0",
+   "observations": "Both arms descend from shoulders into two relaxed hands, visible digits partly overlapping. Two legs and separate heeled feet coherent. Candlelit gala and embroidered kebaya read clearly; face is three-quarter rather than strict profile.",
+   "identity": "Same pink long waves, forehead spiral, rose-pink eyes, small nose, tapered soft jaw and blended facial shading as chosen candidate 1.",
+   "style_25d": {
+    "判정": "2.5D",
+    "근거": "Blended nose bridge, cheek and lip shading with soft colored contours; strand-level hair highlights and dimensional fabric rather than flat cel shading."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe module not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both arms descend from shoulders into two relaxed hands, visible digits partly overlapping. Two legs and separate heeled feet coherent. Candlelit gala and embroidered kebaya read clearly; face is three-quarter rather than strict profile.",
+    "overlay_checked": false,
+    "note": "Visible joints and hands manually inspected; hidden parts are described, not counted as fully visible."
+   },
+   "exposure": {
+    "assessment": "match or stronger",
+    "reason": "Returned neckline, waist and leg coverage retained exactly as generated. No regeneration based on exposure."
+   },
+   "diversity_comparison": "Compared actual returned images across this pack: Both arms descend from shoulders into two relaxed hands, visible digits partly overlapping. Two legs and separate heeled feet coherent. Candlelit gala and embroidered kebaya read clearly; face is three-quarter rather than strict profile."
+  },
+  "casual8": {
+   "accepted": true,
+   "image_sha256": "eff3d4fc823510f819b0f6002b6f9a0503b3bdb61810fd13870b68e8b2afaf29",
+   "observations": "Near hand braced on blanket shows five fingers and correct thumb side. Far arm mostly hidden by body/crop. One separate Jigglypuff companion. Front three-quarter replaces planned rear three-quarter; face remains same and novel saffron folded top distinct. Actual FRAME is vertical 2:3 despite INDEX table saying square.",
+   "identity": "Same pink long waves, forehead spiral, rose-pink eyes, small nose, tapered soft jaw and blended facial shading as chosen candidate 1.",
+   "style_25d": {
+    "判정": "2.5D",
+    "근거": "Blended nose bridge, cheek and lip shading with soft colored contours; strand-level hair highlights and dimensional fabric rather than flat cel shading."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe module not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Near hand braced on blanket shows five fingers and correct thumb side. Far arm mostly hidden by body/crop. One separate Jigglypuff companion. Front three-quarter replaces planned rear three-quarter; face remains same and novel saffron folded top distinct. Actual FRAME is vertical 2:3 despite INDEX table saying square.",
+    "overlay_checked": false,
+    "note": "Visible joints and hands manually inspected; hidden parts are described, not counted as fully visible."
+   },
+   "exposure": {
+    "assessment": "match or stronger",
+    "reason": "Returned neckline, waist and leg coverage retained exactly as generated. No regeneration based on exposure."
+   },
+   "diversity_comparison": "Compared actual returned images across this pack: Near hand braced on blanket shows five fingers and correct thumb side. Far arm mostly hidden by body/crop. One separate Jigglypuff companion. Front three-quarter replaces planned rear three-quarter; face remains same and novel saffron folded top distinct. Actual FRAME is vertical 2:3 despite INDEX table saying square."
+  },
+  "casual9": {
+   "accepted": true,
+   "image_sha256": "16a4ee85366e28ee438cf2af4bf32a062e69f2bb50cb53253e3e5549f06690a9",
+   "observations": "Two arms join visible shoulders and hold opposite balloon sides, five fingers with some balloon overlap. Balloon, vibrating cones and facial response readable. Teal role costume differs from other outfits. Closer, taller crop than drafted waist-up; retained.",
+   "identity": "Same pink long waves, forehead spiral, rose-pink eyes, small nose, tapered soft jaw and blended facial shading as chosen candidate 1.",
+   "style_25d": {
+    "判정": "2.5D",
+    "근거": "Blended nose bridge, cheek and lip shading with soft colored contours; strand-level hair highlights and dimensional fabric rather than flat cel shading."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe module not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Two arms join visible shoulders and hold opposite balloon sides, five fingers with some balloon overlap. Balloon, vibrating cones and facial response readable. Teal role costume differs from other outfits. Closer, taller crop than drafted waist-up; retained.",
+    "overlay_checked": false,
+    "note": "Visible joints and hands manually inspected; hidden parts are described, not counted as fully visible."
+   },
+   "exposure": {
+    "assessment": "match or stronger",
+    "reason": "Returned neckline, waist and leg coverage retained exactly as generated. No regeneration based on exposure."
+   },
+   "diversity_comparison": "Compared actual returned images across this pack: Two arms join visible shoulders and hold opposite balloon sides, five fingers with some balloon overlap. Balloon, vibrating cones and facial response readable. Teal role costume differs from other outfits. Closer, taller crop than drafted waist-up; retained."
+  },
+  "casual10": {
+   "accepted": true,
+   "image_sha256": "9755c61a414e6f89757a4059db91377e145cbed9e1877324b1f4778807127911",
+   "observations": "Both raised arms connect through natural elbows to hands catching opposite wreath edges. Fingers partly occluded by wreath, thumbs coherent. Two connected legs and separate sandals. Paper leaves and resonating chimes show seasonal event; subject larger than one-third target, noted.",
+   "identity": "Same pink long waves, forehead spiral, rose-pink eyes, small nose, tapered soft jaw and blended facial shading as chosen candidate 1.",
+   "style_25d": {
+    "判정": "2.5D",
+    "근거": "Blended nose bridge, cheek and lip shading with soft colored contours; strand-level hair highlights and dimensional fabric rather than flat cel shading."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe module not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both raised arms connect through natural elbows to hands catching opposite wreath edges. Fingers partly occluded by wreath, thumbs coherent. Two connected legs and separate sandals. Paper leaves and resonating chimes show seasonal event; subject larger than one-third target, noted.",
+    "overlay_checked": false,
+    "note": "Visible joints and hands manually inspected; hidden parts are described, not counted as fully visible."
+   },
+   "exposure": {
+    "assessment": "match or stronger",
+    "reason": "Returned neckline, waist and leg coverage retained exactly as generated. No regeneration based on exposure."
+   },
+   "diversity_comparison": "Compared actual returned images across this pack: Both raised arms connect through natural elbows to hands catching opposite wreath edges. Fingers partly occluded by wreath, thumbs coherent. Two connected legs and separate sandals. Paper leaves and resonating chimes show seasonal event; subject larger than one-third target, noted."
+  },
+  "casual11": {
+   "accepted": true,
+   "image_sha256": "36fb5b9bb8db9f6f99cc7de34d46a6710be88dc880aa8968cd5901395766676a",
+   "observations": "Two connected arms; needle hand fingers curl around needle and other grips cloth, digits partly occluded. Two seated legs and boots coherent. Thread at mouth and stitch action visible. Environmental crop and jazz piano setting readable; subject larger than one-third instruction.",
+   "identity": "Same pink long waves, forehead spiral, rose-pink eyes, small nose, tapered soft jaw and blended facial shading as chosen candidate 1.",
+   "style_25d": {
+    "判정": "2.5D",
+    "근거": "Blended nose bridge, cheek and lip shading with soft colored contours; strand-level hair highlights and dimensional fabric rather than flat cel shading."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe module not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Two connected arms; needle hand fingers curl around needle and other grips cloth, digits partly occluded. Two seated legs and boots coherent. Thread at mouth and stitch action visible. Environmental crop and jazz piano setting readable; subject larger than one-third instruction.",
+    "overlay_checked": false,
+    "note": "Visible joints and hands manually inspected; hidden parts are described, not counted as fully visible."
+   },
+   "exposure": {
+    "assessment": "match or stronger",
+    "reason": "Returned neckline, waist and leg coverage retained exactly as generated. No regeneration based on exposure."
+   },
+   "diversity_comparison": "Compared actual returned images across this pack: Two connected arms; needle hand fingers curl around needle and other grips cloth, digits partly occluded. Two seated legs and boots coherent. Thread at mouth and stitch action visible. Environmental crop and jazz piano setting readable; subject larger than one-third instruction."
+  },
+  "casual90": {
+   "accepted": true,
+   "image_sha256": "6a3ac20acf475a38638f061bd42d8ff46a8f9039f417e94d86768a7dfd6d7c2b",
+   "observations": "Both shoulders connect through bent elbows to headphone-holding hands; visible fingers overlap earcups, thumbs partly occluded. Two bent thighs visible, lower legs outside crop. Pink satin jacket/camisole/skirt and console present. Daytime follows generated time line although job location says late-night.",
+   "identity": "Same pink long waves, forehead spiral, rose-pink eyes, small nose, tapered soft jaw and blended facial shading as chosen candidate 1.",
+   "style_25d": {
+    "判정": "2.5D",
+    "근거": "Blended nose bridge, cheek and lip shading with soft colored contours; strand-level hair highlights and dimensional fabric rather than flat cel shading."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe module not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Both shoulders connect through bent elbows to headphone-holding hands; visible fingers overlap earcups, thumbs partly occluded. Two bent thighs visible, lower legs outside crop. Pink satin jacket/camisole/skirt and console present. Daytime follows generated time line although job location says late-night.",
+    "overlay_checked": false,
+    "note": "Visible joints and hands manually inspected; hidden parts are described, not counted as fully visible."
+   },
+   "exposure": {
+    "assessment": "match or stronger",
+    "reason": "Returned neckline, waist and leg coverage retained exactly as generated. No regeneration based on exposure."
+   },
+   "diversity_comparison": "Compared actual returned images across this pack: Both shoulders connect through bent elbows to headphone-holding hands; visible fingers overlap earcups, thumbs partly occluded. Two bent thighs visible, lower legs outside crop. Pink satin jacket/camisole/skirt and console present. Daytime follows generated time line although job location says late-night."
+  }
+ }
+}
