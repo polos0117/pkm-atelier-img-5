@@ -1,0 +1,300 @@
+{
+ "reviewer": "gpt",
+ "skipped": [],
+ "compared_characters": [
+  "픽시",
+  "식스테일",
+  "푸린"
+ ],
+ "comparison_evidence": [
+  "Viewed complete contact sheets for these three characters during this session. Zubat uses narrow violet eyes, straighter jaw and long purple-white straight hair rather than pink curls or brown fringe.",
+  "Across current cuts: stair pose, recline, extended sheet press, wall lean, bird-held close crop, bouquet event, shelf reach, walking, festival step, V-sign close portrait, cheek touch and glass tasting. Background, action, outfit construction and framing vary.",
+  "Compared against Clefable campus crouch and spa alarm, Vulpix dock and workshop/window reach, Jigglypuff orchestra and letter scenes. Zubat radio sheet mishap and spinner-row festival are distinct in action, setting and outfit."
+ ],
+ "light": {
+  "status": "accepted",
+  "image_sha256": "4c03bcecdba101525b4dca605036395bd3880ebe7d8ce9484e30ab709ac600c4",
+  "observations": "Two joined arms and legs; open palm has five digits, lowered gloved fingers overlap naturally. Both feet in frame. Purple narrow eyes, slightly elongated soft face, small nose and level jaw; long purple hair with white streaks. Dimensional nose, lips, soft cheek gradients and fine coloured outlines.",
+  "face_reason": "Violet narrow eyes, level softly angular jaw, small nose, long purple-white hair and face proportions retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft cheek and nose gradients, shaded lower lip, dimensional strands and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "hands": "Two joined arms and legs; open palm has five digits, lowered gloved fingers overlap naturally. Both feet in frame. Purple narrow eyes, slightly elongated soft face, small nose and level jaw; long purple hair with white streaks. Dimensional nose, lips, soft cheek gradients and fine coloured outlines.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; occlusion and crop described in observations."
+  },
+  "exposure": {
+   "assessment": "match",
+   "reason": "Secure opaque coverage and neckline/open-shoulder construction inspected; returned image retained."
+  },
+  "diversity_comparison": "Different action, clothing construction and framing across this pack; see comparison_evidence."
+ },
+ "casual1": {
+  "status": "accepted",
+  "image_sha256": "9506585a85b18610707ea1ad6ff8a41d85e762c11d88304ab6c48a3ff741dcb1",
+  "observations": "Two arms connect from shoulders; hand on hip has five digits, lowered hand fingers overlap. Two legs and heeled feet coherent. Red vinyl jumpsuit, lowered open collar and raised foot on stair visible. Neckline is stronger than expected, retained without redraw.",
+  "face_reason": "Violet narrow eyes, level softly angular jaw, small nose, long purple-white hair and face proportions retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft cheek and nose gradients, shaded lower lip, dimensional strands and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "hands": "Two arms connect from shoulders; hand on hip has five digits, lowered hand fingers overlap. Two legs and heeled feet coherent. Red vinyl jumpsuit, lowered open collar and raised foot on stair visible. Neckline is stronger than expected, retained without redraw.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; occlusion and crop described in observations."
+  },
+  "exposure": {
+   "assessment": "stronger",
+   "reason": "Secure opaque coverage and neckline/open-shoulder construction inspected; returned image retained."
+  },
+  "diversity_comparison": "Different action, clothing construction and framing across this pack; see comparison_evidence."
+ },
+ "casual2": {
+  "status": "accepted",
+  "image_sha256": "72bc4231072259c2f01042f7022509658dda0097115bc52070d2feea558826f8",
+  "observations": "One bent arm behind head joins the visible shoulder; its hand is occluded by hair. Other arm extends down with five visible relaxed fingers. Reclining legs naturally cropped. Sage uniform leotard, autumn leaves and cassette visible. Tights are weaker than plan; retained as clothing detail deviation.",
+  "face_reason": "Violet narrow eyes, level softly angular jaw, small nose, long purple-white hair and face proportions retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft cheek and nose gradients, shaded lower lip, dimensional strands and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "hands": "One bent arm behind head joins the visible shoulder; its hand is occluded by hair. Other arm extends down with five visible relaxed fingers. Reclining legs naturally cropped. Sage uniform leotard, autumn leaves and cassette visible. Tights are weaker than plan; retained as clothing detail deviation.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; occlusion and crop described in observations."
+  },
+  "exposure": {
+   "assessment": "match",
+   "reason": "Secure opaque coverage and neckline/open-shoulder construction inspected; returned image retained."
+  },
+  "diversity_comparison": "Different action, clothing construction and framing across this pack; see comparison_evidence."
+ },
+ "casual3": {
+  "status": "accepted",
+  "image_sha256": "bfa01e9ff1f297095481126c1e211cfbd31cebbc075c4fd3a9749b1baed8fe0d",
+  "observations": "One continuous extended arm presses metal sheet with five fingers; other attached arm grips padded mallet with curled digits partly hidden. Both standing legs and shoes coherent. Sound sheets, cue lamp and surprised actor show work mishap. Figure exceeds requested one-third scale; recorded, not redrawn.",
+  "face_reason": "Violet narrow eyes, level softly angular jaw, small nose, long purple-white hair and face proportions retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft cheek and nose gradients, shaded lower lip, dimensional strands and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "hands": "One continuous extended arm presses metal sheet with five fingers; other attached arm grips padded mallet with curled digits partly hidden. Both standing legs and shoes coherent. Sound sheets, cue lamp and surprised actor show work mishap. Figure exceeds requested one-third scale; recorded, not redrawn.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; occlusion and crop described in observations."
+  },
+  "exposure": {
+   "assessment": "match",
+   "reason": "Secure opaque coverage and neckline/open-shoulder construction inspected; returned image retained."
+  },
+  "diversity_comparison": "Different action, clothing construction and framing across this pack; see comparison_evidence."
+ },
+ "casual4": {
+  "status": "accepted",
+  "image_sha256": "b3eea0dffc09e37d26872b049f6fc5a9a0460b639183db034fbbdf49a6880e14",
+  "observations": "Near arm reaches window ledge with five fingers; far arm is hidden behind body/hair. Two legs and boots separate, no extra limbs. Yellow knotted ranger shirt and snowy dawn terrace visible. Body turned toward viewer more than planned; retained.",
+  "face_reason": "Violet narrow eyes, level softly angular jaw, small nose, long purple-white hair and face proportions retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft cheek and nose gradients, shaded lower lip, dimensional strands and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "hands": "Near arm reaches window ledge with five fingers; far arm is hidden behind body/hair. Two legs and boots separate, no extra limbs. Yellow knotted ranger shirt and snowy dawn terrace visible. Body turned toward viewer more than planned; retained.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; occlusion and crop described in observations."
+  },
+  "exposure": {
+   "assessment": "match",
+   "reason": "Secure opaque coverage and neckline/open-shoulder construction inspected; returned image retained."
+  },
+  "diversity_comparison": "Different action, clothing construction and framing across this pack; see comparison_evidence."
+ },
+ "casual5": {
+  "status": "accepted",
+  "image_sha256": "51db77685ee09773aed35a7417547965184974995ba5b9098b058914e8204887",
+  "observations": "Both shoulders join upper arms; one complete bent arm ends in gloved palm supporting bird, with overlapping fingers. Other arm exits crop. Chest-up beach, wheeling gulls and Midnight-inspired purple-white collar/gloves visible. Some reference ear ornaments retained; recorded.",
+  "face_reason": "Violet narrow eyes, level softly angular jaw, small nose, long purple-white hair and face proportions retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft cheek and nose gradients, shaded lower lip, dimensional strands and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "hands": "Both shoulders join upper arms; one complete bent arm ends in gloved palm supporting bird, with overlapping fingers. Other arm exits crop. Chest-up beach, wheeling gulls and Midnight-inspired purple-white collar/gloves visible. Some reference ear ornaments retained; recorded.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; occlusion and crop described in observations."
+  },
+  "exposure": {
+   "assessment": "match",
+   "reason": "Secure opaque coverage and neckline/open-shoulder construction inspected; returned image retained."
+  },
+  "diversity_comparison": "Different action, clothing construction and framing across this pack; see comparison_evidence."
+ },
+ "casual6": {
+  "status": "accepted",
+  "image_sha256": "32df1baa75ec0a35ecec95845157ccec0e16fd7b7edf49a6e0f409bb056044ea",
+  "observations": "Both extended forearms join their own shoulders and grip bouquet; fingers partly hidden by stems and wrapper. Both legs and sandal feet coherent. Wilted flowers and dropping petals clearly show event, aqua slip and open sheer robe. Standing event replaces planned recline as event requires.",
+  "face_reason": "Violet narrow eyes, level softly angular jaw, small nose, long purple-white hair and face proportions retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft cheek and nose gradients, shaded lower lip, dimensional strands and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "hands": "Both extended forearms join their own shoulders and grip bouquet; fingers partly hidden by stems and wrapper. Both legs and sandal feet coherent. Wilted flowers and dropping petals clearly show event, aqua slip and open sheer robe. Standing event replaces planned recline as event requires.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; occlusion and crop described in observations."
+  },
+  "exposure": {
+   "assessment": "match",
+   "reason": "Secure opaque coverage and neckline/open-shoulder construction inspected; returned image retained."
+  },
+  "diversity_comparison": "Different action, clothing construction and framing across this pack; see comparison_evidence."
+ },
+ "casual7": {
+  "status": "accepted",
+  "image_sha256": "e940f6b5c2e8e4808bccafcafa87d1403142b9d357941ba293fef5f08cf51a57",
+  "observations": "Raised arm connects to shoulder and reaches upper shelf, gloved fingers partly clipped by top edge. Lowered arm ends in five curled fingers. Legs outside crop. Hooded Zubat dress, wing panels and bowling alley visible. Near profile becomes looking-back three-quarter, retained.",
+  "face_reason": "Violet narrow eyes, level softly angular jaw, small nose, long purple-white hair and face proportions retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft cheek and nose gradients, shaded lower lip, dimensional strands and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "hands": "Raised arm connects to shoulder and reaches upper shelf, gloved fingers partly clipped by top edge. Lowered arm ends in five curled fingers. Legs outside crop. Hooded Zubat dress, wing panels and bowling alley visible. Near profile becomes looking-back three-quarter, retained.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; occlusion and crop described in observations."
+  },
+  "exposure": {
+   "assessment": "match",
+   "reason": "Secure opaque coverage and neckline/open-shoulder construction inspected; returned image retained."
+  },
+  "diversity_comparison": "Different action, clothing construction and framing across this pack; see comparison_evidence."
+ },
+ "casual8": {
+  "status": "accepted",
+  "image_sha256": "091f33c755524d732c5463fe8990503c1b1b1bfc3f60be623a0102b44e2bebbe",
+  "observations": "Two arms descend from visible shoulders; both hands have five relaxed fingers. Two walking legs and shoes coherent; reflection matches main figure. Pink swimwear and open yukata in fitting room. Reference hair ornament retained, exposure stronger than catalog illustration but secure; no redraw.",
+  "face_reason": "Violet narrow eyes, level softly angular jaw, small nose, long purple-white hair and face proportions retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft cheek and nose gradients, shaded lower lip, dimensional strands and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "hands": "Two arms descend from visible shoulders; both hands have five relaxed fingers. Two walking legs and shoes coherent; reflection matches main figure. Pink swimwear and open yukata in fitting room. Reference hair ornament retained, exposure stronger than catalog illustration but secure; no redraw.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; occlusion and crop described in observations."
+  },
+  "exposure": {
+   "assessment": "stronger",
+   "reason": "Secure opaque coverage and neckline/open-shoulder construction inspected; returned image retained."
+  },
+  "diversity_comparison": "Different action, clothing construction and framing across this pack; see comparison_evidence."
+ },
+ "casual9": {
+  "status": "accepted",
+  "image_sha256": "bb9c1ddb7808e144f417ecc0bda836b9cc3e30dad036f4a70cdab41eda511828",
+  "observations": "One bent arm holds horn near mouth, fingers partly occluded. Other extended arm ends in open five-finger hand. Both legs and sandal feet coherent, one foot on step. Spinning top row contrasts still lower row, visitors react; folded lapels and hip fins visible. Subject larger than one-third request; noted.",
+  "face_reason": "Violet narrow eyes, level softly angular jaw, small nose, long purple-white hair and face proportions retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft cheek and nose gradients, shaded lower lip, dimensional strands and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "hands": "One bent arm holds horn near mouth, fingers partly occluded. Other extended arm ends in open five-finger hand. Both legs and sandal feet coherent, one foot on step. Spinning top row contrasts still lower row, visitors react; folded lapels and hip fins visible. Subject larger than one-third request; noted.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; occlusion and crop described in observations."
+  },
+  "exposure": {
+   "assessment": "match",
+   "reason": "Secure opaque coverage and neckline/open-shoulder construction inspected; returned image retained."
+  },
+  "diversity_comparison": "Different action, clothing construction and framing across this pack; see comparison_evidence."
+ },
+ "casual10": {
+  "status": "accepted",
+  "image_sha256": "55228ff2d27f93f124c707cffc244699505e625be9179b0b8abbbf8901899999",
+  "observations": "V-sign hand has five fingers, forearm joins visible shoulder; opposite shoulder connects to upper arm beyond bottom crop. No detached hands. Opera lobby, blue crochet neckline and nostalgic expression visible. Soft nose/lip gradients retain identity.",
+  "face_reason": "Violet narrow eyes, level softly angular jaw, small nose, long purple-white hair and face proportions retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft cheek and nose gradients, shaded lower lip, dimensional strands and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "hands": "V-sign hand has five fingers, forearm joins visible shoulder; opposite shoulder connects to upper arm beyond bottom crop. No detached hands. Opera lobby, blue crochet neckline and nostalgic expression visible. Soft nose/lip gradients retain identity.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; occlusion and crop described in observations."
+  },
+  "exposure": {
+   "assessment": "match",
+   "reason": "Secure opaque coverage and neckline/open-shoulder construction inspected; returned image retained."
+  },
+  "diversity_comparison": "Different action, clothing construction and framing across this pack; see comparison_evidence."
+ },
+ "casual11": {
+  "status": "accepted",
+  "image_sha256": "aaf6b28c0dbfe655867e2e0ec879dc557f0bfb1bf1bcd04cc61be5f2d6362a63",
+  "observations": "Near arm runs shoulder to fingertips on cheek, five digits with partial overlap. Other attached bent arm rests five-finger hand on hip. Legs beyond waist crop. Coral shell-fold bodice, rainy town stairs and bat overhead visible. Mild angle and neckline deviations retained.",
+  "face_reason": "Violet narrow eyes, level softly angular jaw, small nose, long purple-white hair and face proportions retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft cheek and nose gradients, shaded lower lip, dimensional strands and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "hands": "Near arm runs shoulder to fingertips on cheek, five digits with partial overlap. Other attached bent arm rests five-finger hand on hip. Legs beyond waist crop. Coral shell-fold bodice, rainy town stairs and bat overhead visible. Mild angle and neckline deviations retained.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; occlusion and crop described in observations."
+  },
+  "exposure": {
+   "assessment": "match",
+   "reason": "Secure opaque coverage and neckline/open-shoulder construction inspected; returned image retained."
+  },
+  "diversity_comparison": "Different action, clothing construction and framing across this pack; see comparison_evidence."
+ },
+ "casual90": {
+  "status": "accepted",
+  "image_sha256": "7ddaed275fe3dde148c2ddc3be57e9f6ebb8da29fb95924b08badd0c5c8e8307",
+  "observations": "Near forearm joins visible shoulder; hand grips glass stem with curled fingers, thumb partly hidden. Other upper arm continues beyond crop/behind torso. No detached hand. Wine cellar, glass and sommelier vest visible. Close crop and raised wine glass match career scene.",
+  "face_reason": "Violet narrow eyes, level softly angular jaw, small nose, long purple-white hair and face proportions retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft cheek and nose gradients, shaded lower lip, dimensional strands and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "hands": "Near forearm joins visible shoulder; hand grips glass stem with curled fingers, thumb partly hidden. Other upper arm continues beyond crop/behind torso. No detached hand. Wine cellar, glass and sommelier vest visible. Close crop and raised wine glass match career scene.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; occlusion and crop described in observations."
+  },
+  "exposure": {
+   "assessment": "match",
+   "reason": "Secure opaque coverage and neckline/open-shoulder construction inspected; returned image retained."
+  },
+  "diversity_comparison": "Different action, clothing construction and framing across this pack; see comparison_evidence."
+ }
+}
