@@ -1,0 +1,77 @@
+{
+  "card": "냄새꼬",
+  "style": "anime_25d_gloss_r2",
+  "candidates": [
+    {
+      "candidate": 1,
+      "design": "ours1",
+      "prompt_file": "light-prompt.txt",
+      "submitted_sha256": "07d48dbdce3a80c13f0b5fb4b3a210a3f610667258353507506036eda5f5fc48",
+      "submitted_same": true,
+      "tool": "image_gen",
+      "status": "generated",
+      "original": "/workspace/scratch/1caf69ce3d47/generated_images/exec-4fff0da0-f6e4-4210-8693-586dd863eab7.png",
+      "original_sha256": "ee854c189007c0afe1df161efcb154f8a6db201d07454b10f4ccfbdb65341555"
+    },
+    {
+      "candidate": 2,
+      "design": "ours1",
+      "prompt_file": "light-prompt.txt",
+      "submitted_sha256": "07d48dbdce3a80c13f0b5fb4b3a210a3f610667258353507506036eda5f5fc48",
+      "submitted_same": true,
+      "tool": "image_gen",
+      "status": "generated",
+      "original": "/workspace/scratch/1caf69ce3d47/generated_images/exec-ca823cd1-fab8-4612-a772-18c77f3a8c9d.png",
+      "original_sha256": "10e8f60f03e6340b84cfd9f68918bbc9cf7ea61527724f7eb23ed4a4e037e1fa"
+    },
+    {
+      "candidate": 3,
+      "design": "ours2",
+      "prompt_file": "light-prompt2.txt",
+      "submitted_sha256": "b04e9c33a7b253a28df650217656cd07dabfb68416ec20e9f6cd501668d391eb",
+      "submitted_same": true,
+      "tool": "image_gen",
+      "status": "generated",
+      "original": "/workspace/scratch/1caf69ce3d47/generated_images/exec-ad868f30-3ad5-4255-a708-d60fe6c39750.png",
+      "original_sha256": "1d359477d204e738cf6b844c88f72668f6a5f558b5c4604723fe3d4ab32e4b8e"
+    },
+    {
+      "candidate": 4,
+      "design": "ours2",
+      "prompt_file": "light-prompt2.txt",
+      "submitted_sha256": "b04e9c33a7b253a28df650217656cd07dabfb68416ec20e9f6cd501668d391eb",
+      "submitted_same": true,
+      "tool": "image_gen",
+      "status": "generated",
+      "original": "/workspace/scratch/1caf69ce3d47/generated_images/exec-2439e29d-5c66-473b-961a-8604a1750fd0.png",
+      "original_sha256": "6ab1f955bb112cb7aba660a295a65cab862fd78dcca04b982cc3a9a9a0ef038e"
+    },
+    {
+      "candidate": 5,
+      "design": "gpt1",
+      "prompt_file": "gpt1.txt",
+      "submitted_sha256": "bf0e33bd24aa3a6b8b9fc309ad40770c659f23010c70cd6512602729d1c2db06",
+      "submitted_same": true,
+      "tool": "image_gen",
+      "status": "generated",
+      "original": "/workspace/scratch/1caf69ce3d47/generated_images/exec-944416f2-757c-4dcc-b4a6-449f6acc2c0e.png",
+      "original_sha256": "030d4108dfe4e5691a79a397d94858dc6fb11ff23d9b8990559c2b1e11017a07"
+    },
+    {
+      "candidate": 6,
+      "design": "gpt2",
+      "prompt_file": "gpt2.txt",
+      "submitted_sha256": "1e552a2be85cc7cef1bfa76d9a3d6dce8cec129954ef9275166a6615e46a31d9",
+      "submitted_same": true,
+      "tool": "image_gen",
+      "status": "generated",
+      "original": "/workspace/scratch/1caf69ce3d47/generated_images/exec-422182f4-5117-45c0-b087-5cd6ede003ac.png",
+      "original_sha256": "6db74f00328cacdefadcdd436543ff9b9dd6558c68493c61de00be1f11ac483c"
+    }
+  ],
+  "next": "await user selection before casual planning",
+  "selected": 6,
+  "design": "gpt2",
+  "status": "casual_generation",
+  "reservation_commit": "280a702798df1281d29bdfa0ae97b1f8379a8899"
+}

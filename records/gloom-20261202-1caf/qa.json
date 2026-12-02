@@ -1,0 +1,314 @@
+{
+ "reviewer": "gpt",
+ "skipped": [],
+ "compared_characters": [
+  "골뱃",
+  "나인테일",
+  "뚜벅쵸"
+ ],
+ "comparison_evidence": [
+  "Inspected the three complete contact sheets during this session. Gloom has white twin braids and narrow downturned eyes rather than Golbat purple waves, Ninetales gold braid and Oddish blue bob.",
+  "Current scenes use photo booth, footbath, blocked flower maze, cake-cover rush, arm wrestling, grooming salon, orbital berth, escape-room bubbles, snowy marble terrace, costume salon and airship close-up. Activities, outfits and framing differ from the reference packs."
+ ],
+ "anatomy_tool_status": "unavailable: mediapipe module missing; manual image inspection used",
+ "policy": "Returned images preserved; no exposure-based regeneration.",
+ "light": {
+  "status": "accepted",
+  "image_sha256": "6db74f00328cacdefadcdd436543ff9b9dd6558c68493c61de00be1f11ac483c",
+  "observations": "Two arms connected to shoulders; lowered glove fingers partly curled, raised glove fingers spread with thumb; both legs and boot tips present. White twin braids and flower ornament, soft dimensional face. Mechanical drones are separate equipment, not human hands.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft dimensional nose and cheek shading, shaded lips, fine coloured contours, dimensional hair and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Two arms connected to shoulders; lowered glove fingers partly curled, raised glove fingers spread with thumb; both legs and boot tips present. White twin braids and flower ornament, soft dimensional face. Mechanical drones are separate equipment, not human hands.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; crop and occlusion described in observations."
+  },
+  "exposure": {
+   "assessment": "returned image retained",
+   "reason": "Opaque chest and pelvis coverage inspected; no exposure-based regeneration."
+  },
+  "diversity_comparison": "Different action, outfit construction and framing across this pack; see comparison_evidence."
+ },
+ "casual1": {
+  "status": "accepted",
+  "image_sha256": "4275d604197e328b820bd478bcf8435b2ef7e9377d13c78a6022da88318d2d48",
+  "observations": "Three-quarter look-back; near hand rests on hip with five fingers readable, far hand hangs beside thigh with fingers partly occluded by hair. Both arms connect normally; legs cropped above knees. Returned garment is shorter than the specified wide-leg jumpsuit; retained and recorded as model variance.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft dimensional nose and cheek shading, shaded lips, fine coloured contours, dimensional hair and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Three-quarter look-back; near hand rests on hip with five fingers readable, far hand hangs beside thigh with fingers partly occluded by hair. Both arms connect normally; legs cropped above knees. Returned garment is shorter than the specified wide-leg jumpsuit; retained and recorded as model variance.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; crop and occlusion described in observations."
+  },
+  "exposure": {
+   "assessment": "returned image retained",
+   "reason": "Opaque chest and pelvis coverage inspected; no exposure-based regeneration."
+  },
+  "diversity_comparison": "Different action, outfit construction and framing across this pack; see comparison_evidence."
+ },
+ "casual2": {
+  "status": "accepted",
+  "image_sha256": "bae769fe6e82d3e5e5bb45b722898b9eaa54647a37ab838cc9b10ec0da431d0e",
+  "observations": "Perched on ledge facing away; near arm reaches down to supporting palm with five fingers, far arm hidden by torso. Thighs folded on ledge, lower legs outside crop. Twin braids and face proportions retained; lace has opaque bust and pelvis coverage.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft dimensional nose and cheek shading, shaded lips, fine coloured contours, dimensional hair and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Perched on ledge facing away; near arm reaches down to supporting palm with five fingers, far arm hidden by torso. Thighs folded on ledge, lower legs outside crop. Twin braids and face proportions retained; lace has opaque bust and pelvis coverage.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; crop and occlusion described in observations."
+  },
+  "exposure": {
+   "assessment": "returned image retained",
+   "reason": "Opaque chest and pelvis coverage inspected; no exposure-based regeneration."
+  },
+  "diversity_comparison": "Different action, outfit construction and framing across this pack; see comparison_evidence."
+ },
+ "casual3": {
+  "status": "accepted",
+  "image_sha256": "706b612f6750d7000f856ed43a48f29f3d68d2b5ce21bddbfade3df42a01db1b",
+  "observations": "Two arms visible: upper hand parts flowering branches with five fingers, lower palm opens over knee with five fingers. Both bent legs and sneakers visible in crouch, no detached limbs. Flower maze blockage and visitors readable; source watering pot separate from woman.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft dimensional nose and cheek shading, shaded lips, fine coloured contours, dimensional hair and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Two arms visible: upper hand parts flowering branches with five fingers, lower palm opens over knee with five fingers. Both bent legs and sneakers visible in crouch, no detached limbs. Flower maze blockage and visitors readable; source watering pot separate from woman.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; crop and occlusion described in observations."
+  },
+  "exposure": {
+   "assessment": "returned image retained",
+   "reason": "Opaque chest and pelvis coverage inspected; no exposure-based regeneration."
+  },
+  "diversity_comparison": "Different action, outfit construction and framing across this pack; see comparison_evidence."
+ },
+ "casual4": {
+  "status": "accepted",
+  "image_sha256": "ca89aec2b0f48439403d5327a1181215a7eea129523283d41fa8222a7be5cbca",
+  "observations": "Two arms extend naturally to the clear cake cover, one hand on each rim; four fingers curve around each edge with thumbs partly hidden by gripping. Two legs, normal knees, both feet and five toes readable in sandals. Background people and bees separate; articulated apron flaps and honey contest event readable. Subject larger than requested one-third but cause and reactions remain visible; retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft dimensional nose and cheek shading, shaded lips, fine coloured contours, dimensional hair and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Two arms extend naturally to the clear cake cover, one hand on each rim; four fingers curve around each edge with thumbs partly hidden by gripping. Two legs, normal knees, both feet and five toes readable in sandals. Background people and bees separate; articulated apron flaps and honey contest event readable. Subject larger than requested one-third but cause and reactions remain visible; retained.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; crop and occlusion described in observations."
+  },
+  "exposure": {
+   "assessment": "returned image retained",
+   "reason": "Opaque chest and pelvis coverage inspected; no exposure-based regeneration."
+  },
+  "diversity_comparison": "Different action, outfit construction and framing across this pack; see comparison_evidence."
+ },
+ "casual5": {
+  "status": "accepted",
+  "image_sha256": "29874454dcafe66cfe9fd7342e9889b1de5e7cef167a9e7b0ea366bcffd8ac5a",
+  "observations": "Her right arm joins the wrestling hand; grip fingers partly occluded by opponent grip. Opponent is a separate forearm entering from frame bottom-left, as planned. Her left hand grips table edge with four curled fingers and thumb obscured. Two own arms, torso normal; legs out of waist-up crop.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft dimensional nose and cheek shading, shaded lips, fine coloured contours, dimensional hair and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Her right arm joins the wrestling hand; grip fingers partly occluded by opponent grip. Opponent is a separate forearm entering from frame bottom-left, as planned. Her left hand grips table edge with four curled fingers and thumb obscured. Two own arms, torso normal; legs out of waist-up crop.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; crop and occlusion described in observations."
+  },
+  "exposure": {
+   "assessment": "returned image retained",
+   "reason": "Opaque chest and pelvis coverage inspected; no exposure-based regeneration."
+  },
+  "diversity_comparison": "Different action, outfit construction and framing across this pack; see comparison_evidence."
+ },
+ "casual6": {
+  "status": "accepted",
+  "image_sha256": "b1ea065d7727cf9c3cb156de5c02c96798d42c4503759d03b89d7ac6c2ea6627",
+  "observations": "Two arms visible: near arm hangs with five fingers readable, far hand rests on grooming platform with fingers partly overlapping tabletop. One bare leg and sandal with five toes visible, other leg hidden naturally by long robe. Headwrap, twin braids and facial proportions retained. Model rendered a fitted open-shoulder robe rather than wide boubou; retained as model variance. Eevee and background Arcanine separate from her.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft dimensional nose and cheek shading, shaded lips, fine coloured contours, dimensional hair and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Two arms visible: near arm hangs with five fingers readable, far hand rests on grooming platform with fingers partly overlapping tabletop. One bare leg and sandal with five toes visible, other leg hidden naturally by long robe. Headwrap, twin braids and facial proportions retained. Model rendered a fitted open-shoulder robe rather than wide boubou; retained as model variance. Eevee and background Arcanine separate from her.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; crop and occlusion described in observations."
+  },
+  "exposure": {
+   "assessment": "returned image retained",
+   "reason": "Opaque chest and pelvis coverage inspected; no exposure-based regeneration."
+  },
+  "diversity_comparison": "Different action, outfit construction and framing across this pack; see comparison_evidence."
+ },
+ "casual7": {
+  "status": "accepted",
+  "image_sha256": "7808ec2938a0cd66d0370042d9cb4411a68c0fda148ee3ba6611adc1d5b99e16",
+  "observations": "Top-down floating cross-legged pose, two arms connected normally. Right hand holds pouch with four fingers around it and thumb partly hidden; left hand rests on shin with four extended fingers and thumb beside palm. Both folded legs and crossed feet partly overlap as planned. Opaque monokini, small source objects separate from her body.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft dimensional nose and cheek shading, shaded lips, fine coloured contours, dimensional hair and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Top-down floating cross-legged pose, two arms connected normally. Right hand holds pouch with four fingers around it and thumb partly hidden; left hand rests on shin with four extended fingers and thumb beside palm. Both folded legs and crossed feet partly overlap as planned. Opaque monokini, small source objects separate from her body.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; crop and occlusion described in observations."
+  },
+  "exposure": {
+   "assessment": "returned image retained",
+   "reason": "Opaque chest and pelvis coverage inspected; no exposure-based regeneration."
+  },
+  "diversity_comparison": "Different action, outfit construction and framing across this pack; see comparison_evidence."
+ },
+ "casual8": {
+  "status": "accepted",
+  "image_sha256": "3bd480aeaa0a1fb444ecc7ee4dbb8c290d479e5fc7649963527911c09127a5bb",
+  "observations": "Two arms visibly connected; right hand holds stirring rod with four fingers gripping and thumb partly hidden, left hand raised with five separated fingers. Two bent knees and two booted feet, no extra limbs. Overflowing violet drink, bubbles, startled reaction and study-room doorway are clear. Adult Lucrecia-inspired laboratory coat and pendant distinct from source armor; reference face and white twin braids retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft dimensional nose and cheek shading, shaded lips, fine coloured contours, dimensional hair and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Two arms visibly connected; right hand holds stirring rod with four fingers gripping and thumb partly hidden, left hand raised with five separated fingers. Two bent knees and two booted feet, no extra limbs. Overflowing violet drink, bubbles, startled reaction and study-room doorway are clear. Adult Lucrecia-inspired laboratory coat and pendant distinct from source armor; reference face and white twin braids retained.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; crop and occlusion described in observations."
+  },
+  "exposure": {
+   "assessment": "returned image retained",
+   "reason": "Opaque chest and pelvis coverage inspected; no exposure-based regeneration."
+  },
+  "diversity_comparison": "Different action, outfit construction and framing across this pack; see comparison_evidence."
+ },
+ "casual9": {
+  "status": "accepted",
+  "image_sha256": "f2eafc6a5239cc11ac1e4142ecc2912e38cdeb07dc965b8921b1bd5a7bb1b2b8",
+  "observations": "Right upper arm and bent elbow visible beside head, hand naturally hidden behind hair; left hand holds bouquet with five fingers partly wrapped around stems. Both straight legs lead to two sandaled feet with five toes each. Full body retained; softly shaded face and white twin braids match reference.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft dimensional nose and cheek shading, shaded lips, fine coloured contours, dimensional hair and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Right upper arm and bent elbow visible beside head, hand naturally hidden behind hair; left hand holds bouquet with five fingers partly wrapped around stems. Both straight legs lead to two sandaled feet with five toes each. Full body retained; softly shaded face and white twin braids match reference.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; crop and occlusion described in observations."
+  },
+  "exposure": {
+   "assessment": "returned image retained",
+   "reason": "Opaque chest and pelvis coverage inspected; no exposure-based regeneration."
+  },
+  "diversity_comparison": "Different action, outfit construction and framing across this pack; see comparison_evidence."
+ },
+ "casual10": {
+  "status": "accepted",
+  "image_sha256": "96414340e6a3530ada26d3655bc8e483509e8cae7de0dd31376f7a1d7483b854",
+  "observations": "Near arm connected from shoulder through forearm to railing glove; four curved fingers and thumb against railing, no detached hand. Far arm mostly hidden by torso and braid as planned. Lower body cropped; look-back neck and shoulder turn natural. Gloom costume fabric and flower headpiece clearly distinguish this costume cut.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft dimensional nose and cheek shading, shaded lips, fine coloured contours, dimensional hair and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Near arm connected from shoulder through forearm to railing glove; four curved fingers and thumb against railing, no detached hand. Far arm mostly hidden by torso and braid as planned. Lower body cropped; look-back neck and shoulder turn natural. Gloom costume fabric and flower headpiece clearly distinguish this costume cut.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; crop and occlusion described in observations."
+  },
+  "exposure": {
+   "assessment": "returned image retained",
+   "reason": "Opaque chest and pelvis coverage inspected; no exposure-based regeneration."
+  },
+  "diversity_comparison": "Different action, outfit construction and framing across this pack; see comparison_evidence."
+ },
+ "casual11": {
+  "status": "accepted",
+  "image_sha256": "d2b0cfd7f2ad96cf668a2e21a0eb377a2451aca0bd4faac58df185b803331d8a",
+  "observations": "Face/shoulder close-up. Near upper arm is visibly connected at shoulder and bends to raised hand; four long fingers visible in hair with thumb partly occluded. Far arm descends below crop from shoulder. No floating hand; lower body outside crop. Airship windows and source bottle separate; facial proportions and skin rendering retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft dimensional nose and cheek shading, shaded lips, fine coloured contours, dimensional hair and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Face/shoulder close-up. Near upper arm is visibly connected at shoulder and bends to raised hand; four long fingers visible in hair with thumb partly occluded. Far arm descends below crop from shoulder. No floating hand; lower body outside crop. Airship windows and source bottle separate; facial proportions and skin rendering retained.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; crop and occlusion described in observations."
+  },
+  "exposure": {
+   "assessment": "returned image retained",
+   "reason": "Opaque chest and pelvis coverage inspected; no exposure-based regeneration."
+  },
+  "diversity_comparison": "Different action, outfit construction and framing across this pack; see comparison_evidence."
+ },
+ "casual90": {
+  "status": "accepted",
+  "image_sha256": "a3c5db23147bbb3a92afdaf8ef2872dcb19aefbfa0a1151318f2f0068e8d9110",
+  "observations": "Two arms follow shoulders to right hand on knee and left hand on chair seat; visible fingers natural, near hand five, far hand partly occluded by chair and hair. Both legs extend from hips, ankles crossed, two sandaled feet with five toes. Blender sits at tea tasting counter with jars and kettle; original face, white twin braids, skin tone retained.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft dimensional nose and cheek shading, shaded lips, fine coloured contours, dimensional hair and fabric highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module missing",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Two arms follow shoulders to right hand on knee and left hand on chair seat; visible fingers natural, near hand five, far hand partly occluded by chair and hair. Both legs extend from hips, ankles crossed, two sandaled feet with five toes. Blender sits at tea tasting counter with jars and kettle; original face, white twin braids, skin tone retained.",
+   "overlay_checked": false,
+   "note": "Manual original-size inspection; crop and occlusion described in observations."
+  },
+  "exposure": {
+   "assessment": "returned image retained",
+   "reason": "Opaque chest and pelvis coverage inspected; no exposure-based regeneration."
+  },
+  "diversity_comparison": "Different action, outfit construction and framing across this pack; see comparison_evidence."
+ }
+}
