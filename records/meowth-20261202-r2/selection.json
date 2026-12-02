@@ -1,0 +1,100 @@
+{
+  "card": "나옹",
+  "no": 52,
+  "style": "anime_25d_gloss_r2",
+  "status": "awaiting_user_selection",
+  "worktree": "/workspace/worktrees/meowth-02b5",
+  "candidates": [
+    {
+      "number": 1,
+      "path": "/workspace/scratch/02b5f0de2c7c/generated_images/exec-3c54e964-5461-417b-ae26-d6b4a8877ecc.png",
+      "design": "ours1",
+      "prompt_file": "light-prompt.txt",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "452cb095338233518f949cfe904740f2eec39898d42db3645f34c430165d42c8",
+      "prompt_sha256": "176fc7de669920b36a07d331ba56ba26abc4a0eaa2e6eed6b162a7e329a602f1",
+      "submitted_same": true
+    },
+    {
+      "number": 2,
+      "path": "/workspace/scratch/02b5f0de2c7c/generated_images/exec-ca299d6d-257d-4401-8851-47c3698b1269.png",
+      "design": "ours1",
+      "prompt_file": "light-prompt.txt",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "99f766d81824aefe4615647b4f891364702a5505f25580082b06e2472f4d330a",
+      "prompt_sha256": "176fc7de669920b36a07d331ba56ba26abc4a0eaa2e6eed6b162a7e329a602f1",
+      "submitted_same": true
+    },
+    {
+      "number": 3,
+      "path": "/workspace/scratch/02b5f0de2c7c/generated_images/exec-bb814b8e-7a0b-41c5-b2c4-cdce537dcc48.png",
+      "design": "ours2",
+      "prompt_file": "light-prompt2.txt",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "89b084b6995b472c9efcf71bae7c41cc49cfccc1e02d197dddab0db6b94aca63",
+      "prompt_sha256": "82f71535cb539ec92aa8ae2b9761633ee6a9bc57dab99ae4e677c875a5bb0fb6",
+      "submitted_same": true
+    },
+    {
+      "number": 4,
+      "path": "/workspace/scratch/02b5f0de2c7c/generated_images/exec-4c7cfc26-afd3-4d1c-9cd4-68b57d27336d.png",
+      "design": "ours2",
+      "prompt_file": "light-prompt2.txt",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "aa67e64614ed4ad401a6b90893993a75d546e0182f7e24a020cdb66ad495bfbf",
+      "prompt_sha256": "82f71535cb539ec92aa8ae2b9761633ee6a9bc57dab99ae4e677c875a5bb0fb6",
+      "submitted_same": true
+    },
+    {
+      "number": 5,
+      "path": "/workspace/scratch/02b5f0de2c7c/generated_images/exec-e606c3af-12c2-416a-ae5c-50895df0814b.png",
+      "design": "gpt1",
+      "prompt_file": "gpt1-prompt.txt",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "2aa6458d0e7e5b9094030ce76e19e52af49bcfa41c3d8c07e8f138b4581a19d9",
+      "prompt_sha256": "2f69006f484d08355bb2e80e8287a7869bef860f894daab554db64374bdb0561",
+      "submitted_same": true
+    },
+    {
+      "number": 6,
+      "path": "/workspace/scratch/02b5f0de2c7c/generated_images/exec-2ad40537-fd9f-447f-8f99-d6d5e03bd1cb.png",
+      "design": "gpt2",
+      "prompt_file": "gpt2-prompt.txt",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "7351e07e6ae5ae0ef749e4011a4a3002d3c2b1229b994671b3d4ffddbb5d47ad",
+      "prompt_sha256": "d31c1bf1f9b9716f0c145b5082b220df315c57c7fb8bff0346db0ee837321c81",
+      "submitted_same": true
+    }
+  ],
+  "qa": {
+    "status": "awaiting_user_selection",
+    "regenerated": false,
+    "style_25d": "Dimensional shading on cheeks and nose, graduated skin highlights, enamel plate thickness and fine colored facial outlines.",
+    "observations": [
+      "1 and 2: long straight pale-gold hair with segmented cream-gold armor.",
+      "3 and 4: short cloud hair and large forearm shield.",
+      "5: black spiral twin curls with layered idol plates and oval chest structure.",
+      "6: short-cap jellyfish hair with long back locks and close-fitting plates; the cap is looser than the requested blunt shape.",
+      "All six show one adult woman, two arms, two legs and both boots; no extra figure is visible."
+    ],
+    "exposure": "Bare midriff and upper thighs retained; no regeneration based on exposure."
+  }
+}
