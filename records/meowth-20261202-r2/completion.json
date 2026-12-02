@@ -1,0 +1,100 @@
+{
+  "card": "나옹",
+  "style": "anime_25d_gloss_r2",
+  "selected_candidate": 5,
+  "generation_design": "gpt1",
+  "status": "completed",
+  "publication_commit": "a1f404be70818d3362d88740415ec6b6366e3515",
+  "code_commit": "f914d87152c8a9e228945d94b4ad7683ade36297",
+  "thumbnail_workflow": {
+    "run_id": 46913322487,
+    "conclusion": "success",
+    "verified_files": 13,
+    "long_edge": 512
+  },
+  "registration_workflow": {
+    "run_id": 46914584735,
+    "conclusion": "success"
+  },
+  "registered_files": [
+    {
+      "file": "나옹_anime_25d_gloss_r2_f_casual1.webp",
+      "registered": true,
+      "where": 4
+    },
+    {
+      "file": "나옹_anime_25d_gloss_r2_f_casual2.webp",
+      "registered": true,
+      "where": 4
+    },
+    {
+      "file": "나옹_anime_25d_gloss_r2_f_casual3.webp",
+      "registered": true,
+      "where": 4
+    },
+    {
+      "file": "나옹_anime_25d_gloss_r2_f_casual4.webp",
+      "registered": true,
+      "where": 4
+    },
+    {
+      "file": "나옹_anime_25d_gloss_r2_f_casual5.webp",
+      "registered": true,
+      "where": 4
+    },
+    {
+      "file": "나옹_anime_25d_gloss_r2_f_casual6.webp",
+      "registered": true,
+      "where": 4
+    },
+    {
+      "file": "나옹_anime_25d_gloss_r2_f_casual7.webp",
+      "registered": true,
+      "where": 4
+    },
+    {
+      "file": "나옹_anime_25d_gloss_r2_f_casual8.webp",
+      "registered": true,
+      "where": 4
+    },
+    {
+      "file": "나옹_anime_25d_gloss_r2_f_casual9.webp",
+      "registered": true,
+      "where": 4
+    },
+    {
+      "file": "나옹_anime_25d_gloss_r2_f_casual10.webp",
+      "registered": true,
+      "where": 4
+    },
+    {
+      "file": "나옹_anime_25d_gloss_r2_f_casual11.webp",
+      "registered": true,
+      "where": 4
+    },
+    {
+      "file": "나옹_anime_25d_gloss_r2_f_casual90.webp",
+      "registered": true,
+      "where": 4
+    },
+    {
+      "file": "나옹_light_anime_25d_gloss_r2_f.webp",
+      "registered": true,
+      "where": 4
+    }
+  ],
+  "published_file_count": 65,
+  "regenerated_for_exposure": false,
+  "corrections": [
+    {
+      "slot": "casual8",
+      "reason": "blur recognizable supporting faces only; retain main figure, outfit and exposure"
+    }
+  ],
+  "warning": "Thumbnail workflow measured site size at 1014 MB and reported the 900 MB shard warning. All Meowth assets and thumbnails were successfully published.",
+  "comparison_notes": {
+    "도나리": "White bridal and orange ribbon scenes, gym-like themed uniform, river and forest scenes; Meowth uses a coin float, aircraft and yacht reactions instead.",
+    "콘팡": "Volleyball, launch site, parasol, dropped coin in greenhouse and saxophone; Meowth uses violin, open carnival float and turnstile rush.",
+    "닥트리오": "Tunnel guide, gift wrapping, rocky shore, pool sandcastle, amusement ice cream and shop shelf; Meowth uses watch appraisal, bar note and veranda droplets."
+  }
+}
