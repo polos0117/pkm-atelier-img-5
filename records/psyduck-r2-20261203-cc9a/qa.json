@@ -1,0 +1,223 @@
+{
+  "light": {
+    "style_25d": {
+      "verdict": "pass",
+      "evidence": "Dimensional blended highlights on cheeks, nose and lips, soft skin gradients and strand-level hair shading; no flat cel face."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Both gloved hands attached; raised palm has five fingers, lowered hand fingers overlap.",
+      "issue": "ok",
+      "overlay_checked": false,
+      "note": "Visual inspection of returned full-resolution image; cropped or occluded parts not inferred as extra limbs."
+    },
+    "note": "Upper-thigh openings beyond requested two openings; retained per user instruction. No censorship regeneration.",
+    "regenerated": false
+  },
+  "casual1": {
+    "style_25d": {
+      "verdict": "pass",
+      "evidence": "Dimensional blended highlights on cheeks, nose and lips, soft skin gradients and strand-level hair shading; no flat cel face."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Seat-resting hand has five fingers; far hand rests on boat side with curled fingers partly hidden.",
+      "issue": "ok",
+      "overlay_checked": false,
+      "note": "Visual inspection of returned full-resolution image; cropped or occluded parts not inferred as extra limbs."
+    },
+    "note": "Swimwear cut differs in detail from planned racerback; retained and recorded.",
+    "regenerated": false
+  },
+  "casual2": {
+    "style_25d": {
+      "verdict": "pass",
+      "evidence": "Dimensional blended highlights on cheeks, nose and lips, soft skin gradients and strand-level hair shading; no flat cel face."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Raised right hand grips tambourine; fingers overlap the rim. Other arm extends below crop.",
+      "issue": "ok",
+      "overlay_checked": false,
+      "note": "Visual inspection of returned full-resolution image; cropped or occluded parts not inferred as extra limbs."
+    },
+    "note": "Tambourine clipped by top border; minor crop retained.",
+    "regenerated": false
+  },
+  "casual3": {
+    "style_25d": {
+      "verdict": "pass",
+      "evidence": "Dimensional blended highlights on cheeks, nose and lips, soft skin gradients and strand-level hair shading; no flat cel face."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Right hand on counter with five digits; left hand touches hair with fingers partly hidden.",
+      "issue": "ok",
+      "overlay_checked": false,
+      "note": "Visual inspection of returned full-resolution image; cropped or occluded parts not inferred as extra limbs."
+    },
+    "note": "Torso turned slightly three-quarter instead of exactly frontal; retained.",
+    "regenerated": false
+  },
+  "casual4": {
+    "style_25d": {
+      "verdict": "pass",
+      "evidence": "Dimensional blended highlights on cheeks, nose and lips, soft skin gradients and strand-level hair shading; no flat cel face."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Index at lips, four other fingers folded; near forearm joins visible upper arm. Opposite arm is cropped below shoulder.",
+      "issue": "ok",
+      "overlay_checked": false,
+      "note": "Visual inspection of returned full-resolution image; cropped or occluded parts not inferred as extra limbs."
+    },
+    "note": "Close-up extends to bust rather than face alone; retained.",
+    "regenerated": false
+  },
+  "casual5": {
+    "style_25d": {
+      "verdict": "pass",
+      "evidence": "Dimensional blended highlights on cheeks, nose and lips, soft skin gradients and strand-level hair shading; no flat cel face."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Hand on waist and hand resting on thigh; both wrists attach to forearms; five digits visible or overlapping.",
+      "issue": "ok",
+      "overlay_checked": false,
+      "note": "Visual inspection of returned full-resolution image; cropped or occluded parts not inferred as extra limbs."
+    },
+    "note": "Blue robe rendered as shorter halter wrap; retained.",
+    "regenerated": false
+  },
+  "casual6": {
+    "style_25d": {
+      "verdict": "pass",
+      "evidence": "Dimensional blended highlights on cheeks, nose and lips, soft skin gradients and strand-level hair shading; no flat cel face."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Spoon hand and plate-supporting hand each connect through bent forearms to their shoulders; grip obscures some digits.",
+      "issue": "ok",
+      "overlay_checked": false,
+      "note": "Visual inspection of returned full-resolution image; cropped or occluded parts not inferred as extra limbs."
+    },
+    "note": "Figure larger than intended one-third wide view; retained.",
+    "regenerated": false
+  },
+  "casual7": {
+    "style_25d": {
+      "verdict": "pass",
+      "evidence": "Dimensional blended highlights on cheeks, nose and lips, soft skin gradients and strand-level hair shading; no flat cel face."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Right hand grips can handle with overlapping fingers; left open palm has five digits and visible attached wrist.",
+      "issue": "ok",
+      "overlay_checked": false,
+      "note": "Visual inspection of returned full-resolution image; cropped or occluded parts not inferred as extra limbs."
+    },
+    "note": "Figure larger than one-third of frame; scene and water umbrella both readable.",
+    "regenerated": false
+  },
+  "casual8": {
+    "style_25d": {
+      "verdict": "pass",
+      "evidence": "Dimensional blended highlights on cheeks, nose and lips, soft skin gradients and strand-level hair shading; no flat cel face."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Releasing hand has five spread fingers; other hand holds the sleeve with partly hidden fingers. Both arms attach naturally.",
+      "issue": "ok",
+      "overlay_checked": false,
+      "note": "Visual inspection of returned full-resolution image; cropped or occluded parts not inferred as extra limbs."
+    },
+    "note": "Fuller body crop than planned three-quarter; retained.",
+    "regenerated": false
+  },
+  "casual9": {
+    "style_25d": {
+      "verdict": "pass",
+      "evidence": "Dimensional blended highlights on cheeks, nose and lips, soft skin gradients and strand-level hair shading; no flat cel face."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "One hand grips handlebar; other hand adjusts hood. Fingers partially hidden by objects.",
+      "issue": "ok",
+      "overlay_checked": false,
+      "note": "Visual inspection of returned full-resolution image; cropped or occluded parts not inferred as extra limbs."
+    },
+    "note": "Costume palette cream/black matches generated source brief.",
+    "regenerated": false
+  },
+  "casual10": {
+    "style_25d": {
+      "verdict": "pass",
+      "evidence": "Dimensional blended highlights on cheeks, nose and lips, soft skin gradients and strand-level hair shading; no flat cel face."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Two attached hands untangle yarn; fingertips overlap yarn and one another, no detached hands.",
+      "issue": "ok",
+      "overlay_checked": false,
+      "note": "Visual inspection of returned full-resolution image; cropped or occluded parts not inferred as extra limbs."
+    },
+    "note": "Square source reduced to 1024x1024; knitting tangle and both hands visible.",
+    "regenerated": false
+  },
+  "casual11": {
+    "style_25d": {
+      "verdict": "pass",
+      "evidence": "Dimensional blended highlights on cheeks, nose and lips, soft skin gradients and strand-level hair shading; no flat cel face."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Two arms spread naturally with five-finger hands; two legs mid-leap, feet partly foreshortened.",
+      "issue": "ok",
+      "overlay_checked": false,
+      "note": "Visual inspection of returned full-resolution image; cropped or occluded parts not inferred as extra limbs."
+    },
+    "note": "Figure larger than one-third of image; water arcs and pool location clearly readable.",
+    "regenerated": false
+  },
+  "casual90": {
+    "style_25d": {
+      "verdict": "pass",
+      "evidence": "Dimensional blended highlights on cheeks, nose and lips, soft skin gradients and strand-level hair shading; no flat cel face."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Bottle hand wraps around bottle; other hand rests on hip with five digits partly overlapping.",
+      "issue": "ok",
+      "overlay_checked": false,
+      "note": "Visual inspection of returned full-resolution image; cropped or occluded parts not inferred as extra limbs."
+    },
+    "note": "Small pseudo-label marks on bottle; no readable real brand. Retained.",
+    "regenerated": false
+  }
+}

@@ -1,0 +1,244 @@
+{
+ "version": 5,
+ "card": "고라파덕",
+ "no": 54,
+ "style": "anime_25d_gloss_r2",
+ "plan": "/workspace/scratch/cc9a22c48577/psyduck-pack/PLAN.json",
+ "note": "고칠 수 있는 칸만 있다. 자리마다 고정인 것(출력·인물 기준·장갑 폼·폭주 기준·첨부)은 tools/prompt-pack.cjs 가 정한다. 다 쓰면 build.",
+ "slots": {
+  "light": {
+   "motifs": "",
+   "formOverride": "",
+   "headFeature": "",
+   "faceDesignOn": true,
+   "params": {
+    "body type": "an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy"
+   },
+   "scene": {
+    "expr": "",
+    "pose": "",
+    "orient": "",
+    "frame": "",
+    "lens": "",
+    "aspect": "2:3",
+    "camera": "",
+    "scene": "",
+    "outfit": "",
+    "custom": "",
+    "action": {
+     "category": "",
+     "example": "",
+     "timing": "",
+     "equipment": "",
+     "power": "",
+     "effects": "",
+     "speed": "",
+     "environment": ""
+    }
+   },
+   "exposure": "",
+   "exposure_why": "",
+   "mecha": {
+    "set": {
+     "silhouette": "hover_rings"
+    },
+    "fx": [
+     {
+      "key": "hand",
+      "type": "water"
+     },
+     {
+      "key": "seams",
+      "type": "water"
+     },
+     {
+      "key": "ground",
+      "type": "water"
+     }
+    ]
+   },
+   "mecha_auto": {
+    "set": {
+     "silhouette": "hover_rings"
+    },
+    "fx": [
+     {
+      "key": "hand",
+      "type": "water"
+     },
+     {
+      "key": "seams",
+      "type": "water"
+     },
+     {
+      "key": "ground",
+      "type": "water"
+     }
+    ]
+   },
+   "mecha_recent": [],
+   "mecha_why": "",
+   "mecha_alt": {
+    "set": {
+     "silhouette": "canopy_glass"
+    },
+    "fx": [
+     {
+      "key": "hand",
+      "type": "water"
+     },
+     {
+      "key": "seams",
+      "type": "water"
+     },
+     {
+      "key": "ground",
+      "type": "water"
+     }
+    ]
+   },
+   "mecha_alt_auto": {
+    "set": {
+     "silhouette": "canopy_glass"
+    },
+    "fx": [
+     {
+      "key": "hand",
+      "type": "water"
+     },
+     {
+      "key": "seams",
+      "type": "water"
+     },
+     {
+      "key": "ground",
+      "type": "water"
+     }
+    ]
+   },
+   "mecha_alt_why": ""
+  },
+  "casual1": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual2": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual3": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual4": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual5": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual6": {
+   "scene": "On a quiet grassy lawn at dawn, she is halfway through a mischievous breakfast trick: a spoonful of jam floats just beyond her own open mouth in a small psychic wobble, while she lifts one eyebrow in amused surprise. Her right arm reaches forward with an empty spoon; her left hand steadies a bread plate at waist height. The table, hovering jam and her reaction are all visible. She occupies less than one third of the frame. A duck-shaped picnic timer sits on the table. As she reaches, a petal-shaped outer cuff folds back on its hinge, revealing the bare forearm by design; no fabric slips and nothing becomes transparent.",
+   "outfit": "an adult picnic-illusionist event costume: an opaque dusty-rose fitted sleeveless bodice with a deep sculpted neckline, short separate petal-shaped hinged cuffs and cream spiral-pleated culotte shorts, a precise open waist interval and fitted sandals; her chest and pelvis fully covered; one small duck-shaped lapel pin",
+   "camera": "",
+   "custom": "",
+   "why": {
+    "scene": "Free scene and outfit design required by this reserved cut; follows its assigned event kind, time of day and intensity.",
+    "outfit": "Free scene and outfit design required by this reserved cut; follows its assigned event kind, time of day and intensity."
+   },
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual7": {
+   "scene": "Inside a bright community performance hall in daytime, she is working as a water-demonstration host when her concentration slips: a watering can on a small plinth pours upwards into a complete hovering water umbrella instead of down into the waiting tub. She bends sideways in startled concern, right hand on the can handle and left arm reaching palm-up under the floating umbrella. The upright stream, empty tub and her reaction share the frame. Wide view, she occupies less than one third of the picture; an audience is distant, softly focused and seated.",
+   "outfit": "a plum asymmetric fitted demonstration tunic with a deep folded-petal neckline, one bare shoulder, a small open waist panel, integrated short culottes and a single sculptural fan pleat at the hip; opaque, closely tailored fabric, chest and pelvis securely covered; flat lace-up shoes and one small duck-shaped enamel brooch",
+   "camera": "",
+   "custom": "",
+   "why": {
+    "scene": "Free scene and outfit design required by this reserved cut; follows its assigned event kind, time of day and intensity.",
+    "outfit": "Free scene and outfit design required by this reserved cut; follows its assigned event kind, time of day and intensity."
+   },
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual8": {
+   "scene": "",
+   "outfit": "a coral asymmetrical silk tunic with one fitted long sleeve and one bare shoulder, a deep diagonal neckline, tailored culotte shorts joined by a curved hip belt, a side waist opening and a small fan of folded silk at one hip; opaque and fitted, chest and pelvis securely covered, with flat sandals",
+   "camera": "",
+   "custom": "",
+   "why": {
+    "outfit": "Reserved free outfit cut requires a new outfit absent from the catalog; keeps the assigned place and arrow-tossing event."
+   },
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual9": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual10": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual11": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  }
+ },
+ "reference_body": {
+  "value": "slender-limbed yet full-busted with rounded hips and a narrow waist",
+  "why": "User selected world candidate 3, our design 2; preserve selected reference body."
+ }
+}
