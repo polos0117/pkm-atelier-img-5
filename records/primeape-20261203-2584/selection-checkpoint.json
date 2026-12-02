@@ -1,0 +1,127 @@
+{
+  "card": "성원숭",
+  "no": 57,
+  "style": "anime_25d_gloss_r2",
+  "status": "casual_generating",
+  "worktree": "/workspace/worktrees/primeape-2584",
+  "branch": "job/primeape-2584",
+  "choices": [
+    {
+      "choice": 1,
+      "design": "ours1",
+      "prompt_file": "light-prompt.txt",
+      "submitted_file": "choice1-submitted.txt",
+      "submitted_sha256": "75e2715e8f22f1de65378d324dedd2e16ea3258d197bcd5a0f8fc2a0c208f38e",
+      "submitted_same": true,
+      "tool": "image_gen.imagegen",
+      "status": "generated",
+      "original_path": "/workspace/scratch/25848c3e2685/generated_images/exec-330b014f-5115-4fe8-b010-b0348551227a.png",
+      "original_sha256": "b7dde731bdbcfc5bb45d090d96eb3ebe45277d47b68d2d3a01be272d327c8c3e",
+      "webp_file": "choice1.webp",
+      "webp_sha256": "d91d88558f8b4174dc32ea811d8dd3f0b6854939e2a61ef23eeff050f963f40e",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "choice": 2,
+      "design": "ours1",
+      "prompt_file": "light-prompt.txt",
+      "submitted_file": "choice2-submitted.txt",
+      "submitted_sha256": "75e2715e8f22f1de65378d324dedd2e16ea3258d197bcd5a0f8fc2a0c208f38e",
+      "submitted_same": true,
+      "tool": "image_gen.imagegen",
+      "status": "generated",
+      "original_path": "/workspace/scratch/25848c3e2685/generated_images/exec-67a655c4-1ce5-4e52-b0d4-27466a8a8931.png",
+      "original_sha256": "301a22418c1b6182fc9a1dfc5a39da929134e509fa40d790c768579271258d07",
+      "webp_file": "choice2.webp",
+      "webp_sha256": "97e1dbebba2a27e8d164d7971fe2bc3d3eaa2cfc64af619ea048e78be2f765d4",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "choice": 3,
+      "design": "ours2",
+      "prompt_file": "light-prompt2.txt",
+      "submitted_file": "choice3-submitted.txt",
+      "submitted_sha256": "66d00447f5be55f9837304d595b999069250d6785eaa4a91ff82f6b9c1eedc7e",
+      "submitted_same": true,
+      "tool": "image_gen.imagegen",
+      "status": "generated",
+      "original_path": "/workspace/scratch/25848c3e2685/generated_images/exec-8a8a738d-a058-4e40-ae24-f4918ba05218.png",
+      "original_sha256": "b2f57584e82221df4a705c76c88b32d80bea75ca4a8293b956abcb82e33bb949",
+      "webp_file": "choice3.webp",
+      "webp_sha256": "6ed5f01f3c6b85010e6b1bbe239eb5dfb7dd2e7b5f0dc495a5a8dc62c1bf024b",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "choice": 4,
+      "design": "ours2",
+      "prompt_file": "light-prompt2.txt",
+      "submitted_file": "choice4-submitted.txt",
+      "submitted_sha256": "66d00447f5be55f9837304d595b999069250d6785eaa4a91ff82f6b9c1eedc7e",
+      "submitted_same": true,
+      "tool": "image_gen.imagegen",
+      "status": "generated",
+      "original_path": "/workspace/scratch/25848c3e2685/generated_images/exec-f3b56613-1ba2-42a8-b8cb-938a355e2047.png",
+      "original_sha256": "483bc7bfc6e631f908cef08fe42458b03470a5d405aa6b649cdaeaafd7843fc3",
+      "webp_file": "choice4.webp",
+      "webp_sha256": "be4a4642b246a9d21ab80102a5be9f2ad87291eb493bc9841649c465683df58a",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "choice": 5,
+      "design": "gpt1",
+      "prompt_file": "gpt1-prompt.txt",
+      "submitted_file": "choice5-submitted.txt",
+      "submitted_sha256": "6f148196b3574a25480e843a5cd005b3063d27015c1d97710ed596f9f1564495",
+      "submitted_same": true,
+      "tool": "image_gen.imagegen",
+      "status": "generated",
+      "original_path": "/workspace/scratch/25848c3e2685/generated_images/exec-d691ad48-c6f0-410e-88a9-02e74a632bd1.png",
+      "original_sha256": "eecd4acb87658aa3653397327e18d47100187f24384437df8d9389b239b1b28b",
+      "webp_file": "choice5.webp",
+      "webp_sha256": "ed032818a4a560d30d54555f241e2e593594ff665c89c9a691be9195f0aaa732",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "choice": 6,
+      "design": "gpt2",
+      "prompt_file": "gpt2-prompt.txt",
+      "submitted_file": "choice6-submitted.txt",
+      "submitted_sha256": "4b04ccbc0846507310af4acfdc361c25e9e9eb1b551a5ba2b70fb00426973b51",
+      "submitted_same": true,
+      "tool": "image_gen.imagegen",
+      "status": "generated",
+      "original_path": "/workspace/scratch/25848c3e2685/generated_images/exec-2cb5a153-993e-4428-80a1-ed4a2145686e.png",
+      "original_sha256": "86c54033bbc3fe0e6bac5855a20edb86725dcde49dc38266a73b38c1fbede2b4",
+      "webp_file": "choice6.webp",
+      "webp_sha256": "47849cf1465f06a244c466c516a76f9254680595812c02b9b16a79ed80a23338",
+      "size": [
+        1024,
+        1536
+      ]
+    }
+  ],
+  "user_constraints": {
+    "no_regeneration_for_exposure": true,
+    "no_direct_img_json_edit": true,
+    "no_force_push": true,
+    "no_delete": true
+  },
+  "next": "Wait for user selection 1–6, then plan 11 casual cuts plus own cut; publish selected image and final set only, verify automated thumbnails and registry.",
+  "selected_choice": 2,
+  "selected_design": "ours1"
+}
