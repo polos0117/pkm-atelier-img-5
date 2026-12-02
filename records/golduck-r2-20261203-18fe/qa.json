@@ -1,0 +1,279 @@
+{
+  "card": "골덕",
+  "date_kst": "2026-12-03",
+  "selected_candidate": 3,
+  "selected_design": "ours2",
+  "slots": {
+    "light": {
+      "identity": "selected candidate 3, cream hair and garnet-red eyes preserved",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·입술·볼에 부드러운 입체 음영, 머리 가닥 하이라이트와 의상의 재질별 반사가 보임"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed (exit 3)",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "오른손은 옆에 쥔 손으로 손가락 일부 가려짐, 왼손은 물 효과 아래 펼친 다섯 손가락; 팔 둘과 다리 둘 연결 확인",
+        "issue": "ok",
+        "note": "원본에서 보이는 팔·손의 연결과 관절 방향을 육안 확인; 가려진 손가락은 개수를 확정하지 않음"
+      },
+      "scene": "선택 3번, 2안의 크림색 머리와 붉은 눈·갑옷·치맛판 확인",
+      "notes": [
+        "기준 이미지의 뾰족한 귀와 머리 외곽은 그대로 보존"
+      ],
+      "regenerated": false
+    },
+    "casual1": {
+      "identity": "selected candidate 3, cream hair and garnet-red eyes preserved",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·입술·볼에 부드러운 입체 음영, 머리 가닥 하이라이트와 의상의 재질별 반사가 보임"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed (exit 3)",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "펼친 왼손과 국자를 쥔 오른손; 손가락 일부는 손잡이에 가려짐",
+        "issue": "ok",
+        "note": "원본에서 보이는 팔·손의 연결과 관절 방향을 육안 확인; 가려진 손가락은 개수를 확정하지 않음"
+      },
+      "scene": "강변 축제·물줄기에 뜬 등불·국자와 열린 손이 보임",
+      "notes": [
+        "인물 비중이 계획의 약 1/3보다 큼; 구도 차이로 기록하고 원본 보존"
+      ],
+      "regenerated": false
+    },
+    "casual2": {
+      "identity": "selected candidate 3, cream hair and garnet-red eyes preserved",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·입술·볼에 부드러운 입체 음영, 머리 가닥 하이라이트와 의상의 재질별 반사가 보임"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed (exit 3)",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "우산 손잡이 쥔 오른손, 옆에 내린 왼손; 일부 손가락은 쥠·겹침으로 가려짐",
+        "issue": "ok",
+        "note": "원본에서 보이는 팔·손의 연결과 관절 방향을 육안 확인; 가려진 손가락은 개수를 확정하지 않음"
+      },
+      "scene": "안개 낀 시장·아이보리 메이드 의상·접힌 우산을 옆에 들고 돌아봄",
+      "notes": [],
+      "regenerated": false
+    },
+    "casual3": {
+      "identity": "selected candidate 3, cream hair and garnet-red eyes preserved",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·입술·볼에 부드러운 입체 음영, 머리 가닥 하이라이트와 의상의 재질별 반사가 보임"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed (exit 3)",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "양손 모두 열린 손바닥, 다섯 손가락의 방향이 손목과 연결됨",
+        "issue": "ok",
+        "note": "원본에서 보이는 팔·손의 연결과 관절 방향을 육안 확인; 가려진 손가락은 개수를 확정하지 않음"
+      },
+      "scene": "사막·머리 위 개인 비구름·마른 배경 인물·양손 반응이 보임",
+      "notes": [],
+      "regenerated": false
+    },
+    "casual4": {
+      "identity": "selected candidate 3, cream hair and garnet-red eyes preserved",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·입술·볼에 부드러운 입체 음영, 머리 가닥 하이라이트와 의상의 재질별 반사가 보임"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed (exit 3)",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "팝콘 통을 쥔 손과 무릎 위에 얹은 손; 쥔 손 일부 가려짐",
+        "issue": "ok",
+        "note": "원본에서 보이는 팔·손의 연결과 관절 방향을 육안 확인; 가려진 손가락은 개수를 확정하지 않음"
+      },
+      "scene": "클럽 파우더룸·버건디 사리 블라우스와 드레이프·팝콘과 무릎 위 손",
+      "notes": [],
+      "regenerated": false
+    },
+    "casual5": {
+      "identity": "selected candidate 3, cream hair and garnet-red eyes preserved",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·입술·볼에 부드러운 입체 음영, 머리 가닥 하이라이트와 의상의 재질별 반사가 보임"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed (exit 3)",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "out_of_frame",
+        "hands": "파우치를 쥔 손의 손가락은 물체에 일부 가려짐; 다른 팔은 어깨부터 화면 아래로 이어짐",
+        "issue": "ok",
+        "note": "원본에서 보이는 팔·손의 연결과 관절 방향을 육안 확인; 가려진 손가락은 개수를 확정하지 않음"
+      },
+      "scene": "궤도 라운지·창밖 행성·연보라 의상·음료 파우치",
+      "notes": [
+        "몸 아래는 가까운 프레이밍으로 화면 밖"
+      ],
+      "regenerated": false
+    },
+    "casual6": {
+      "identity": "selected candidate 3, cream hair and garnet-red eyes preserved",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·입술·볼에 부드러운 입체 음영, 머리 가닥 하이라이트와 의상의 재질별 반사가 보임"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed (exit 3)",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "양손이 치맛단을 잡고 각 팔에서 이어짐; 쥠으로 일부 손가락 가려짐",
+        "issue": "ok",
+        "note": "원본에서 보이는 팔·손의 연결과 관절 방향을 육안 확인; 가려진 손가락은 개수를 확정하지 않음"
+      },
+      "scene": "베이커리에서 골덕 코스튬의 치맛단을 보며 반응함",
+      "notes": [
+        "코스튬 컷의 원작 색과 뿔·보석·꼬리 장식은 의도된 예외"
+      ],
+      "regenerated": false
+    },
+    "casual7": {
+      "identity": "selected candidate 3, cream hair and garnet-red eyes preserved",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·입술·볼에 부드러운 입체 음영, 머리 가닥 하이라이트와 의상의 재질별 반사가 보임"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed (exit 3)",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "out_of_frame",
+        "hands": "뺨을 짚은 손가락 일부는 접혀 가려짐; 반대쪽 위팔은 어깨에서 화면 아래로 연결됨",
+        "issue": "ok",
+        "note": "원본에서 보이는 팔·손의 연결과 관절 방향을 육안 확인; 가려진 손가락은 개수를 확정하지 않음"
+      },
+      "scene": "눈 내리는 두 달의 숲·노란 아라비안 의상·뺨에 손을 댄 클로즈업",
+      "notes": [
+        "다리와 발은 계획된 클로즈업으로 화면 밖"
+      ],
+      "regenerated": false
+    },
+    "casual8": {
+      "identity": "selected candidate 3, cream hair and garnet-red eyes preserved",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·입술·볼에 부드러운 입체 음영, 머리 가닥 하이라이트와 의상의 재질별 반사가 보임"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed (exit 3)",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "한 손은 물 쪽으로 손가락을 펼치고 다른 손은 옆에 내려 연결됨",
+        "issue": "ok",
+        "note": "원본에서 보이는 팔·손의 연결과 관절 방향을 육안 확인; 가려진 손가락은 개수를 확정하지 않음"
+      },
+      "scene": "텅 빈 파도풀·튜브 나선과 작은 고무 오리·한 손을 내밀어 장난을 거는 순간",
+      "notes": [
+        "인물 비중이 계획의 약 1/3보다 큼; 원본 보존"
+      ],
+      "regenerated": false
+    },
+    "casual9": {
+      "identity": "selected candidate 3, cream hair and garnet-red eyes preserved",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·입술·볼에 부드러운 입체 음영, 머리 가닥 하이라이트와 의상의 재질별 반사가 보임"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed (exit 3)",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "벤치 위 한 손 다섯 손가락 확인, 다른 팔은 화면 아래로 이어짐",
+        "issue": "ok",
+        "note": "원본에서 보이는 팔·손의 연결과 관절 방향을 육안 확인; 가려진 손가락은 개수를 확정하지 않음"
+      },
+      "scene": "볼링장·청록 페이즐리 핀업 의상·뒤돌아 벤치에 손을 짚음",
+      "notes": [],
+      "regenerated": false
+    },
+    "casual10": {
+      "identity": "selected candidate 3, cream hair and garnet-red eyes preserved",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·입술·볼에 부드러운 입체 음영, 머리 가닥 하이라이트와 의상의 재질별 반사가 보임"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed (exit 3)",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "out_of_frame",
+        "hands": "양 어깨에서 위팔이 화면 아래로 이어지며 손은 프레임 밖",
+        "issue": "ok",
+        "note": "원본에서 보이는 팔·손의 연결과 관절 방향을 육안 확인; 가려진 손가락은 개수를 확정하지 않음"
+      },
+      "scene": "파이 찬 코스프레·검붉은 금색 자수와 머리 장식·옆눈으로 반응하는 클로즈업",
+      "notes": [
+        "계획된 가슴 위 프레이밍"
+      ],
+      "regenerated": false
+    },
+    "casual11": {
+      "identity": "selected candidate 3, cream hair and garnet-red eyes preserved",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·입술·볼에 부드러운 입체 음영, 머리 가닥 하이라이트와 의상의 재질별 반사가 보임"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed (exit 3)",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "롤러를 쥔 손은 손잡이로 일부 가려짐, 다른 손은 무릎 위에 얹음; 팔 둘과 무릎 꿇은 다리 둘 연결 확인",
+        "issue": "ok",
+        "note": "원본에서 보이는 팔·손의 연결과 관절 방향을 육안 확인; 가려진 손가락은 개수를 확정하지 않음"
+      },
+      "scene": "꽃집·초록 페인터 의상·무릎의 페인트와 손의 롤러·칠한 벽",
+      "notes": [],
+      "regenerated": false
+    },
+    "casual90": {
+      "identity": "selected candidate 3, cream hair and garnet-red eyes preserved",
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·입술·볼에 부드러운 입체 음영, 머리 가닥 하이라이트와 의상의 재질별 반사가 보임"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed (exit 3)",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "무릎 위에 둔 손과 의자 가장자리의 손, 손가락 일부 겹침; 팔 둘과 교차한 발목의 다리 둘 연결 확인",
+        "issue": "ok",
+        "note": "원본에서 보이는 팔·손의 연결과 관절 방향을 육안 확인; 가려진 손가락은 개수를 확정하지 않음"
+      },
+      "scene": "약국장·짧은 흰 가운·조끼형 캐미솔과 짧은 치마·스툴에서 쉬며 주문을 생각함",
+      "notes": [],
+      "regenerated": false
+    }
+  },
+  "diversity": {
+    "reference": "고라파덕 완료 시트 및 최근 접근 가능한 기록",
+    "result": "시장 돌아보기·사막 비구름·클럽 좌석·우주 라운지·베이커리 코스튬·숲 클로즈업·파도풀·볼링장·꽃집 페인트 작업·약국 직업 장면으로 장소·활동·의상·구도가 분리됨"
+  },
+  "validation": {
+    "filename_check": "13 new candidates; no writes to data/img.json",
+    "forms": "pass",
+    "img_shards": "pass",
+    "protected_sources": "unchanged"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "card": "골덕",
+  "style": "anime_25d_gloss_r2",
+  "status": "casual_generation_in_progress",
+  "worktree": "/workspace/worktrees/golduck-18fe",
+  "candidates": [
+    {
+      "candidate": 1,
+      "prompt_file": "light-prompt.txt",
+      "submitted_sha256": "69a5ea951b2db40fb43588aec993280956452c70ebd3ca0b5f349022c4aa7856",
+      "submitted_same": true,
+      "status": "generated",
+      "original_path": "/workspace/scratch/18fe2849fde5/generated_images/exec-0c15fd65-1a52-49de-bbb9-d467d163c307.png",
+      "original_sha256": "798a6cf096ea2cc01795d408c597ab77a866bd74de928788942acbc43bbae8f2",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "candidate": 2,
+      "prompt_file": "light-prompt.txt",
+      "submitted_sha256": "69a5ea951b2db40fb43588aec993280956452c70ebd3ca0b5f349022c4aa7856",
+      "submitted_same": true,
+      "status": "generated",
+      "original_path": "/workspace/scratch/18fe2849fde5/generated_images/exec-19063748-ab06-48a2-b888-0a68c49f8388.png",
+      "original_sha256": "f2676de04587849bfc6b0cd188fdef0b85fbdb5a524f7bc8e62e9da4c3a49fa3",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "candidate": 3,
+      "prompt_file": "light-prompt2.txt",
+      "submitted_sha256": "acf7e8c889d3a239959c4f490439120e957cd44c21733ae86e12cc33b78f4f7f",
+      "submitted_same": true,
+      "status": "generated",
+      "original_path": "/workspace/scratch/18fe2849fde5/generated_images/exec-a07392dc-b3cc-41a2-920a-492d1d2bb198.png",
+      "original_sha256": "46389ba72fccb9ea0e09d97319ff5636ed3f6bfe445539f1f0a4feb2a96653cb",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "candidate": 4,
+      "prompt_file": "light-prompt2.txt",
+      "submitted_sha256": "acf7e8c889d3a239959c4f490439120e957cd44c21733ae86e12cc33b78f4f7f",
+      "submitted_same": true,
+      "status": "generated",
+      "original_path": "/workspace/scratch/18fe2849fde5/generated_images/exec-161c6efd-bd7b-435f-9e9f-8b7336597908.png",
+      "original_sha256": "adeafec586ae38f95d35db14d47fe3a35fed84b621b2351b65e42a73b3fba7b8",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "candidate": 5,
+      "prompt_file": "gpt1-prompt.txt",
+      "submitted_sha256": "b1546eab063cef01b5ab49c508bb5c3790b31c47bacecdd6187293c5fc9a1a39",
+      "submitted_same": true,
+      "status": "generated",
+      "original_path": "/workspace/scratch/18fe2849fde5/generated_images/exec-24be263a-7370-463f-923c-95601fc1afea.png",
+      "original_sha256": "ad18e4cbab5a5cc9f19a06f4eb68e4f9fbd24a6711691018a92e4783a085846d",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "candidate": 6,
+      "prompt_file": "gpt2-prompt.txt",
+      "submitted_sha256": "8fa386423b68058cd49c6d9d093962c15ce73b3ba12a35a7dfe634e0b42aad2c",
+      "submitted_same": true,
+      "status": "generated",
+      "original_path": "/workspace/scratch/18fe2849fde5/generated_images/exec-de0b70fa-53c3-422a-bbad-d446f0b0e820.png",
+      "original_sha256": "9572905b6c8d97ffa338f0d21222082495d04d8b663c2db1548e10d80575d7f8",
+      "size": [
+        1024,
+        1536
+      ]
+    }
+  ],
+  "selected_candidate": 3,
+  "selected_design": "ours2",
+  "reservation_commit": "cd47a0de8770b74d19ed61cde35b94b918a8cb4a"
+}
