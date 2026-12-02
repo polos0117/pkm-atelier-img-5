@@ -1,0 +1,352 @@
+{
+  "card": "망키",
+  "style": "anime_25d_gloss_r2",
+  "selected_candidate": 1,
+  "cuts": {
+    "light": {
+      "observation": "Brown segmented hard armor, short shaggy hair, orange force rings; full body with two connected arms and legs, open gloved hand five digits, other hand in fist.",
+      "identity": {
+        "verdict": "match",
+        "evidence": "Short shaggy pale-brown hair, upturned eyes and short rounded face correspond to selected light reference."
+      },
+      "style_25d": {
+        "verdict": "match",
+        "evidence": "Soft nose and chin modelling, blended cheek shading, coloured contours and individual hair highlights."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Brown segmented hard armor, short shaggy hair, orange force rings; full body with two connected arms and legs, open gloved hand five digits, other hand in fist."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Grip/fist: fingers partly hidden by held prop or palm fold; visible thumbs and finger direction natural; no duplicate hands.",
+        "overlay_checked": false,
+        "note": "Brown segmented hard armor, short shaggy hair, orange force rings; full body with two connected arms and legs, open gloved hand five digits, other hand in fist."
+      },
+      "pose_variation": false
+    },
+    "casual1": {
+      "observation": "Brown fur-trim bodysuit and thigh-high tights on carousel; right hand touches chest, left hand grips pole, foreground painted horse.",
+      "identity": {
+        "verdict": "match",
+        "evidence": "Short shaggy pale-brown hair, upturned eyes and short rounded face correspond to selected light reference."
+      },
+      "style_25d": {
+        "verdict": "match",
+        "evidence": "Soft nose and chin modelling, blended cheek shading, coloured contours and individual hair highlights."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Brown fur-trim bodysuit and thigh-high tights on carousel; right hand touches chest, left hand grips pole, foreground painted horse."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Both hands visible with five digits or digits naturally folded/occluded by grip.",
+        "overlay_checked": false,
+        "note": "Brown fur-trim bodysuit and thigh-high tights on carousel; right hand touches chest, left hand grips pole, foreground painted horse."
+      },
+      "pose_variation": true
+    },
+    "casual2": {
+      "observation": "Tan jacket over dark pinstripe bodysuit and spotted tie, crouching at night parade; right hand holds silver flute, left hand rests on bent knee.",
+      "identity": {
+        "verdict": "match",
+        "evidence": "Short shaggy pale-brown hair, upturned eyes and short rounded face correspond to selected light reference."
+      },
+      "style_25d": {
+        "verdict": "match",
+        "evidence": "Soft nose and chin modelling, blended cheek shading, coloured contours and individual hair highlights."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Tan jacket over dark pinstripe bodysuit and spotted tie, crouching at night parade; right hand holds silver flute, left hand rests on bent knee."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Grip/fist: fingers partly hidden by held prop or palm fold; visible thumbs and finger direction natural; no duplicate hands.",
+        "overlay_checked": false,
+        "note": "Tan jacket over dark pinstripe bodysuit and spotted tie, crouching at night parade; right hand holds silver flute, left hand rests on bent knee."
+      },
+      "pose_variation": false
+    },
+    "casual3": {
+      "observation": "Pink tuxedo jacket and silk camisole at arcade work surface, both hands on handheld console; left shoulder exposed, fake marks on device.",
+      "identity": {
+        "verdict": "match",
+        "evidence": "Short shaggy pale-brown hair, upturned eyes and short rounded face correspond to selected light reference."
+      },
+      "style_25d": {
+        "verdict": "match",
+        "evidence": "Soft nose and chin modelling, blended cheek shading, coloured contours and individual hair highlights."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Pink tuxedo jacket and silk camisole at arcade work surface, both hands on handheld console; left shoulder exposed, fake marks on device."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Both hands visible with five digits or digits naturally folded/occluded by grip.",
+        "overlay_checked": false,
+        "note": "Pink tuxedo jacket and silk camisole at arcade work surface, both hands on handheld console; left shoulder exposed, fake marks on device."
+      },
+      "pose_variation": false
+    },
+    "casual4": {
+      "observation": "Turquoise fan-panel top and petal shorts at blue-hour bell game; right arm reaches rope, left hand lowers mallet; swinging bells visible. Figure occupies more than planned one-third.",
+      "identity": {
+        "verdict": "match",
+        "evidence": "Short shaggy pale-brown hair, upturned eyes and short rounded face correspond to selected light reference."
+      },
+      "style_25d": {
+        "verdict": "match",
+        "evidence": "Soft nose and chin modelling, blended cheek shading, coloured contours and individual hair highlights."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Turquoise fan-panel top and petal shorts at blue-hour bell game; right arm reaches rope, left hand lowers mallet; swinging bells visible. Figure occupies more than planned one-third."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Grip/fist: fingers partly hidden by held prop or palm fold; visible thumbs and finger direction natural; no duplicate hands.",
+        "overlay_checked": false,
+        "note": "Turquoise fan-panel top and petal shorts at blue-hour bell game; right arm reaches rope, left hand lowers mallet; swinging bells visible. Figure occupies more than planned one-third."
+      },
+      "pose_variation": true
+    },
+    "casual5": {
+      "observation": "Lime uniform costume inside commuter train, torn tote held by both handles, furrowed brow and crooked mouth show frustration; shoulder and midriff open.",
+      "identity": {
+        "verdict": "match",
+        "evidence": "Short shaggy pale-brown hair, upturned eyes and short rounded face correspond to selected light reference."
+      },
+      "style_25d": {
+        "verdict": "match",
+        "evidence": "Soft nose and chin modelling, blended cheek shading, coloured contours and individual hair highlights."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Lime uniform costume inside commuter train, torn tote held by both handles, furrowed brow and crooked mouth show frustration; shoulder and midriff open."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Grip/fist: fingers partly hidden by held prop or palm fold; visible thumbs and finger direction natural; no duplicate hands.",
+        "overlay_checked": false,
+        "note": "Lime uniform costume inside commuter train, torn tote held by both handles, furrowed brow and crooked mouth show frustration; shoulder and midriff open."
+      },
+      "pose_variation": false
+    },
+    "casual6": {
+      "observation": "Coral lingerie and open kimono robe, lying sideways inside lakeside camper at night; one forearm forward on blanket, other bent with hand at head. Both legs visibly connected and overlapped.",
+      "identity": {
+        "verdict": "match",
+        "evidence": "Short shaggy pale-brown hair, upturned eyes and short rounded face correspond to selected light reference."
+      },
+      "style_25d": {
+        "verdict": "match",
+        "evidence": "Soft nose and chin modelling, blended cheek shading, coloured contours and individual hair highlights."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Coral lingerie and open kimono robe, lying sideways inside lakeside camper at night; one forearm forward on blanket, other bent with hand at head. Both legs visibly connected and overlapped."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Both hands visible with five digits or digits naturally folded/occluded by grip.",
+        "overlay_checked": false,
+        "note": "Coral lingerie and open kimono robe, lying sideways inside lakeside camper at night; one forearm forward on blanket, other bent with hand at head. Both legs visibly connected and overlapped."
+      },
+      "pose_variation": false
+    },
+    "casual7": {
+      "observation": "Champagne-gold cut-out swimsuit with open light shirt, carries large pile of travel packs along lakeside rocks; both hands grip straps. Event overrides planned float posture; background hikers smaller but more detailed than expected.",
+      "identity": {
+        "verdict": "match",
+        "evidence": "Short shaggy pale-brown hair, upturned eyes and short rounded face correspond to selected light reference."
+      },
+      "style_25d": {
+        "verdict": "match",
+        "evidence": "Soft nose and chin modelling, blended cheek shading, coloured contours and individual hair highlights."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Champagne-gold cut-out swimsuit with open light shirt, carries large pile of travel packs along lakeside rocks; both hands grip straps. Event overrides planned float posture; background hikers smaller but more detailed than expected."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Grip/fist: fingers partly hidden by held prop or palm fold; visible thumbs and finger direction natural; no duplicate hands.",
+        "overlay_checked": false,
+        "note": "Champagne-gold cut-out swimsuit with open light shirt, carries large pile of travel packs along lakeside rocks; both hands grip straps. Event overrides planned float posture; background hikers smaller but more detailed than expected."
+      },
+      "pose_variation": true
+    },
+    "casual8": {
+      "observation": "Silver outfit and bucket hat on grassy route; close profile, one connected raised hand tucks hair and other arm is outside lower frame; Mankey in distant grass.",
+      "identity": {
+        "verdict": "match",
+        "evidence": "Short shaggy pale-brown hair, upturned eyes and short rounded face correspond to selected light reference."
+      },
+      "style_25d": {
+        "verdict": "match",
+        "evidence": "Soft nose and chin modelling, blended cheek shading, coloured contours and individual hair highlights."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Silver outfit and bucket hat on grassy route; close profile, one connected raised hand tucks hair and other arm is outside lower frame; Mankey in distant grass."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Raised hair-tucking hand: fingertips partly hidden in hair; lower arm and hand outside crop, shoulder-to-arm continuity visible.",
+        "overlay_checked": false,
+        "note": "Silver outfit and bucket hat on grassy route; close profile, one connected raised hand tucks hair and other arm is outside lower frame; Mankey in distant grass."
+      },
+      "pose_variation": false
+    },
+    "casual9": {
+      "observation": "Plum folded pinafore with ivory bandeau, kneeling at wooden bench; right hand lifts lid, left hand reaches toward brass monkey figurines and bells. Discovery visible; tighter than requested wide framing.",
+      "identity": {
+        "verdict": "match",
+        "evidence": "Short shaggy pale-brown hair, upturned eyes and short rounded face correspond to selected light reference."
+      },
+      "style_25d": {
+        "verdict": "match",
+        "evidence": "Soft nose and chin modelling, blended cheek shading, coloured contours and individual hair highlights."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Plum folded pinafore with ivory bandeau, kneeling at wooden bench; right hand lifts lid, left hand reaches toward brass monkey figurines and bells. Discovery visible; tighter than requested wide framing."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Both hands visible with five digits or digits naturally folded/occluded by grip.",
+        "overlay_checked": false,
+        "note": "Plum folded pinafore with ivory bandeau, kneeling at wooden bench; right hand lifts lid, left hand reaches toward brass monkey figurines and bells. Discovery visible; tighter than requested wide framing."
+      },
+      "pose_variation": true
+    },
+    "casual10": {
+      "observation": "Sea-green terrycloth romper with buckles at footbath; both arms lift toward sliding towel, she sits with feet in water. Sitting rather than planned walking, preserved as pose variation.",
+      "identity": {
+        "verdict": "match",
+        "evidence": "Short shaggy pale-brown hair, upturned eyes and short rounded face correspond to selected light reference."
+      },
+      "style_25d": {
+        "verdict": "match",
+        "evidence": "Soft nose and chin modelling, blended cheek shading, coloured contours and individual hair highlights."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Sea-green terrycloth romper with buckles at footbath; both arms lift toward sliding towel, she sits with feet in water. Sitting rather than planned walking, preserved as pose variation."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Both hands visible with five digits or digits naturally folded/occluded by grip.",
+        "overlay_checked": false,
+        "note": "Sea-green terrycloth romper with buckles at footbath; both arms lift toward sliding towel, she sits with feet in water. Sitting rather than planned walking, preserved as pose variation."
+      },
+      "pose_variation": true
+    },
+    "casual11": {
+      "observation": "Blue velvet cut-out jumpsuit and crystal staff in airship lounge, three-quarter body with head turned back, arms run down naturally; window and clouds visible.",
+      "identity": {
+        "verdict": "match",
+        "evidence": "Short shaggy pale-brown hair, upturned eyes and short rounded face correspond to selected light reference."
+      },
+      "style_25d": {
+        "verdict": "match",
+        "evidence": "Soft nose and chin modelling, blended cheek shading, coloured contours and individual hair highlights."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Blue velvet cut-out jumpsuit and crystal staff in airship lounge, three-quarter body with head turned back, arms run down naturally; window and clouds visible."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Both hands visible with five digits or digits naturally folded/occluded by grip.",
+        "overlay_checked": false,
+        "note": "Blue velvet cut-out jumpsuit and crystal staff in airship lounge, three-quarter body with head turned back, arms run down naturally; window and clouds visible."
+      },
+      "pose_variation": false
+    },
+    "casual90": {
+      "observation": "Charcoal sports bra, short climbing shorts, blue wristband; chalky right hand gives thumbs-up, left hand on hip; climbing wall, chalk bucket and distant climbers.",
+      "identity": {
+        "verdict": "match",
+        "evidence": "Short shaggy pale-brown hair, upturned eyes and short rounded face correspond to selected light reference."
+      },
+      "style_25d": {
+        "verdict": "match",
+        "evidence": "Soft nose and chin modelling, blended cheek shading, coloured contours and individual hair highlights."
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "Charcoal sports bra, short climbing shorts, blue wristband; chalky right hand gives thumbs-up, left hand on hip; climbing wall, chalk bucket and distant climbers."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Grip/fist: fingers partly hidden by held prop or palm fold; visible thumbs and finger direction natural; no duplicate hands.",
+        "overlay_checked": false,
+        "note": "Charcoal sports bra, short climbing shorts, blue wristband; chalky right hand gives thumbs-up, left hand on hip; climbing wall, chalk bucket and distant climbers."
+      },
+      "pose_variation": false
+    }
+  },
+  "skipped": [],
+  "policy": "Returned images retained; no regeneration for exposure.",
+  "comparison_cards": [
+    "고라파덕",
+    "골뱃",
+    "나옹",
+    "나인테일",
+    "냄새꼬",
+    "닥트리오",
+    "도나리",
+    "디그다",
+    "뚜벅쵸",
+    "라플레시아"
+  ],
+  "checks": {
+    "casual_look": "passed; no near-duplicate below failure threshold",
+    "filename_registration_check": "passed in read-only --check mode; missing sparse shards retained",
+    "guard": "passed; code unchanged",
+    "anatomy_tool": "unavailable: mediapipe not installed; reviewed visually"
+  }
+}
