@@ -1,0 +1,581 @@
+{
+ "cuts": [
+  {
+   "slot": "light",
+   "selected": 1,
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Two attached gloved hands; visible fingers anatomically plausible, lower relaxed fingers partially overlap.",
+    "overlay_checked": false
+   },
+   "style_25d": {
+    "result": "2.5D",
+    "evidence": "Soft painted nose and lips with coloured contours, face and armor dimensional shading."
+   },
+   "observed": "Standing full body, pink curled hair, magenta eyes, enamelled pink segmented armor; head and boots inside frame."
+  },
+  {
+   "slot": "casual1",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "two where visible; cropped or occluded otherwise",
+    "hands": "Visible hands connect to their own forearms; fingers checked visually, grip-occluded digits not inferred.",
+    "overlay_checked": false
+   },
+   "style_25d": {
+    "result": "2.5D",
+    "evidence": "Soft painted facial shading on nose, lips and chin, coloured contours and smooth dimensional skin highlights."
+   },
+   "observed": "Both hands raised, flour on fingers and two handprints on apron; black-and-white maid bodice, club lights behind her.",
+   "reference_identity": "Long curled pink hair, magenta eyes and soft short face retained.",
+   "regeneration_reason": null
+  },
+  {
+   "slot": "casual2",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "two where visible; cropped or occluded otherwise",
+    "hands": "Visible hands connect to their own forearms; fingers checked visually, grip-occluded digits not inferred.",
+    "overlay_checked": false
+   },
+   "style_25d": {
+    "result": "2.5D",
+    "evidence": "Soft painted facial shading on nose, lips and chin, coloured contours and smooth dimensional skin highlights."
+   },
+   "observed": "Crouching in a bedroom with nail polish bottle; jeweled forehead band reads as the cosplay signature; sandals and two bent legs visible.",
+   "reference_identity": "Long curled pink hair, magenta eyes and soft short face retained.",
+   "regeneration_reason": null
+  },
+  {
+   "slot": "casual3",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "two where visible; cropped or occluded otherwise",
+    "hands": "Visible hands connect to their own forearms; fingers checked visually, grip-occluded digits not inferred.",
+    "overlay_checked": false
+   },
+   "style_25d": {
+    "result": "2.5D",
+    "evidence": "Soft painted facial shading on nose, lips and chin, coloured contours and smooth dimensional skin highlights."
+   },
+   "observed": "Standing beside a stalled dawn musical parade with sleeping performers; paper cone in lowered hand and other palm raised. Figure occupies more than the brief requested.",
+   "reference_identity": "Long curled pink hair, magenta eyes and soft short face retained.",
+   "regeneration_reason": null
+  },
+  {
+   "slot": "casual4",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "two where visible; cropped or occluded otherwise",
+    "hands": "Visible hands connect to their own forearms; fingers checked visually, grip-occluded digits not inferred.",
+    "overlay_checked": false
+   },
+   "style_25d": {
+    "result": "2.5D",
+    "evidence": "Soft painted facial shading on nose, lips and chin, coloured contours and smooth dimensional skin highlights."
+   },
+   "observed": "Violin under chin, left fingers at fingerboard and right hand grips bow, airport stairs behind; cropped mauve blouse and skirt.",
+   "reference_identity": "Long curled pink hair, magenta eyes and soft short face retained.",
+   "regeneration_reason": null
+  },
+  {
+   "slot": "casual5",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "two where visible; cropped or occluded otherwise",
+    "hands": "Visible hands connect to their own forearms; fingers checked visually, grip-occluded digits not inferred.",
+    "overlay_checked": false
+   },
+   "style_25d": {
+    "result": "2.5D",
+    "evidence": "Soft painted facial shading on nose, lips and chin, coloured contours and smooth dimensional skin highlights."
+   },
+   "observed": "Cap brim held by raised hand; face and both upper arms remain visible in close crop; turquoise fantasy cape and elf ear props.",
+   "reference_identity": "Long curled pink hair, magenta eyes and soft short face retained.",
+   "regeneration_reason": null
+  },
+  {
+   "slot": "casual6",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "two where visible; cropped or occluded otherwise",
+    "hands": "Visible hands connect to their own forearms; fingers checked visually, grip-occluded digits not inferred.",
+    "overlay_checked": false
+   },
+   "style_25d": {
+    "result": "2.5D",
+    "evidence": "Soft painted facial shading on nose, lips and chin, coloured contours and smooth dimensional skin highlights."
+   },
+   "observed": "Inflating a translucent swim ring on a riverside dock; both hands hold ring and valve, gold wrap stays opaque; head ornaments retained.",
+   "reference_identity": "Long curled pink hair, magenta eyes and soft short face retained.",
+   "regeneration_reason": null
+  },
+  {
+   "slot": "casual7",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "two where visible; cropped or occluded otherwise",
+    "hands": "Visible hands connect to their own forearms; fingers checked visually, grip-occluded digits not inferred.",
+    "overlay_checked": false
+   },
+   "style_25d": {
+    "result": "2.5D",
+    "evidence": "Soft painted facial shading on nose, lips and chin, coloured contours and smooth dimensional skin highlights."
+   },
+   "observed": "Opened pressed-flower note and heart in right hand, left palm on window ledge; ivory garment and tram window with foggy valley.",
+   "reference_identity": "Long curled pink hair, magenta eyes and soft short face retained.",
+   "regeneration_reason": null
+  },
+  {
+   "slot": "casual8",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "two where visible; cropped or occluded otherwise",
+    "hands": "Visible hands connect to their own forearms; fingers checked visually, grip-occluded digits not inferred.",
+    "overlay_checked": false
+   },
+   "style_25d": {
+    "result": "2.5D",
+    "evidence": "Soft painted facial shading on nose, lips and chin, coloured contours and smooth dimensional skin highlights."
+   },
+   "observed": "One hand holds cup and other palm rests on stone; two bent legs, dark green corset with contrasting gold boning at hot spring.",
+   "reference_identity": "Long curled pink hair, magenta eyes and soft short face retained.",
+   "regeneration_reason": null
+  },
+  {
+   "slot": "casual9",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "two where visible; cropped or occluded otherwise",
+    "hands": "Visible hands connect to their own forearms; fingers checked visually, grip-occluded digits not inferred.",
+    "overlay_checked": false
+   },
+   "style_25d": {
+    "result": "2.5D",
+    "evidence": "Soft painted facial shading on nose, lips and chin, coloured contours and smooth dimensional skin highlights."
+   },
+   "observed": "Latte heart and kitchen are visible; cup held with both hands. Crochet outfit rendered as a connected one-piece instead of separate bikini; retained as clothing-detail deviation.",
+   "reference_identity": "Long curled pink hair, magenta eyes and soft short face retained.",
+   "regeneration_reason": null
+  },
+  {
+   "slot": "casual10",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "two where visible; cropped or occluded otherwise",
+    "hands": "Visible hands connect to their own forearms; fingers checked visually, grip-occluded digits not inferred.",
+    "overlay_checked": false
+   },
+   "style_25d": {
+    "result": "2.5D",
+    "evidence": "Soft painted facial shading on nose, lips and chin, coloured contours and smooth dimensional skin highlights."
+   },
+   "observed": "Raised arm holds tambourine, other shoulder and upper arm continue below frame; black textured top and detached sleeves; trousers below crop.",
+   "reference_identity": "Long curled pink hair, magenta eyes and soft short face retained.",
+   "regeneration_reason": null
+  },
+  {
+   "slot": "casual11",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "two where visible; cropped or occluded otherwise",
+    "hands": "Visible hands connect to their own forearms; fingers checked visually, grip-occluded digits not inferred.",
+    "overlay_checked": false
+   },
+   "style_25d": {
+    "result": "2.5D",
+    "evidence": "Soft painted facial shading on nose, lips and chin, coloured contours and smooth dimensional skin highlights."
+   },
+   "observed": "Leaning forward in a museum workshop with glass displays and skeleton exhibits behind; pink hood, bodysuit and costume ears. Both shoulders and upper arms visible; hands continue below crop.",
+   "reference_identity": "Long curled pink hair, magenta eyes and soft short face retained.",
+   "regeneration_reason": "visual similarity check"
+  },
+  {
+   "slot": "casual90",
+   "anatomy": {
+    "tool": "unavailable: mediapipe not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "two where visible; cropped or occluded otherwise",
+    "hands": "Visible hands connect to their own forearms; fingers checked visually, grip-occluded digits not inferred.",
+    "overlay_checked": false
+   },
+   "style_25d": {
+    "result": "2.5D",
+    "evidence": "Soft painted facial shading on nose, lips and chin, coloured contours and smooth dimensional skin highlights."
+   },
+   "observed": "Final replanned radio-host scene; microphone in right hand, left hand at knee; late-night studio and satin jacket.",
+   "reference_identity": "Long curled pink hair, magenta eyes and soft short face retained.",
+   "regeneration_reason": "visual similarity check"
+  }
+ ],
+ "look_check": {
+  "crowd_below": 245,
+  "cuts": [
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-fb5ca16c-0536-415e-a758-45bfba7f3a01.png",
+    "near": [
+     [
+      "꼬지모_anime_25d_gloss_f_casual6.webp",
+      265
+     ],
+     [
+      "라프라스_anime_25d_gloss_f_casual8.webp",
+      269
+     ],
+     [
+      "플라제스_glossy_promo_f_casual3.webp",
+      276
+     ],
+     [
+      "키링키_anime_25d_gloss_f_casual1.webp",
+      277
+     ],
+     [
+      "네오비트_anime_25d_gloss_f_casual8.webp",
+      281
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-10d91d95-c668-4c6c-b8ec-b191af381ed5.png",
+    "near": [
+     [
+      "쥬레곤_anime_25d_gloss_f_casual8.webp",
+      289
+     ],
+     [
+      "픽시_anime_25d_gloss_r2_f_casual4.webp",
+      289
+     ],
+     [
+      "도나리_anime_25d_gloss_f_casual6.webp",
+      293
+     ],
+     [
+      "모래두지_anime_25d_gloss_f_casual90.webp",
+      295
+     ],
+     [
+      "발바로_anime_25d_gloss_f_casual90.webp",
+      300
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-3076a3e4-17df-49bb-b250-26b8fa90399d.png",
+    "near": [
+     [
+      "삐삐_anime_25d_gloss_r2_f_casual5.webp",
+      263
+     ],
+     [
+      "콘치_anime_25d_gloss_f_casual4.webp",
+      296
+     ],
+     [
+      "아보_anime_gloss_f_casual5.webp",
+      301
+     ],
+     [
+      "딱충이_anime_25d_gloss_f_casual90.webp",
+      305
+     ],
+     [
+      "럭키_anime_25d_gloss_f_casual10.webp",
+      307
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-92a42e18-29ca-4478-bd8d-8c70fb325d13.png",
+    "near": [
+     [
+      "근육몬_anime_25d_gloss_f_casual90.webp",
+      286
+     ],
+     [
+      "얼루기_anime_25d_gloss_f_casual9.webp",
+      307
+     ],
+     [
+      "마나피_glossy_promo_f_casual2.webp",
+      312
+     ],
+     [
+      "쥬피썬더_anime_25d_gloss_f_casual4.webp",
+      317
+     ],
+     [
+      "캐터피_anime_25d_f_casual4.webp",
+      317
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-c2902e55-2e20-472e-9631-880c11dc7134.png",
+    "near": [
+     [
+      "냄새꼬_anime_25d_gloss_f_casual1.webp",
+      260
+     ],
+     [
+      "메깅_anime_25d_gloss_f_casual4.webp",
+      263
+     ],
+     [
+      "독케일_anime_25d_gloss_f_casual2.webp",
+      294
+     ],
+     [
+      "에이팜_anime_25d_gloss_f_casual2.webp",
+      296
+     ],
+     [
+      "다꼬리_anime_25d_gloss_f_casual9.webp",
+      302
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-9902fe84-5085-4638-bbad-f888a6fa9ed5.png",
+    "near": [
+     [
+      "소곤룡_anime_25d_gloss_f_casual9.webp",
+      260
+     ],
+     [
+      "왕자리_anime_25d_gloss_f_casual9.webp",
+      285
+     ],
+     [
+      "이상해풀_anime_25d_gloss_f_casual90.webp",
+      297
+     ],
+     [
+      "고지_anime_25d_gloss_r2_f_casual6.webp",
+      298
+     ],
+     [
+      "마그마그_anime_25d_gloss_f_casual5.webp",
+      299
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-b806e40e-d2fa-43e9-9e01-afa6af48ca3a.png",
+    "near": [
+     [
+      "내룸벨트_glossy_promo_f_casual3.webp",
+      281
+     ],
+     [
+      "마릴_anime_25d_gloss_f_casual2.webp",
+      289
+     ],
+     [
+      "마릴리_anime_25d_gloss_f_casual9.webp",
+      290
+     ],
+     [
+      "코일_anime_25d_gloss_f_casual4.webp",
+      290
+     ],
+     [
+      "물짱이_anime_25d_gloss_f_casual8.webp",
+      295
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-38c58bc9-de11-492c-90c0-6ae133dd3b57.png",
+    "near": [
+     [
+      "그랑블루_anime_25d_gloss_f_casual10.webp",
+      278
+     ],
+     [
+      "거북왕_anime_25d_gloss_r2_f_casual4.webp",
+      288
+     ],
+     [
+      "꼬마돌_anime_25d_gloss_f_casual1.webp",
+      302
+     ],
+     [
+      "니드리노_anime_25d_gloss_r2_f_casual9.webp",
+      304
+     ],
+     [
+      "리자몽_anime_gloss_f_casual7.webp",
+      304
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-645e305d-3504-4d86-9eff-44365d17bd0a.png",
+    "near": [
+     [
+      "포푸니_anime_25d_gloss_f_casual10.webp",
+      281
+     ],
+     [
+      "니드리나_anime_25d_gloss_r2_f_casual2.webp",
+      285
+     ],
+     [
+      "냄새꼬_anime_25d_gloss_f_casual8.webp",
+      290
+     ],
+     [
+      "네이티오_anime_25d_gloss_f_casual10.webp",
+      300
+     ],
+     [
+      "리자드_anime_25d_gloss_r2_f_casual4.webp",
+      303
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-546ff9e6-c953-4334-ab81-283171be2996.png",
+    "near": [
+     [
+      "이상해씨_anime_gloss_f_casual1.webp",
+      277
+     ],
+     [
+      "파르셀_glossy_promo_f_casual1.webp",
+      290
+     ],
+     [
+      "메타몽_anime_25d_gloss_f_casual2.webp",
+      292
+     ],
+     [
+      "세비퍼_anime_25d_gloss_f_casual6.webp",
+      293
+     ],
+     [
+      "얼루기_anime_25d_gloss_f_casual9.webp",
+      306
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-4c6124c7-842d-47c3-8cef-53cf13f02669.png",
+    "near": [
+     [
+      "니드킹_anime_25d_gloss_r2_f_casual6.webp",
+      259
+     ],
+     [
+      "밀탱크_anime_25d_gloss_f_casual7.webp",
+      268
+     ],
+     [
+      "쥬쥬_anime_25d_gloss_f_casual6.webp",
+      272
+     ],
+     [
+      "윤겔라_anime_25d_gloss_f_casual3.webp",
+      280
+     ],
+     [
+      "윤겔라_anime_25d_gloss_f_casual1.webp",
+      284
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 4,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-7d46cf4b-7dae-4685-854d-378d064b7225.png",
+    "near": [
+     [
+      "독케일_anime_25d_gloss_f_casual90.webp",
+      225
+     ],
+     [
+      "폭음룡_anime_25d_gloss_f_casual90.webp",
+      227
+     ],
+     [
+      "아이스크_anime_25d_gloss_f_casual90.webp",
+      229
+     ],
+     [
+      "델케티_anime_25d_gloss_f_casual90.webp",
+      230
+     ],
+     [
+      "니드킹_anime_25d_gloss_r2_f_casual90.webp",
+      247
+     ]
+    ],
+    "same_as_own": []
+   }
+  ],
+  "dup_below": 215,
+  "ok": true
+ },
+ "anatomy_tool": "unavailable: mediapipe not installed"
+}

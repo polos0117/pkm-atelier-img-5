@@ -1,0 +1,370 @@
+{
+ "reason": "visual similarity check; no moderation retry",
+ "replanned": [
+  11,
+  90
+ ],
+ "original_candidates": [
+  {
+   "slot": "casual11",
+   "sha256": "2d968808d385f0c32c6607a044b7f7ee5febd835782b576953901a7439428233"
+  },
+  {
+   "slot": "casual90",
+   "sha256": "7bdb4bc22204b5308737a31b93272b01f99f3841bf411cc1437d0859968d343b"
+  }
+ ],
+ "initial_look_check": {
+  "crowd_below": 245,
+  "cuts": [
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-fb5ca16c-0536-415e-a758-45bfba7f3a01.png",
+    "near": [
+     [
+      "꼬지모_anime_25d_gloss_f_casual6.webp",
+      265
+     ],
+     [
+      "라프라스_anime_25d_gloss_f_casual8.webp",
+      269
+     ],
+     [
+      "플라제스_glossy_promo_f_casual3.webp",
+      276
+     ],
+     [
+      "키링키_anime_25d_gloss_f_casual1.webp",
+      277
+     ],
+     [
+      "네오비트_anime_25d_gloss_f_casual8.webp",
+      281
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-10d91d95-c668-4c6c-b8ec-b191af381ed5.png",
+    "near": [
+     [
+      "쥬레곤_anime_25d_gloss_f_casual8.webp",
+      289
+     ],
+     [
+      "픽시_anime_25d_gloss_r2_f_casual4.webp",
+      289
+     ],
+     [
+      "도나리_anime_25d_gloss_f_casual6.webp",
+      293
+     ],
+     [
+      "모래두지_anime_25d_gloss_f_casual90.webp",
+      295
+     ],
+     [
+      "발바로_anime_25d_gloss_f_casual90.webp",
+      300
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-3076a3e4-17df-49bb-b250-26b8fa90399d.png",
+    "near": [
+     [
+      "삐삐_anime_25d_gloss_r2_f_casual5.webp",
+      263
+     ],
+     [
+      "콘치_anime_25d_gloss_f_casual4.webp",
+      296
+     ],
+     [
+      "아보_anime_gloss_f_casual5.webp",
+      301
+     ],
+     [
+      "딱충이_anime_25d_gloss_f_casual90.webp",
+      305
+     ],
+     [
+      "럭키_anime_25d_gloss_f_casual10.webp",
+      307
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-92a42e18-29ca-4478-bd8d-8c70fb325d13.png",
+    "near": [
+     [
+      "근육몬_anime_25d_gloss_f_casual90.webp",
+      286
+     ],
+     [
+      "얼루기_anime_25d_gloss_f_casual9.webp",
+      307
+     ],
+     [
+      "마나피_glossy_promo_f_casual2.webp",
+      312
+     ],
+     [
+      "쥬피썬더_anime_25d_gloss_f_casual4.webp",
+      317
+     ],
+     [
+      "캐터피_anime_25d_f_casual4.webp",
+      317
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-c2902e55-2e20-472e-9631-880c11dc7134.png",
+    "near": [
+     [
+      "냄새꼬_anime_25d_gloss_f_casual1.webp",
+      260
+     ],
+     [
+      "메깅_anime_25d_gloss_f_casual4.webp",
+      263
+     ],
+     [
+      "독케일_anime_25d_gloss_f_casual2.webp",
+      294
+     ],
+     [
+      "에이팜_anime_25d_gloss_f_casual2.webp",
+      296
+     ],
+     [
+      "다꼬리_anime_25d_gloss_f_casual9.webp",
+      302
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-9902fe84-5085-4638-bbad-f888a6fa9ed5.png",
+    "near": [
+     [
+      "소곤룡_anime_25d_gloss_f_casual9.webp",
+      260
+     ],
+     [
+      "왕자리_anime_25d_gloss_f_casual9.webp",
+      285
+     ],
+     [
+      "이상해풀_anime_25d_gloss_f_casual90.webp",
+      297
+     ],
+     [
+      "고지_anime_25d_gloss_r2_f_casual6.webp",
+      298
+     ],
+     [
+      "마그마그_anime_25d_gloss_f_casual5.webp",
+      299
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-b806e40e-d2fa-43e9-9e01-afa6af48ca3a.png",
+    "near": [
+     [
+      "내룸벨트_glossy_promo_f_casual3.webp",
+      281
+     ],
+     [
+      "마릴_anime_25d_gloss_f_casual2.webp",
+      289
+     ],
+     [
+      "마릴리_anime_25d_gloss_f_casual9.webp",
+      290
+     ],
+     [
+      "코일_anime_25d_gloss_f_casual4.webp",
+      290
+     ],
+     [
+      "물짱이_anime_25d_gloss_f_casual8.webp",
+      295
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-38c58bc9-de11-492c-90c0-6ae133dd3b57.png",
+    "near": [
+     [
+      "그랑블루_anime_25d_gloss_f_casual10.webp",
+      278
+     ],
+     [
+      "거북왕_anime_25d_gloss_r2_f_casual4.webp",
+      288
+     ],
+     [
+      "꼬마돌_anime_25d_gloss_f_casual1.webp",
+      302
+     ],
+     [
+      "니드리노_anime_25d_gloss_r2_f_casual9.webp",
+      304
+     ],
+     [
+      "리자몽_anime_gloss_f_casual7.webp",
+      304
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-645e305d-3504-4d86-9eff-44365d17bd0a.png",
+    "near": [
+     [
+      "포푸니_anime_25d_gloss_f_casual10.webp",
+      281
+     ],
+     [
+      "니드리나_anime_25d_gloss_r2_f_casual2.webp",
+      285
+     ],
+     [
+      "냄새꼬_anime_25d_gloss_f_casual8.webp",
+      290
+     ],
+     [
+      "네이티오_anime_25d_gloss_f_casual10.webp",
+      300
+     ],
+     [
+      "리자드_anime_25d_gloss_r2_f_casual4.webp",
+      303
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 0,
+    "duplicate_of": [],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-546ff9e6-c953-4334-ab81-283171be2996.png",
+    "near": [
+     [
+      "이상해씨_anime_gloss_f_casual1.webp",
+      277
+     ],
+     [
+      "파르셀_glossy_promo_f_casual1.webp",
+      290
+     ],
+     [
+      "메타몽_anime_25d_gloss_f_casual2.webp",
+      292
+     ],
+     [
+      "세비퍼_anime_25d_gloss_f_casual6.webp",
+      293
+     ],
+     [
+      "얼루기_anime_25d_gloss_f_casual9.webp",
+      306
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 2,
+    "duplicate_of": [
+     [
+      "다탱구_anime_25d_gloss_f_casual5.webp",
+      213
+     ]
+    ],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-37a502e1-16fb-4dcd-9ec6-543ad14608c8.png",
+    "near": [
+     [
+      "다탱구_anime_25d_gloss_f_casual5.webp",
+      213
+     ],
+     [
+      "피죤투_anime_25d_gloss_r2_f_casual2.webp",
+      243
+     ],
+     [
+      "냄새꼬_glossy_promo_f_casual2.webp",
+      258
+     ],
+     [
+      "버섯모_anime_25d_gloss_f_casual8.webp",
+      265
+     ],
+     [
+      "꼬렛_anime_25d_gloss_r2_f_casual7.webp",
+      271
+     ]
+    ],
+    "same_as_own": []
+   },
+   {
+    "crowd": 2,
+    "duplicate_of": [
+     [
+      "니드킹_anime_25d_gloss_r2_f_casual90.webp",
+      190
+     ]
+    ],
+    "file": "/workspace/scratch/b3bebc938030/generated_images/exec-d5a5f8d5-896a-4ddc-a4fa-fb20a25fecda.png",
+    "near": [
+     [
+      "니드킹_anime_25d_gloss_r2_f_casual90.webp",
+      190
+     ],
+     [
+      "폭음룡_anime_25d_gloss_f_casual90.webp",
+      231
+     ],
+     [
+      "피그킹_anime_25d_gloss_f_casual90.webp",
+      251
+     ],
+     [
+      "리자몽_anime_25d_gloss_r2_f_casual90.webp",
+      260
+     ],
+     [
+      "델케티_anime_25d_gloss_f_casual90.webp",
+      265
+     ]
+    ],
+    "same_as_own": []
+   }
+  ],
+  "dup_below": 215,
+  "ok": false
+ }
+}

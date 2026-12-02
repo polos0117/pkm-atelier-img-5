@@ -1,0 +1,47 @@
+{
+ "session": "jigglypuff-b3be",
+ "planner": "tools/casual-plan.cjs",
+ "characters": [
+  {
+   "card": "푸린",
+   "species": "jigglypuff-20261202",
+   "own_only": true,
+   "cuts": [
+    {
+     "treeV": 2,
+     "era": "in_pokemon",
+     "place": "pw_lodge",
+     "ofam": "everyday",
+     "prop": "0",
+     "ownProp": "a handheld microphone",
+     "preset": "chair_cross_prop",
+     "use": "sig_hold",
+     "posture": "sit_chair",
+     "support": "back_seat",
+     "frame": "three_quarter",
+     "body": "side",
+     "head": "with_body",
+     "camera": "eye",
+     "right": "prop",
+     "left": "lap",
+     "legs": "cross_legs",
+     "gaze": "at_prop",
+     "time": "lamplight",
+     "light": "side",
+     "depth": "flat",
+     "own": "all",
+     "placeText": "a late-night radio studio — a mixing console, a soundproof glass window, round headphones on a hook and a small desk lamp",
+     "scene": "she is the host sitting cross-legged on a chair singing a soft lullaby into a handheld microphone",
+     "outfit": "a radio host look fitted to her body — a short satin jacket over a fitted camisole and short skirt, bare shoulders and legs, a music-note pin on her collar",
+     "job_ko": "심야 라디오 DJ",
+     "cut": 90,
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+     },
+     "aspect": "1:1"
+    }
+   ]
+  }
+ ]
+}
